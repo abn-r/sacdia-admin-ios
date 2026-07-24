@@ -1,0 +1,35 @@
+{
+  "status": "error",
+  "statusCode": 400,
+  "message": [
+    "La solicitud contiene campos inválidos.",
+    "Revisa los errores de validación."
+  ],
+  "details": {
+    "statusCode": 400,
+    "message": [
+      {
+        "property": "country",
+        "children": [
+          {
+            "property": "abbreviation",
+            "constraints": {
+              "isNotEmpty": "La abreviatura es obligatoria.",
+              "matches": "La abreviatura debe usar letras mayúsculas."
+            }
+          }
+        ]
+      }
+    ],
+    "errors": {
+      "name": {
+        "constraints": {
+          "isNotEmpty": "El nombre es obligatorio."
+        }
+      }
+    },
+    "error": "Bad Request"
+  },
+  "timestamp": "2026-07-23T00:00:00.000Z",
+  "path": "/api/v1/countries"
+}

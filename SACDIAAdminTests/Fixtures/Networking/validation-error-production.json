@@ -1,0 +1,8 @@
+{
+  "status": "error",
+  "statusCode": 409,
+  "code": "COUNTRY_ABBREVIATION_CONFLICT",
+  "message": "La abreviatura ya está en uso.",
+  "timestamp": "2026-07-23T00:00:00.000Z",
+  "path": "/api/v1/countries"
+}

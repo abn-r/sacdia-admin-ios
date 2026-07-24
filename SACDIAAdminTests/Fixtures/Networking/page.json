@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "id": "country-1",
+      "name": "Argentina"
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 20,
+    "total": 1,
+    "totalPages": 1,
+    "hasNextPage": false,
+    "hasPreviousPage": false
+  }
+}
