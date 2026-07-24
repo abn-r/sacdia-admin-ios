@@ -17,7 +17,7 @@
 - Las revisiones no son CRUDs: son workflows con estado, evidencia, comentarios, permisos e historial.
 - `POST /api/v1/auth/login` y `POST /api/v1/auth/password/reset-request` están publicados.
 - Si el login devuelve `mfa_pending`, TOTP forma parte obligatoria del inicio de sesión porque el resto de las rutas protegidas rechaza el token AAL1.
-- La fachada administrativa iOS descrita en `docs/api/SECURITY-GUIDE.md` sigue siendo privada: no existe todavía `/api/v1/auth/admin/*` publicado ni verificado.
+- No existe `/api/v1/auth/admin/*` publicado. La app iOS consume el contrato común de autenticación que ya usan el panel web y Flutter.
 - Las mutaciones serán estrictamente online. La experiencia offline se limita a lecturas previamente cacheadas y claramente marcadas como desactualizadas.
 
 ## 2. Mobile design checkpoint
@@ -364,7 +364,8 @@ Security:
 - una sola rotación concurrente mediante `SessionCoordinator` actor;
 - una request se reintenta como máximo una vez después de refresh;
 - nunca registrar tokens, contraseñas, PII o bodies sensibles;
-- no implementar login productivo contra la fachada admin privada hasta que el contrato sea publicado y documentado.
+- validar elegibilidad administrativa con la misma política de roles del panel web y volver a validarla contra `GET /auth/me`;
+- obtener permisos y alcances exclusivamente de `authorization.effective` y `authorization.grants`.
 
 Password recovery phase 1:
 
@@ -660,7 +661,7 @@ enum CachePolicy: Sendable {
 ## 17. Definition of done
 
 - No contrato API inventado.
-- Login admin productivo espera el contrato público adecuado.
+- Login admin productivo usa el contrato común publicado y valida autorización canónica en `/auth/me`.
 - iPhone y iPad tienen navegación nativa y coherente.
 - Primer CRUD y primer review workflow validan la arquitectura.
 - Mutaciones fallan cerrado cuando no hay conexión.

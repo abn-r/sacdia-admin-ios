@@ -12,16 +12,20 @@ final class AppContainer {
     let readCache: any ProtectedReadCacheStore
     let protectedReadCacheGate: ProtectedReadCacheGate
     var sessionCleanupIssue: SessionCleanupIssue?
+    private(set) var isRestoringSession = true
     private let sessionCoordinator: SessionCoordinator?
+    private let sessionTerminator: any AdminSessionTerminating
     private var pendingCacheScope: CacheScope?
     private var pendingCredentialCleanup = false
+    private var didAttemptSessionRestoration = false
 
     init(
         session: AppSession = AppSession(),
-        countriesRepository: any CountriesRepository = UnavailableCountriesRepository(),
-        reviewRepository: any EvidenceReviewRepository = UnavailableEvidenceReviewRepository(),
-        authenticationRepository: any AdminAuthenticationRepository = UnavailableAdminAuthenticationRepository(),
+        countriesRepository: (any CountriesRepository)? = nil,
+        reviewRepository: (any EvidenceReviewRepository)? = nil,
+        authenticationRepository: (any AdminAuthenticationRepository)? = nil,
         passwordRecoveryRepository: (any PasswordRecoveryRepository)? = nil,
+        sessionTerminator: (any AdminSessionTerminating)? = nil,
         readCache: (any ProtectedReadCacheStore)? = nil,
         protectedReadCacheGate: ProtectedReadCacheGate = ProtectedReadCacheGate(),
         sessionCoordinator: SessionCoordinator? = nil,
@@ -32,23 +36,85 @@ final class AppContainer {
         let readCache = readCache ?? ReadCache(directory: Self.defaultCacheDirectory)
         self.readCache = readCache
         self.protectedReadCacheGate = protectedReadCacheGate
-        self.sessionCoordinator = sessionCoordinator
+
+        let resolvedCoordinator: SessionCoordinator?
+        let resolvedCountriesRepository: any CountriesRepository
+        let resolvedReviewRepository: any EvidenceReviewRepository
+        let resolvedAuthenticationRepository: any AdminAuthenticationRepository
+        let resolvedPasswordRecoveryRepository: any PasswordRecoveryRepository
+        let resolvedSessionTerminator: any AdminSessionTerminating
+
+        if let baseURL {
+            let client = APIClient(baseURL: baseURL)
+            let coordinator = sessionCoordinator ?? SessionCoordinator(credentialStore: KeychainSessionStore())
+            let refresher = HTTPAdminSessionRefresher(client: client)
+            let authorizedClient = AuthorizedAPIClient(
+                client: client,
+                session: coordinator,
+                refresher: refresher,
+                onAuthenticationExpired: { [session] in
+                    await session.requestAuthenticationExpiration()
+                }
+            )
+
+            resolvedCoordinator = coordinator
+            resolvedCountriesRepository = countriesRepository
+                ?? HTTPCountriesRepository(authorizedClient: authorizedClient)
+            resolvedReviewRepository = reviewRepository
+                ?? HTTPEvidenceReviewRepository(client: authorizedClient)
+            resolvedAuthenticationRepository = authenticationRepository
+                ?? HTTPAdminAuthenticationRepository(
+                    client: client,
+                    sessionCoordinator: coordinator,
+                    refresher: refresher
+                )
+            resolvedPasswordRecoveryRepository = passwordRecoveryRepository
+                ?? HTTPPasswordRecoveryRepository(client: client)
+            resolvedSessionTerminator = sessionTerminator
+                ?? HTTPAdminSessionTerminator(client: client)
+        } else {
+            resolvedCoordinator = sessionCoordinator
+            resolvedCountriesRepository = countriesRepository ?? UnavailableCountriesRepository()
+            resolvedReviewRepository = reviewRepository ?? UnavailableEvidenceReviewRepository()
+            resolvedAuthenticationRepository = authenticationRepository
+                ?? UnavailableAdminAuthenticationRepository()
+            resolvedPasswordRecoveryRepository = passwordRecoveryRepository
+                ?? UnavailablePasswordRecoveryRepository()
+            resolvedSessionTerminator = sessionTerminator
+                ?? UnavailableAdminSessionTerminator()
+        }
+
+        self.sessionCoordinator = resolvedCoordinator
+        self.sessionTerminator = resolvedSessionTerminator
         self.countriesRepository = useProtectedCountriesRepository
             ? ProtectedCountriesRepository(
-                repository: countriesRepository,
+                repository: resolvedCountriesRepository,
                 cache: readCache,
                 scopeProvider: session,
                 gate: protectedReadCacheGate
             )
-            : countriesRepository
-        self.reviewRepository = reviewRepository
-        self.authenticationRepository = authenticationRepository
-        if let passwordRecoveryRepository {
-            self.passwordRecoveryRepository = passwordRecoveryRepository
-        } else if let baseURL {
-            self.passwordRecoveryRepository = HTTPPasswordRecoveryRepository(client: APIClient(baseURL: baseURL))
-        } else {
-            self.passwordRecoveryRepository = UnavailablePasswordRecoveryRepository()
+            : resolvedCountriesRepository
+        self.reviewRepository = resolvedReviewRepository
+        self.authenticationRepository = resolvedAuthenticationRepository
+        self.passwordRecoveryRepository = resolvedPasswordRecoveryRepository
+    }
+
+    func restoreExistingSession() async {
+        guard !didAttemptSessionRestoration else { return }
+        didAttemptSessionRestoration = true
+        defer { isRestoringSession = false }
+
+        do {
+            guard let restored = try await authenticationRepository.restoreExistingSession() else {
+                return
+            }
+            await bootstrapAuthenticatedSession(
+                userID: restored.userID,
+                authorization: restored.authorization
+            )
+        } catch {
+            // Invalid, revoked, or MFA-downgraded sessions stay signed out.
+            // Transient failures preserve the Keychain credential for a later explicit login attempt.
         }
     }
 
@@ -75,8 +141,9 @@ final class AppContainer {
     }
 
     /// Clears protected files while the old scope is still known, then clears credentials and UI state.
-    /// There is intentionally no remote logout endpoint because no such iOS contract is published.
     func signOut() async {
+        let remoteAccessToken = await sessionCoordinator?.currentAccessToken()
+        let remoteRefreshCredential = try? await sessionCoordinator?.storedRefreshCredential()
         let oldScope = session.cacheScope
         let cacheWasPurged = await purgeCache(scope: oldScope)
         pendingCacheScope = cacheWasPurged ? nil : oldScope
@@ -92,6 +159,12 @@ final class AppContainer {
         pendingCredentialCleanup = !credentialWasCleared
         session.signOut()
         updateCleanupIssue(cacheWasPurged: cacheWasPurged, credentialWasCleared: credentialWasCleared)
+
+        // Runtime logout is explicitly best-effort in the shared web/mobile contract.
+        try? await sessionTerminator.terminate(
+            accessToken: remoteAccessToken,
+            refreshCredential: remoteRefreshCredential
+        )
     }
 
     /// Retries only the local cleanup that failed during logout; no remote endpoint is invoked.

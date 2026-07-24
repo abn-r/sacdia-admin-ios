@@ -27,6 +27,7 @@ final class LoginStore {
     }
     private(set) var state: State = .idle
     private(set) var errorMessage: String?
+    private(set) var authenticatedSession: AuthenticatedAdminSession?
 
     private let repository: any AdminAuthenticationRepository
 
@@ -50,7 +51,10 @@ final class LoginStore {
             state = .idle
         } catch AdminAuthenticationBoundaryError.contractUnavailable {
             state = .unavailable
-            errorMessage = String(localized: "El inicio de sesión administrativo se habilitará cuando exista un contrato público para iOS.")
+            errorMessage = String(localized: "Configura una URL HTTPS válida de la API para iniciar sesión.")
+        } catch AdminAuthenticationBoundaryError.administrativeRoleRequired {
+            state = .failed
+            errorMessage = String(localized: "Esta cuenta no tiene acceso al panel administrativo.")
         } catch {
             state = .failed
             errorMessage = String(localized: "No fue posible iniciar sesión. Verifica los datos e inténtalo nuevamente.")
@@ -84,7 +88,10 @@ final class LoginStore {
             state = .mfaRequired
         } catch AdminAuthenticationBoundaryError.contractUnavailable {
             state = .unavailable
-            errorMessage = String(localized: "La verificación en dos pasos se habilitará junto con el contrato público para iOS.")
+            errorMessage = String(localized: "Configura una URL HTTPS válida de la API para verificar la sesión.")
+        } catch AdminAuthenticationBoundaryError.administrativeRoleRequired {
+            state = .failed
+            errorMessage = String(localized: "Esta cuenta no tiene acceso al panel administrativo.")
         } catch {
             state = .mfaRequired
             errorMessage = String(localized: "No fue posible verificar el código. Inténtalo nuevamente.")
@@ -104,10 +111,12 @@ final class LoginStore {
 
     private func apply(_ outcome: AdminAuthenticationOutcome) {
         switch outcome {
-        case .authenticated:
+        case let .authenticated(session):
             mfaChallenge = nil
+            authenticatedSession = session
             state = .authenticated
         case let .mfaRequired(challenge):
+            authenticatedSession = nil
             state = .mfaRequired
             mfaChallenge = challenge
         }

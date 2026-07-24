@@ -14,6 +14,7 @@ final class AppSession {
     var authorization: AuthorizationContext = .unavailable
     var networkAvailability: NetworkAvailability = .online
     private(set) var cacheScope: CacheScope?
+    private(set) var authenticationExpirationRequested = false
 
     var isAuthorized: Bool {
         phase == .authenticated
@@ -36,7 +37,12 @@ final class AppSession {
         phase = .signedOut
         authorization = .unavailable
         cacheScope = nil
+        authenticationExpirationRequested = false
         selectedRoute = .dashboard
+    }
+
+    func requestAuthenticationExpiration() {
+        authenticationExpirationRequested = true
     }
 
     func normalizeSelectedRoute() {
@@ -50,11 +56,11 @@ final class AppSession {
         guard let userID = userID?.trimmingCharacters(in: .whitespacesAndNewlines), !userID.isEmpty else {
             return nil
         }
-        guard !authorization.permissions.isEmpty || !authorization.globalRoles.isEmpty else {
+        guard !authorization.permissions.isEmpty || !authorization.allRoles.isEmpty else {
             return nil
         }
         let permissions = authorization.permissions.map(\.rawValue).sorted().joined(separator: ",")
-        let roles = authorization.globalRoles.sorted().joined(separator: ",")
+        let roles = authorization.allRoles.sorted().joined(separator: ",")
         return CacheScope(userID: userID, authorizationScope: "permissions=\(permissions);roles=\(roles)")
     }
 }

@@ -112,7 +112,7 @@ let offlineError = APIError(kind: .network, statusCode: nil, code: nil, message:
 func mapCountriesError(_ error: Error) -> APIError {
     if let error = error as? APIError { return error }
     if error is CountriesBoundaryError {
-        return APIError(kind: .authentication, statusCode: nil, code: nil, message: String(localized: "La autenticación administrativa aún no está disponible para esta app."), fieldViolations: [])
+        return APIError(kind: .authentication, statusCode: nil, code: nil, message: String(localized: "Configura una URL HTTPS válida de la API para continuar."), fieldViolations: [])
     }
     return APIError.invalidResponse(message: String(localized: "No fue posible completar la operación."))
 }

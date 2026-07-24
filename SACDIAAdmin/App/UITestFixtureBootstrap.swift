@@ -178,8 +178,21 @@ private actor UITestEvidenceReviewRepository: EvidenceReviewRepository {
 }
 
 private struct UITestAuthenticationRepository: AdminAuthenticationRepository {
-    func beginLogin(email: String, password: String) async throws -> AdminAuthenticationOutcome { .authenticated }
-    func completeMFA(challenge: MFAChallenge, code: String) async throws -> AdminAuthenticationOutcome { .authenticated }
+    func beginLogin(email: String, password: String) async throws -> AdminAuthenticationOutcome {
+        .authenticated(Self.session)
+    }
+
+    func completeMFA(challenge: MFAChallenge, code: String) async throws -> AdminAuthenticationOutcome {
+        .authenticated(Self.session)
+    }
+
+    private static let session = AuthenticatedAdminSession(
+        userID: "ui-fixture-admin",
+        authorization: AuthorizationContext(
+            permissions: [.countriesRead, .countriesCreate, .countriesUpdate, .countriesDelete],
+            globalRoles: ["admin"]
+        )
+    )
 }
 
 private struct UITestPasswordRecoveryRepository: PasswordRecoveryRepository {

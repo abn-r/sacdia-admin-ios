@@ -12,24 +12,41 @@ struct AppRootView: View {
     }
 
     var body: some View {
-        if container.session.isAuthorized {
-            AppShellView(container: container)
-        } else {
-            NavigationStack {
-                VStack(spacing: 0) {
-                    if let cleanupIssue = container.sessionCleanupIssue {
-                        SessionCleanupWarning(issue: cleanupIssue) {
-                            Task { await container.retrySessionCleanup() }
-                        }
+        Group {
+            if container.isRestoringSession {
+                ProgressView("Restaurando sesión")
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    .task {
+                        await container.restoreExistingSession()
                     }
-                    LoginView(
-                        store: LoginStore(repository: container.authenticationRepository),
-                        passwordRecoveryRepository: container.passwordRecoveryRepository
-                    ) { _ in
-                        // Login stays fail-closed until the published outcome includes authorization grants.
+            } else if container.session.isAuthorized {
+                AppShellView(container: container)
+            } else {
+                NavigationStack {
+                    VStack(spacing: 0) {
+                        if let cleanupIssue = container.sessionCleanupIssue {
+                            SessionCleanupWarning(issue: cleanupIssue) {
+                                Task { await container.retrySessionCleanup() }
+                            }
+                        }
+                        LoginView(
+                            store: LoginStore(repository: container.authenticationRepository),
+                            passwordRecoveryRepository: container.passwordRecoveryRepository
+                        ) { authenticatedSession in
+                            Task {
+                                await container.bootstrapAuthenticatedSession(
+                                    userID: authenticatedSession.userID,
+                                    authorization: authenticatedSession.authorization
+                                )
+                            }
+                        }
                     }
                 }
             }
+        }
+        .onChange(of: container.session.authenticationExpirationRequested) { _, requested in
+            guard requested else { return }
+            Task { await container.signOut() }
         }
     }
 }

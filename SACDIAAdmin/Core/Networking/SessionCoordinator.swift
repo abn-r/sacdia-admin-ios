@@ -30,6 +30,23 @@ actor SessionCoordinator {
         accessToken = token
     }
 
+    func establish(accessToken: String, refreshCredential: RefreshCredential?) async throws {
+        guard !accessToken.isEmpty else {
+            throw APIError.invalidResponse(message: String(localized: "El servidor no devolvió una sesión válida."))
+        }
+
+        if let refreshCredential {
+            try await credentialStore.save(refreshCredential)
+        } else {
+            try await credentialStore.delete()
+        }
+        self.accessToken = accessToken
+    }
+
+    func storedRefreshCredential() async throws -> RefreshCredential? {
+        try await credentialStore.load()
+    }
+
     func refresh(rejectedAccessToken: String?, using refresher: any SessionRefreshing) async throws -> String {
         if let accessToken, accessToken != rejectedAccessToken {
             return accessToken
