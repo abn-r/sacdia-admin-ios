@@ -22,16 +22,31 @@ SACDIAAdmin/
 └── Resources/           # Asset catalogs and localized resources
 ```
 
-The project intentionally starts without third-party dependencies. API contracts and authentication behavior must be validated against the canonical documentation in the parent SACDIA workspace before implementation.
+The project intentionally uses no third-party dependencies. API contracts and authentication behavior are validated against the canonical documentation and runtime code in the parent SACDIA workspace.
 
 ## API configuration
 
-Set the `SACDIA_API_BASE_URL` Info.plist/build-setting value to an HTTPS base URL ending exactly in `/api/v1`, for example through an Xcode configuration. An absent, invalid, non-HTTPS, or non-`/api/v1` value fails closed: password recovery remains unavailable and no URL is invented by the app.
+Debug builds default to `http://localhost:3000/api/v1` so the simulator can use a backend running on the development Mac. You can override it with the `SACDIA_API_BASE_URL` launch environment variable; plain HTTP is accepted only for loopback hosts.
+
+Release builds have no fallback. They require a bundled `SACDIA_API_BASE_URL` HTTPS value ending exactly in `/api/v1`; absent or invalid production configuration fails closed.
+
+## Shared authentication contract
+
+The iOS client uses the same published contract as the web admin and Flutter app:
+
+- `POST /auth/login`
+- `POST /auth/mfa/verify` when the access token carries `mfa_pending`
+- `GET /auth/me` to load canonical `authorization.grants` and `authorization.effective.permissions`
+- `POST /auth/refresh`
+- `POST /auth/logout`
+- `POST /auth/password/reset-request`
+
+Access tokens remain in memory. The opaque refresh credential is stored only in Keychain and restores the session through refresh plus `/auth/me` on launch. A refresh that returns an AAL1 `mfa_pending` token is rejected and clears the stored session instead of silently downgrading assurance. Administrative eligibility uses the same allowed-role policy as the web panel, while feature actions remain governed by effective backend permissions.
 
 ## Current scope
 
 - Native SwiftUI shell adapted for iPhone and iPad
-- Fail-closed sign-in and password-recovery boundaries
+- Shared sign-in, MFA, refresh, logout, and password-recovery contract
 - Typed networking, session coordination, authorization, and operation states
 - Countries CRUD with validation, offline protected reads, and explicit destructive confirmation
 - Evidence Review queue, detail, history, approval, and rejection flows
@@ -57,16 +72,16 @@ For accessibility coverage, the trusted DEBUG fixture applies Dynamic Type throu
 suppresses explicit animation with a transaction for its Reduce Motion scenario; it does not rely
 on undocumented UserDefaults launch flags or try to overwrite the system's read-only preference.
 
-The complete 79-test suite was validated successfully, without warnings, on iOS 26.3 using
+The complete 88-test suite was validated successfully, without warnings, on iOS 26.3.1 using
 an iPhone 17 Pro and an iPad Pro 13-inch (M5). Run the same checks only with explicit
 authorization:
 
 ```sh
 xcodebuild test -project SACDIAAdmin.xcodeproj -scheme SACDIAAdmin \
-  -destination 'platform=iOS Simulator,name=iPhone 17 Pro,OS=26.3'
+  -destination 'platform=iOS Simulator,name=iPhone 17 Pro,OS=latest'
 
 xcodebuild test -project SACDIAAdmin.xcodeproj -scheme SACDIAAdmin \
-  -destination 'platform=iOS Simulator,name=iPad Pro 13-inch (M5),OS=26.3'
+  -destination 'platform=iOS Simulator,name=iPad Pro 13-inch (M5),OS=latest'
 ```
 
 The suite launches scenarios with `-ui-fixture signed-out`, `shell`, `countries-offline`, or

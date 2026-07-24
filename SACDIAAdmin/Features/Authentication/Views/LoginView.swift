@@ -4,16 +4,16 @@ struct LoginView: View {
     @State private var store: LoginStore
     @State private var sheet: SheetDestination?
     private let passwordRecoveryRepository: any PasswordRecoveryRepository
-    private let onAuthenticationOutcome: (AdminAuthenticationOutcome) -> Void
+    private let onAuthenticated: (AuthenticatedAdminSession) -> Void
 
     init(
         store: LoginStore = LoginStore(),
         passwordRecoveryRepository: any PasswordRecoveryRepository = UnavailablePasswordRecoveryRepository(),
-        onAuthenticationOutcome: @escaping (AdminAuthenticationOutcome) -> Void = { _ in }
+        onAuthenticated: @escaping (AuthenticatedAdminSession) -> Void = { _ in }
     ) {
         _store = State(initialValue: store)
         self.passwordRecoveryRepository = passwordRecoveryRepository
-        self.onAuthenticationOutcome = onAuthenticationOutcome
+        self.onAuthenticated = onAuthenticated
     }
 
     var body: some View {
@@ -36,7 +36,7 @@ struct LoginView: View {
             } header: {
                 Text("Acceso administrativo")
             } footer: {
-                Text("El acceso administrativo nativo se activará cuando el contrato público de la API esté disponible.")
+                Text("Usa las mismas credenciales y permisos del panel administrativo SACDIA.")
             }
 
             Section {
@@ -52,7 +52,7 @@ struct LoginView: View {
                     }
                 }
                 .disabled(store.state == .submitting)
-                .accessibilityHint("Inicia el flujo administrativo cuando exista un contrato público compatible.")
+                .accessibilityHint("Inicia sesión con tu cuenta administrativa SACDIA.")
                 .accessibilityIdentifier("login.submit")
 
                 Button("¿Olvidaste tu contraseña?") {
@@ -73,7 +73,9 @@ struct LoginView: View {
         }
         .navigationTitle("SACDIA Admin")
         .onChange(of: store.state) { _, state in
-            if state == .authenticated { onAuthenticationOutcome(.authenticated) }
+            if state == .authenticated, let session = store.authenticatedSession {
+                onAuthenticated(session)
+            }
         }
         .navigationDestination(item: $store.mfaChallenge) { challenge in
             MFAChallengeView(store: store, challenge: challenge)

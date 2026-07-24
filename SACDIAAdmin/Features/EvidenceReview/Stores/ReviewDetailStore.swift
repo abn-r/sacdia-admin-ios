@@ -308,7 +308,7 @@ enum EvidenceReviewStoreError {
                 kind: .authentication,
                 statusCode: nil,
                 code: nil,
-                message: String(localized: "La autenticación administrativa aún no está disponible para esta app."),
+                message: String(localized: "Configura una URL HTTPS válida de la API para continuar."),
                 fieldViolations: []
             )
         }

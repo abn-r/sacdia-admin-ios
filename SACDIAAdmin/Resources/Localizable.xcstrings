@@ -1,177 +1,1922 @@
 {
   "sourceLanguage" : "es",
   "strings" : {
-    "Activo" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Activo" } } } },
-    "Agregar país" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Agregar país" } } } },
-    "Buscar por nombre o abreviatura" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscar por nombre o abreviatura" } } } },
-    "Cancelar" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Cancelar" } } } },
-    "Cargando países…" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Cargando países…" } } } },
-    "Datos del país" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Datos del país" } } } },
-    "Desactivar" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Desactivar" } } } },
-    "Editar" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Editar" } } } },
-    "Gestión" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Gestión" } } } },
-    "Guardar" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Guardar" } } } },
-    "Inactivo" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Inactivo" } } } },
-    "Información" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Información" } } } },
-    "Nuevo país" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Nuevo país" } } } },
-    "Países" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Países" } } } },
-    "Revisiones" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Revisiones" } } } },
-    "Resumen" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Resumen" } } } },
-    "Selecciona un país" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Selecciona un país" } } } },
-    "Sin módulos disponibles" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Sin módulos disponibles" } } } }
-    , "Abreviatura" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Abreviatura" } } } }
-    , "Cargando" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Cargando" } } } }
-    , "Cierra la sesión local y elimina los datos protegidos guardados por la aplicación." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Cierra la sesión local y elimina los datos protegidos guardados por la aplicación." } } } }
-    , "No fue posible completar la limpieza local. Reintenta antes de cerrar la aplicación." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No fue posible completar la limpieza local. Reintenta antes de cerrar la aplicación." } } } }
-    , "Reintentar limpieza local" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Reintentar limpieza local" } } } }
-    , "Crea el primer país cuando tengas permiso." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Crea el primer país cuando tengas permiso." } } } }
-    , "Descartar cambios" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Descartar cambios" } } } }
-    , "Editar país" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Editar país" } } } }
-    , "El nombre es obligatorio." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "El nombre es obligatorio." } } } }
-    , "El servidor rechazará la operación si existen uniones activas." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "El servidor rechazará la operación si existen uniones activas." } } } }
-    , "Error de ejemplo" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Error de ejemplo" } } } }
-    , "Estado" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Estado" } } } }
-    , "No fue posible cargar los países" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No fue posible cargar los países" } } } }
-    , "No hay elementos para mostrar." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No hay elementos para mostrar." } } } }
-    , "No hay países" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No hay países" } } } }
-    , "No tienes permiso para realizar esta operación." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No tienes permiso para realizar esta operación." } } } }
-    , "Nombre" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Nombre" } } } }
-    , "Reintentar" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Reintentar" } } } }
-    , "Resumen operativo" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Resumen operativo" } } } }
-    , "Seguir editando" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Seguir editando" } } } }
-    , "Selecciona un país de la lista para ver sus detalles." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Selecciona un país de la lista para ver sus detalles." } } } }
-    , "Sin conexión. Las modificaciones requieren conexión a internet." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Sin conexión. Las modificaciones requieren conexión a internet." } } } }
-    , "Sin resultados" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Sin resultados" } } } }
-    , "Tu cuenta no tiene permisos para administrar catálogos." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Tu cuenta no tiene permisos para administrar catálogos." } } } }
-    , "¿Descartar cambios?" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "¿Descartar cambios?" } } } }
-    , "¿Desactivar %@?" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "¿Desactivar %@?" } } } }
-    , "El nombre no puede superar 50 caracteres." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "El nombre no puede superar 50 caracteres." } } } }
-    , "La abreviatura es obligatoria." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "La abreviatura es obligatoria." } } } }
-    , "La abreviatura no puede superar 8 caracteres." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "La abreviatura no puede superar 8 caracteres." } } } }
-    , "Esta operación requiere conexión a internet." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Esta operación requiere conexión a internet." } } } }
-    , "La autenticación administrativa aún no está disponible para esta app." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "La autenticación administrativa aún no está disponible para esta app." } } } }
-    , "No fue posible completar la operación." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No fue posible completar la operación." } } } }
-    , "No se puede desactivar el país mientras existan uniones activas." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No se puede desactivar el país mientras existan uniones activas." } } } }
-    , "Acceso administrativo" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Acceso administrativo" } } } }
-    , "Contraseña" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Contraseña" } } } }
-    , "Correo electrónico" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Correo electrónico" } } } }
-    , "El acceso administrativo nativo se activará cuando el contrato público de la API esté disponible." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "El acceso administrativo nativo se activará cuando el contrato público de la API esté disponible." } } } }
-    , "El inicio de sesión administrativo se habilitará cuando exista un contrato público para iOS." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "El inicio de sesión administrativo se habilitará cuando exista un contrato público para iOS." } } } }
-    , "Iniciar sesión" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Iniciar sesión" } } } }
-    , "¿Olvidaste tu contraseña?" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "¿Olvidaste tu contraseña?" } } } }
-    , "Los flujos de revisión se incorporarán en un lote posterior." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Los flujos de revisión se incorporarán en un lote posterior." } } } }
-    , "Los indicadores operativos aparecerán aquí cuando sus contratos estén disponibles." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Los indicadores operativos aparecerán aquí cuando sus contratos estén disponibles." } } } }
-    , "SACDIA Admin" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "SACDIA Admin" } } } }
-    , "Agrega el primer país cuando estés listo." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Agrega el primer país cuando estés listo." } } } }
-    , "Conéctate a internet para cargar países." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Conéctate a internet para cargar países." } } } }
-    , "No hay países disponibles para mostrar." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No hay países disponibles para mostrar." } } } }
-    , "Prueba con otro nombre o abreviatura." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Prueba con otro nombre o abreviatura." } } } }
-    , "Sin conexión" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Sin conexión" } } } }
-    , "Ingresa tu correo electrónico." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Ingresa tu correo electrónico." } } } }
-    , "No pudimos procesar la solicitud. Inténtalo más tarde o contacta a soporte." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No pudimos procesar la solicitud. Inténtalo más tarde o contacta a soporte." } } } }
-    , "Si existe una cuenta con ese correo, recibirás instrucciones para restablecer la contraseña." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Si existe una cuenta con ese correo, recibirás instrucciones para restablecer la contraseña." } } } }
-    , "La respuesta del servidor no fue HTTP." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "La respuesta del servidor no fue HTTP." } } } }
-    , "La ruta de la API no puede estar vacía." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "La ruta de la API no puede estar vacía." } } } }
-    , "No fue posible construir la URL de la API." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No fue posible construir la URL de la API." } } } }
-    , "No fue posible leer la respuesta del servidor." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No fue posible leer la respuesta del servidor." } } } }
-    , "No fue posible establecer una conexión de red." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No fue posible establecer una conexión de red." } } } }
-    , "Te enviaremos instrucciones para restablecer la contraseña. El cambio se completa desde el enlace recibido." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Te enviaremos instrucciones para restablecer la contraseña. El cambio se completa desde el enlace recibido." } } } }
-    , "Enviar instrucciones" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Enviar instrucciones" } } } }
-    , "Recuperar acceso" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Recuperar acceso" } } } }
-    , "Cerrar" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Cerrar" } } } }
-    , "Cerrar sesión" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Cerrar sesión" } } } }
-    , "La verificación en dos pasos protege las operaciones administrativas." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "La verificación en dos pasos protege las operaciones administrativas." } } } }
-    , "Código de verificación" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Código de verificación" } } } }
-    , "Verificar código" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Verificar código" } } } }
-    , "Verificación" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Verificación" } } } }
-    , "Inicia el flujo administrativo cuando exista un contrato público compatible." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Inicia el flujo administrativo cuando exista un contrato público compatible." } } } }
-    , "No fue posible iniciar sesión. Verifica los datos e inténtalo nuevamente." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No fue posible iniciar sesión. Verifica los datos e inténtalo nuevamente." } } } }
-    , "Ingresa el código de verificación completo." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Ingresa el código de verificación completo." } } } }
-    , "La verificación ya no está disponible. Inicia sesión nuevamente." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "La verificación ya no está disponible. Inicia sesión nuevamente." } } } }
-    , "La verificación en dos pasos se habilitará junto con el contrato público para iOS." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "La verificación en dos pasos se habilitará junto con el contrato público para iOS." } } } }
-    , "No fue posible verificar el código. Inténtalo nuevamente." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No fue posible verificar el código. Inténtalo nuevamente." } } } }
-    , "Ingresa correo electrónico y contraseña." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Ingresa correo electrónico y contraseña." } } } }
-    , "Error: %@" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Error: %@" } } } }
-    , "Confirmación: %@" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Confirmación: %@" } } } }
-    , "Actualizar" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Actualizar" } } } }
-    , "Actualizar revisiones pendientes" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Actualizar revisiones pendientes" } } } }
-    , "Aprobar" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Aprobar" } } } }
-    , "Aprobar evidencia" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Aprobar evidencia" } } } }
-    , "Archivos adjuntos" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Archivos adjuntos" } } } }
-    , "Cargando evidencia" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Cargando evidencia" } } } }
-    , "Cargando historial" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Cargando historial" } } } }
-    , "Cargando revisiones" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Cargando revisiones" } } } }
-    , "Clases" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Clases" } } } }
-    , "Comentario de aprobación" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Comentario de aprobación" } } } }
-    , "Comentario opcional" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Comentario opcional" } } } }
-    , "Continuar con aprobación" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Continuar con aprobación" } } } }
-    , "Continuar con rechazo" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Continuar con rechazo" } } } }
-    , "Decisión registrada" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Decisión registrada" } } } }
-    , "Detalle de revisión" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Detalle de revisión" } } } }
-    , "Evidencia" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Evidencia" } } } }
-    , "Formato completado" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Formato completado" } } } }
-    , "Historial" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Historial" } } } }
-    , "Honores" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Honores" } } } }
-    , "Marqué toda la evidencia como revisada" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Marqué toda la evidencia como revisada" } } } }
-    , "Motivo de rechazo" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Motivo de rechazo" } } } }
-    , "No hay archivos adjuntos." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No hay archivos adjuntos." } } } }
-    , "No hay revisiones pendientes" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No hay revisiones pendientes" } } } }
-    , "No hay eventos registrados." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No hay eventos registrados." } } } }
-    , "Mostrando datos guardados sin conexión. Solo lectura." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Mostrando datos guardados sin conexión. Solo lectura." } } } }
-    , "Mostrando datos guardados, solo lectura." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Mostrando datos guardados, solo lectura." } } } }
-    , "Mostrando datos guardados mientras se actualiza." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Mostrando datos guardados mientras se actualiza." } } } }
-    , "No fue posible cargar la evidencia" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No fue posible cargar la evidencia" } } } }
-    , "No fue posible cargar las revisiones" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No fue posible cargar las revisiones" } } } }
-    , "No fue posible cargar el historial." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No fue posible cargar el historial." } } } }
-    , "Página anterior" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Página anterior" } } } }
-    , "Página siguiente" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Página siguiente" } } } }
-    , "Pendientes" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Pendientes" } } } }
-    , "Progreso de requisitos" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Progreso de requisitos" } } } }
-    , "Rechazar" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Rechazar" } } } }
-    , "Rechazar evidencia" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Rechazar evidencia" } } } }
-    , "Selecciona una revisión" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Selecciona una revisión" } } } }
-    , "Todas" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Todas" } } } }
-    , "Tipo de evidencia" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Tipo de evidencia" } } } }
-    , "Abrir archivo \\(file.name)" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir archivo \\(file.name)" } } } }
-    , "Aprobada" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Aprobada" } } } }
-    , "Archivos generales" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Archivos generales" } } } }
-    , "Cuenta eliminada" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Cuenta eliminada" } } } }
-    , "El comentario de aprobación no puede superar 500 caracteres." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "El comentario de aprobación no puede superar 500 caracteres." } } } }
-    , "El motivo de rechazo debe tener entre 1 y 1000 caracteres." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "El motivo de rechazo debe tener entre 1 y 1000 caracteres." } } } }
-    , "El servidor confirmó la actualización de la revisión." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "El servidor confirmó la actualización de la revisión." } } } }
-    , "En progreso" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "En progreso" } } } }
-    , "Enviada" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Enviada" } } } }
-    , "Esta decisión se enviará al servidor y no se puede deshacer desde esta pantalla." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Esta decisión se enviará al servidor y no se puede deshacer desde esta pantalla." } } } }
-    , "Evidencia no disponible" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Evidencia no disponible" } } } }
-    , "Evidencias del requisito" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Evidencias del requisito" } } } }
-    , "Evidencias por requisito" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Evidencias por requisito" } } } }
-    , "Guardando decisión" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Guardando decisión" } } } }
-    , "Guardando decisión…" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Guardando decisión…" } } } }
-    , "Habilita las decisiones de aprobación o rechazo" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Habilita las decisiones de aprobación o rechazo" } } } }
-    , "La aplicación no guarda una copia local del archivo." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "La aplicación no guarda una copia local del archivo." } } } }
-    , "La evidencia seleccionada ya no está disponible." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "La evidencia seleccionada ya no está disponible." } } } }
-    , "La paginación debe comenzar en 1." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "La paginación debe comenzar en 1." } } } }
-    , "La página solicitada no es válida." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "La página solicitada no es válida." } } } }
-    , "No fue posible completar la revisión." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No fue posible completar la revisión." } } } }
-    , "No hay evidencia pendiente para el filtro seleccionado." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No hay evidencia pendiente para el filtro seleccionado." } } } }
-    , "No tienes permiso para revisar evidencias." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No tienes permiso para revisar evidencias." } } } }
-    , "Pendiente de revisión" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Pendiente de revisión" } } } }
-    , "Progreso de requisitos: \\(packet.progress.completedCount) de \\(packet.progress.totalRequirements)" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Progreso de requisitos: \\(packet.progress.completedCount) de \\(packet.progress.totalRequirements)" } } } }
-    , "Página \\(queueStore.page)" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Página \\(queueStore.page)" } } } }
-    , "Rechazada" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Rechazada" } } } }
-    , "Requisito \\(requirement.number)" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Requisito \\(requirement.number)" } } } }
-    , "Revisa la evidencia antes de tomar una decisión." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Revisa la evidencia antes de tomar una decisión." } } } }
-    , "Revisada" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Revisada" } } } }
-    , "Selecciona una evidencia pendiente para revisar sus archivos e historial." : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Selecciona una evidencia pendiente para revisar sus archivos e historial." } } } }
-    , "Sistema" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Sistema" } } } }
-    , "Sin fecha" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Sin fecha" } } } }
-    , "\\(review.fileCount)" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "\\(review.fileCount)" } } } }
-    , "\\(comments.trimmingCharacters(in: .whitespacesAndNewlines).count) de 500" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "\\(comments.trimmingCharacters(in: .whitespacesAndNewlines).count) de 500" } } } }
-    , "\\(packet.progress.completedCount) de \\(packet.progress.totalRequirements)" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "\\(packet.progress.completedCount) de \\(packet.progress.totalRequirements)" } } } }
-    , "\\(reason.trimmingCharacters(in: .whitespacesAndNewlines).count) de 1000" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "\\(reason.trimmingCharacters(in: .whitespacesAndNewlines).count) de 1000" } } } }
-    , "\\(review.entityName), \\(review.memberName), \\(review.fileCount) archivos" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "\\(review.entityName), \\(review.memberName), \\(review.fileCount) archivos" } } } }
-    , "¿Aprobar esta evidencia?" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "¿Aprobar esta evidencia?" } } } }
-    , "¿Rechazar esta evidencia?" : { "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "¿Rechazar esta evidencia?" } } } }
+    "¿Aprobar esta evidencia?" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Aprobar esta evidencia?"
+          }
+        }
+      }
+    },
+    "¿Desactivar %@?" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Desactivar %@?"
+          }
+        }
+      }
+    },
+    "¿Descartar cambios?" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Descartar cambios?"
+          }
+        }
+      }
+    },
+    "¿Olvidaste tu contraseña?" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Olvidaste tu contraseña?"
+          }
+        }
+      }
+    },
+    "¿Rechazar esta evidencia?" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Rechazar esta evidencia?"
+          }
+        }
+      }
+    },
+    "\\(comments.trimmingCharacters(in: .whitespacesAndNewlines).count) de 500" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\\(comments.trimmingCharacters(in: .whitespacesAndNewlines).count) de 500"
+          }
+        }
+      }
+    },
+    "\\(packet.progress.completedCount) de \\(packet.progress.totalRequirements)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\\(packet.progress.completedCount) de \\(packet.progress.totalRequirements)"
+          }
+        }
+      }
+    },
+    "\\(reason.trimmingCharacters(in: .whitespacesAndNewlines).count) de 1000" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\\(reason.trimmingCharacters(in: .whitespacesAndNewlines).count) de 1000"
+          }
+        }
+      }
+    },
+    "\\(review.entityName), \\(review.memberName), \\(review.fileCount) archivos" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\\(review.entityName), \\(review.memberName), \\(review.fileCount) archivos"
+          }
+        }
+      }
+    },
+    "\\(review.fileCount)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\\(review.fileCount)"
+          }
+        }
+      }
+    },
+    "%@ de %@" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ de %2$@"
+          }
+        }
+      }
+    },
+    "%@ de 500" : {
+
+    },
+    "%@ de 1000" : {
+
+    },
+    "Abreviatura" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abreviatura"
+          }
+        }
+      }
+    },
+    "Abrir archivo \\(file.name)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir archivo \\(file.name)"
+          }
+        }
+      }
+    },
+    "Acceso administrativo" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acceso administrativo"
+          }
+        }
+      }
+    },
+    "Activo" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activo"
+          }
+        }
+      }
+    },
+    "Actualizar" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actualizar"
+          }
+        }
+      }
+    },
+    "Actualizar revisiones pendientes" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actualizar revisiones pendientes"
+          }
+        }
+      }
+    },
+    "Administración de SACDIA desde iOS" : {
+
+    },
+    "Agrega el primer país cuando estés listo." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agrega el primer país cuando estés listo."
+          }
+        }
+      }
+    },
+    "Agregar país" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agregar país"
+          }
+        }
+      }
+    },
+    "Aprobada" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aprobada"
+          }
+        }
+      }
+    },
+    "Aprobar" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aprobar"
+          }
+        }
+      }
+    },
+    "Aprobar evidencia" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aprobar evidencia"
+          }
+        }
+      }
+    },
+    "Archivos adjuntos" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Archivos adjuntos"
+          }
+        }
+      }
+    },
+    "Archivos generales" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Archivos generales"
+          }
+        }
+      }
+    },
+    "Buscar por nombre o abreviatura" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscar por nombre o abreviatura"
+          }
+        }
+      }
+    },
+    "Cancelar" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancelar"
+          }
+        }
+      }
+    },
+    "Cargando" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cargando"
+          }
+        }
+      }
+    },
+    "Cargando evidencia" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cargando evidencia"
+          }
+        }
+      }
+    },
+    "Cargando historial" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cargando historial"
+          }
+        }
+      }
+    },
+    "Cargando países…" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cargando países…"
+          }
+        }
+      }
+    },
+    "Cargando revisiones" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cargando revisiones"
+          }
+        }
+      }
+    },
+    "Cerrar" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cerrar"
+          }
+        }
+      }
+    },
+    "Cerrar sesión" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cerrar sesión"
+          }
+        }
+      }
+    },
+    "Cierra la sesión local y elimina los datos protegidos guardados por la aplicación." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cierra la sesión local y elimina los datos protegidos guardados por la aplicación."
+          }
+        }
+      }
+    },
+    "Clases" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clases"
+          }
+        }
+      }
+    },
+    "Código de verificación" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Código de verificación"
+          }
+        }
+      }
+    },
+    "Comentario de aprobación" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comentario de aprobación"
+          }
+        }
+      }
+    },
+    "Comentario opcional" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comentario opcional"
+          }
+        }
+      }
+    },
+    "Conéctate a internet para cargar países." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conéctate a internet para cargar países."
+          }
+        }
+      }
+    },
+    "Configura una URL HTTPS válida de la API para continuar." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configura una URL HTTPS válida de la API para continuar."
+          }
+        }
+      }
+    },
+    "Configura una URL HTTPS válida de la API para iniciar sesión." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configura una URL HTTPS válida de la API para iniciar sesión."
+          }
+        }
+      }
+    },
+    "Configura una URL HTTPS válida de la API para verificar la sesión." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configura una URL HTTPS válida de la API para verificar la sesión."
+          }
+        }
+      }
+    },
+    "Confirmación: %@" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confirmación: %@"
+          }
+        }
+      }
+    },
+    "Continuar con aprobación" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continuar con aprobación"
+          }
+        }
+      }
+    },
+    "Continuar con rechazo" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continuar con rechazo"
+          }
+        }
+      }
+    },
+    "Contraseña" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contraseña"
+          }
+        }
+      }
+    },
+    "Correo electrónico" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Correo electrónico"
+          }
+        }
+      }
+    },
+    "Crea el primer país cuando tengas permiso." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea el primer país cuando tengas permiso."
+          }
+        }
+      }
+    },
+    "Cuenta eliminada" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuenta eliminada"
+          }
+        }
+      }
+    },
+    "Datos del país" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datos del país"
+          }
+        }
+      }
+    },
+    "Decisión registrada" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Decisión registrada"
+          }
+        }
+      }
+    },
+    "Desactivar" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desactivar"
+          }
+        }
+      }
+    },
+    "Descartar cambios" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descartar cambios"
+          }
+        }
+      }
+    },
+    "Detalle de revisión" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detalle de revisión"
+          }
+        }
+      }
+    },
+    "Editar" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editar"
+          }
+        }
+      }
+    },
+    "Editar país" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editar país"
+          }
+        }
+      }
+    },
+    "El comentario de aprobación no puede superar 500 caracteres." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El comentario de aprobación no puede superar 500 caracteres."
+          }
+        }
+      }
+    },
+    "El motivo de rechazo debe tener entre 1 y 1000 caracteres." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El motivo de rechazo debe tener entre 1 y 1000 caracteres."
+          }
+        }
+      }
+    },
+    "El nombre es obligatorio." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El nombre es obligatorio."
+          }
+        }
+      }
+    },
+    "El nombre no puede superar 50 caracteres." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El nombre no puede superar 50 caracteres."
+          }
+        }
+      }
+    },
+    "El servidor confirmó la actualización de la revisión." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El servidor confirmó la actualización de la revisión."
+          }
+        }
+      }
+    },
+    "El servidor no devolvió una sesión válida." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El servidor no devolvió una sesión válida."
+          }
+        }
+      }
+    },
+    "El servidor rechazará la operación si existen uniones activas." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El servidor rechazará la operación si existen uniones activas."
+          }
+        }
+      }
+    },
+    "En progreso" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En progreso"
+          }
+        }
+      }
+    },
+    "Enviada" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enviada"
+          }
+        }
+      }
+    },
+    "Enviar instrucciones" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enviar instrucciones"
+          }
+        }
+      }
+    },
+    "Error de ejemplo" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error de ejemplo"
+          }
+        }
+      }
+    },
+    "Error: %@" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error: %@"
+          }
+        }
+      }
+    },
+    "Esta cuenta no tiene acceso al panel administrativo." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esta cuenta no tiene acceso al panel administrativo."
+          }
+        }
+      }
+    },
+    "Esta decisión se enviará al servidor y no se puede deshacer desde esta pantalla." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esta decisión se enviará al servidor y no se puede deshacer desde esta pantalla."
+          }
+        }
+      }
+    },
+    "Esta operación requiere conexión a internet." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esta operación requiere conexión a internet."
+          }
+        }
+      }
+    },
+    "Estado" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estado"
+          }
+        }
+      }
+    },
+    "Evidencia" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Evidencia"
+          }
+        }
+      }
+    },
+    "Evidencia no disponible" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Evidencia no disponible"
+          }
+        }
+      }
+    },
+    "Evidencias del requisito" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Evidencias del requisito"
+          }
+        }
+      }
+    },
+    "Evidencias por requisito" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Evidencias por requisito"
+          }
+        }
+      }
+    },
+    "Fixture de pruebas activa" : {
+
+    },
+    "Formato completado" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Formato completado"
+          }
+        }
+      }
+    },
+    "Gestión" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestión"
+          }
+        }
+      }
+    },
+    "Guardando decisión" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardando decisión"
+          }
+        }
+      }
+    },
+    "Guardando decisión…" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardando decisión…"
+          }
+        }
+      }
+    },
+    "Guardar" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardar"
+          }
+        }
+      }
+    },
+    "Habilita las decisiones de aprobación o rechazo" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Habilita las decisiones de aprobación o rechazo"
+          }
+        }
+      }
+    },
+    "Historial" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Historial"
+          }
+        }
+      }
+    },
+    "Honores" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Honores"
+          }
+        }
+      }
+    },
+    "Inactivo" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inactivo"
+          }
+        }
+      }
+    },
+    "Información" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Información"
+          }
+        }
+      }
+    },
+    "Ingresa correo electrónico y contraseña." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingresa correo electrónico y contraseña."
+          }
+        }
+      }
+    },
+    "Ingresa el código de verificación completo." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingresa el código de verificación completo."
+          }
+        }
+      }
+    },
+    "Ingresa tu correo electrónico." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingresa tu correo electrónico."
+          }
+        }
+      }
+    },
+    "Inicia sesión con tu cuenta administrativa SACDIA." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inicia sesión con tu cuenta administrativa SACDIA."
+          }
+        }
+      }
+    },
+    "Iniciar sesión" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Iniciar sesión"
+          }
+        }
+      }
+    },
+    "La abreviatura es obligatoria." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La abreviatura es obligatoria."
+          }
+        }
+      }
+    },
+    "La abreviatura no puede superar 8 caracteres." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La abreviatura no puede superar 8 caracteres."
+          }
+        }
+      }
+    },
+    "La aplicación no guarda una copia local del archivo." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La aplicación no guarda una copia local del archivo."
+          }
+        }
+      }
+    },
+    "La base nativa está preparada para comenzar a integrar los flujos administrativos." : {
+
+    },
+    "La evidencia seleccionada ya no está disponible." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La evidencia seleccionada ya no está disponible."
+          }
+        }
+      }
+    },
+    "La página solicitada no es válida." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La página solicitada no es válida."
+          }
+        }
+      }
+    },
+    "La paginación debe comenzar en 1." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La paginación debe comenzar en 1."
+          }
+        }
+      }
+    },
+    "La respuesta del servidor no fue HTTP." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La respuesta del servidor no fue HTTP."
+          }
+        }
+      }
+    },
+    "La ruta de la API no puede estar vacía." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La ruta de la API no puede estar vacía."
+          }
+        }
+      }
+    },
+    "La verificación en dos pasos protege las operaciones administrativas." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La verificación en dos pasos protege las operaciones administrativas."
+          }
+        }
+      }
+    },
+    "La verificación ya no está disponible. Inicia sesión nuevamente." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La verificación ya no está disponible. Inicia sesión nuevamente."
+          }
+        }
+      }
+    },
+    "Los flujos de revisión se incorporarán en un lote posterior." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los flujos de revisión se incorporarán en un lote posterior."
+          }
+        }
+      }
+    },
+    "Los indicadores operativos aparecerán aquí cuando sus contratos estén disponibles." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los indicadores operativos aparecerán aquí cuando sus contratos estén disponibles."
+          }
+        }
+      }
+    },
+    "Marqué toda la evidencia como revisada" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marqué toda la evidencia como revisada"
+          }
+        }
+      }
+    },
+    "Mostrando datos guardados mientras se actualiza." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrando datos guardados mientras se actualiza."
+          }
+        }
+      }
+    },
+    "Mostrando datos guardados sin conexión. Solo lectura." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrando datos guardados sin conexión. Solo lectura."
+          }
+        }
+      }
+    },
+    "Mostrando datos guardados, solo lectura." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrando datos guardados, solo lectura."
+          }
+        }
+      }
+    },
+    "Motivo de rechazo" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Motivo de rechazo"
+          }
+        }
+      }
+    },
+    "No fue posible cargar el historial." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No fue posible cargar el historial."
+          }
+        }
+      }
+    },
+    "No fue posible cargar la evidencia" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No fue posible cargar la evidencia"
+          }
+        }
+      }
+    },
+    "No fue posible cargar las revisiones" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No fue posible cargar las revisiones"
+          }
+        }
+      }
+    },
+    "No fue posible cargar los países" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No fue posible cargar los países"
+          }
+        }
+      }
+    },
+    "No fue posible completar la limpieza local. Reintenta antes de cerrar la aplicación." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No fue posible completar la limpieza local. Reintenta antes de cerrar la aplicación."
+          }
+        }
+      }
+    },
+    "No fue posible completar la operación." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No fue posible completar la operación."
+          }
+        }
+      }
+    },
+    "No fue posible completar la revisión." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No fue posible completar la revisión."
+          }
+        }
+      }
+    },
+    "No fue posible construir la URL de la API." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No fue posible construir la URL de la API."
+          }
+        }
+      }
+    },
+    "No fue posible establecer una conexión de red." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No fue posible establecer una conexión de red."
+          }
+        }
+      }
+    },
+    "No fue posible iniciar sesión. Verifica los datos e inténtalo nuevamente." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No fue posible iniciar sesión. Verifica los datos e inténtalo nuevamente."
+          }
+        }
+      }
+    },
+    "No fue posible leer la respuesta del servidor." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No fue posible leer la respuesta del servidor."
+          }
+        }
+      }
+    },
+    "No fue posible verificar el código. Inténtalo nuevamente." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No fue posible verificar el código. Inténtalo nuevamente."
+          }
+        }
+      }
+    },
+    "No hay archivos adjuntos." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay archivos adjuntos."
+          }
+        }
+      }
+    },
+    "No hay elementos para mostrar." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay elementos para mostrar."
+          }
+        }
+      }
+    },
+    "No hay eventos registrados." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay eventos registrados."
+          }
+        }
+      }
+    },
+    "No hay evidencia pendiente para el filtro seleccionado." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay evidencia pendiente para el filtro seleccionado."
+          }
+        }
+      }
+    },
+    "No hay países" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay países"
+          }
+        }
+      }
+    },
+    "No hay países disponibles para mostrar." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay países disponibles para mostrar."
+          }
+        }
+      }
+    },
+    "No hay revisiones pendientes" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay revisiones pendientes"
+          }
+        }
+      }
+    },
+    "No pudimos procesar la solicitud. Inténtalo más tarde o contacta a soporte." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No pudimos procesar la solicitud. Inténtalo más tarde o contacta a soporte."
+          }
+        }
+      }
+    },
+    "No se puede desactivar el país mientras existan uniones activas." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se puede desactivar el país mientras existan uniones activas."
+          }
+        }
+      }
+    },
+    "No tienes permiso para realizar esta operación." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No tienes permiso para realizar esta operación."
+          }
+        }
+      }
+    },
+    "No tienes permiso para revisar evidencias." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No tienes permiso para revisar evidencias."
+          }
+        }
+      }
+    },
+    "Nombre" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nombre"
+          }
+        }
+      }
+    },
+    "Nuevo país" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nuevo país"
+          }
+        }
+      }
+    },
+    "Página \\(queueStore.page)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Página \\(queueStore.page)"
+          }
+        }
+      }
+    },
+    "Página %@" : {
+
+    },
+    "Página anterior" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Página anterior"
+          }
+        }
+      }
+    },
+    "Página siguiente" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Página siguiente"
+          }
+        }
+      }
+    },
+    "Países" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Países"
+          }
+        }
+      }
+    },
+    "Pendiente de revisión" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pendiente de revisión"
+          }
+        }
+      }
+    },
+    "Pendientes" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pendientes"
+          }
+        }
+      }
+    },
+    "Progreso de requisitos" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Progreso de requisitos"
+          }
+        }
+      }
+    },
+    "Progreso de requisitos: \\(packet.progress.completedCount) de \\(packet.progress.totalRequirements)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Progreso de requisitos: \\(packet.progress.completedCount) de \\(packet.progress.totalRequirements)"
+          }
+        }
+      }
+    },
+    "Prueba con otro nombre o abreviatura." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prueba con otro nombre o abreviatura."
+          }
+        }
+      }
+    },
+    "Rechazada" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechazada"
+          }
+        }
+      }
+    },
+    "Rechazar" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechazar"
+          }
+        }
+      }
+    },
+    "Rechazar evidencia" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechazar evidencia"
+          }
+        }
+      }
+    },
+    "Recuperar acceso" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recuperar acceso"
+          }
+        }
+      }
+    },
+    "Reintentar" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reintentar"
+          }
+        }
+      }
+    },
+    "Reintentar limpieza local" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reintentar limpieza local"
+          }
+        }
+      }
+    },
+    "Requisito \\(requirement.number)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Requisito \\(requirement.number)"
+          }
+        }
+      }
+    },
+    "Restaurando sesión" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restaurando sesión"
+          }
+        }
+      }
+    },
+    "Resumen" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resumen"
+          }
+        }
+      }
+    },
+    "Resumen operativo" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resumen operativo"
+          }
+        }
+      }
+    },
+    "Revisa la evidencia antes de tomar una decisión." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revisa la evidencia antes de tomar una decisión."
+          }
+        }
+      }
+    },
+    "Revisada" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revisada"
+          }
+        }
+      }
+    },
+    "Revisiones" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revisiones"
+          }
+        }
+      }
+    },
+    "SACDIA Admin" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SACDIA Admin"
+          }
+        }
+      }
+    },
+    "Seguir editando" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seguir editando"
+          }
+        }
+      }
+    },
+    "Selecciona un país" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecciona un país"
+          }
+        }
+      }
+    },
+    "Selecciona un país de la lista para ver sus detalles." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecciona un país de la lista para ver sus detalles."
+          }
+        }
+      }
+    },
+    "Selecciona una evidencia pendiente para revisar sus archivos e historial." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecciona una evidencia pendiente para revisar sus archivos e historial."
+          }
+        }
+      }
+    },
+    "Selecciona una revisión" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecciona una revisión"
+          }
+        }
+      }
+    },
+    "Si existe una cuenta con ese correo, recibirás instrucciones para restablecer la contraseña." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si existe una cuenta con ese correo, recibirás instrucciones para restablecer la contraseña."
+          }
+        }
+      }
+    },
+    "Sin conexión" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin conexión"
+          }
+        }
+      }
+    },
+    "Sin conexión. Las modificaciones requieren conexión a internet." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin conexión. Las modificaciones requieren conexión a internet."
+          }
+        }
+      }
+    },
+    "Sin fecha" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin fecha"
+          }
+        }
+      }
+    },
+    "Sin módulos disponibles" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin módulos disponibles"
+          }
+        }
+      }
+    },
+    "Sin resultados" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin resultados"
+          }
+        }
+      }
+    },
+    "Sistema" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sistema"
+          }
+        }
+      }
+    },
+    "Te enviaremos instrucciones para restablecer la contraseña. El cambio se completa desde el enlace recibido." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Te enviaremos instrucciones para restablecer la contraseña. El cambio se completa desde el enlace recibido."
+          }
+        }
+      }
+    },
+    "Tipo de evidencia" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tipo de evidencia"
+          }
+        }
+      }
+    },
+    "Todas" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Todas"
+          }
+        }
+      }
+    },
+    "Tu cuenta no tiene permisos para administrar catálogos." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tu cuenta no tiene permisos para administrar catálogos."
+          }
+        }
+      }
+    },
+    "Usa las mismas credenciales y permisos del panel administrativo SACDIA." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usa las mismas credenciales y permisos del panel administrativo SACDIA."
+          }
+        }
+      }
+    },
+    "Verificación" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verificación"
+          }
+        }
+      }
+    },
+    "Verificar código" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verificar código"
+          }
+        }
+      }
+    }
   },
   "version" : "1.0"
 }
