@@ -31,7 +31,23 @@ enum AppRoute: String, CaseIterable, Hashable, Identifiable, Sendable {
         if authorization.can(.countriesRead)
             || authorization.can(.countriesCreate)
             || authorization.can(.countriesUpdate)
-            || authorization.can(.countriesDelete) {
+            || authorization.can(.countriesDelete)
+            || authorization.can(.unionsRead)
+            || authorization.can(.unionsCreate)
+            || authorization.can(.unionsUpdate)
+            || authorization.can(.unionsDelete)
+            || authorization.can(.localFieldsRead)
+            || authorization.can(.localFieldsCreate)
+            || authorization.can(.localFieldsUpdate)
+            || authorization.can(.localFieldsDelete)
+            || authorization.can(.districtsRead)
+            || authorization.can(.districtsCreate)
+            || authorization.can(.districtsUpdate)
+            || authorization.can(.districtsDelete)
+            || authorization.can(.churchesRead)
+            || authorization.can(.churchesCreate)
+            || authorization.can(.churchesUpdate)
+            || authorization.can(.churchesDelete) {
             routes.append(.management)
         }
         return routes

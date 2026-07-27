@@ -55,8 +55,12 @@ struct ReviewDetailView: View {
     private func detailContent(_ detail: EvidenceReviewDetail) -> some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
-                identitySection(detail)
-                evidenceSection(detail)
+                SacdiaSurface {
+                    identitySection(detail)
+                }
+                SacdiaSurface {
+                    evidenceSection(detail)
+                }
                 ReviewHistoryView(state: store.historyState)
 
                 if case let .failed(error) = store.mutationState {
@@ -65,6 +69,7 @@ struct ReviewDetailView: View {
             }
             .padding()
         }
+        .background(Color.sacdiaCanvas)
         .safeAreaInset(edge: .bottom) {
             decisionBar
         }
@@ -73,12 +78,11 @@ struct ReviewDetailView: View {
     private func identitySection(_ detail: EvidenceReviewDetail) -> some View {
         VStack(alignment: .leading, spacing: 8) {
             Text(detail.item.entityName)
-                .font(.title2.weight(.semibold))
+                .font(.title2.bold())
+                .foregroundStyle(Color.sacdiaTextPrimary)
             Text(detail.item.memberName)
                 .font(.headline)
-            Text(EvidenceReviewPresentation.statusLabel(for: detail.item.status))
-                .font(.subheadline.weight(.medium))
-                .foregroundStyle(.secondary)
+            ReviewStatusBadge(status: detail.item.status)
             if detail.item.memberIsDeleted {
                 Label("Cuenta eliminada", systemImage: "person.crop.circle.badge.xmark")
                     .font(.subheadline)
@@ -95,7 +99,7 @@ struct ReviewDetailView: View {
             }
             if let rejectionReason = detail.item.rejectionReason {
                 Label(rejectionReason, systemImage: "exclamationmark.bubble")
-                    .foregroundStyle(.red)
+                    .foregroundStyle(Color.sacdiaError)
             }
         }
         .accessibilityElement(children: .combine)
@@ -105,7 +109,7 @@ struct ReviewDetailView: View {
     private func evidenceSection(_ detail: EvidenceReviewDetail) -> some View {
         VStack(alignment: .leading, spacing: 16) {
             Text("Evidencia")
-                .font(.title3.weight(.semibold))
+                .font(.title3.bold())
 
             if detail.id.type == .class {
                 EvidenceFilesSection(title: "Archivos adjuntos", files: detail.files)
@@ -118,6 +122,7 @@ struct ReviewDetailView: View {
                     store.markEvidencePresented()
                 }
                 .buttonStyle(.bordered)
+                .tint(Color.sacdiaNavy)
                 .frame(minHeight: 44)
                 .accessibilityHint("Habilita las decisiones de aprobación o rechazo")
                 .accessibilityIdentifier(EvidenceReviewViewIdentifier.markEvidencePresented)
@@ -137,7 +142,7 @@ struct ReviewDetailView: View {
                         decisionKind = .reject
                     }
                     .buttonStyle(.bordered)
-                    .tint(.red)
+                    .tint(Color.sacdiaError)
                     .disabled(!store.canMakeDecision)
                     .accessibilityIdentifier(EvidenceReviewViewIdentifier.reject)
                     Spacer()
@@ -145,6 +150,7 @@ struct ReviewDetailView: View {
                         decisionKind = .approve
                     }
                     .buttonStyle(.borderedProminent)
+                    .tint(Color.sacdiaNavy)
                     .disabled(!store.canMakeDecision)
                     .accessibilityIdentifier(EvidenceReviewViewIdentifier.approve)
                 }
@@ -194,6 +200,7 @@ private struct HonorReviewPacketView: View {
             } currentValueLabel: {
                 Text("\(packet.progress.completedCount) de \(packet.progress.totalRequirements)")
             }
+            .tint(Color.sacdiaGreen)
             .accessibilityLabel("Progreso de requisitos: \(packet.progress.completedCount) de \(packet.progress.totalRequirements)")
 
             if let completedFormatFile = packet.completedFormatFile {
@@ -235,6 +242,7 @@ private struct SecureEvidenceFileRow: View {
                 .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
         }
         .buttonStyle(.bordered)
+        .tint(Color.sacdiaNavy)
         .accessibilityLabel("Abrir archivo \(file.name)")
         .accessibilityHint("La aplicación no guarda una copia local del archivo.")
     }

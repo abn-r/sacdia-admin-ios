@@ -658,6 +658,141 @@ enum CachePolicy: Sendable {
 5. Ejecutar tests únicamente con autorización expresa.
 6. Commit: `test: add iOS admin accessibility UI coverage`.
 
+### Task 10: Expand institutional geography with Unions
+
+**Files:**
+
+- Create: `SACDIAAdmin/Features/Unions/Models/*`
+- Create: `SACDIAAdmin/Features/Unions/Data/*`
+- Create: `SACDIAAdmin/Features/Unions/Validation/UnionValidator.swift`
+- Create: `SACDIAAdmin/Features/Unions/Stores/*`
+- Create: `SACDIAAdmin/Features/Unions/Views/*`
+- Modify: `SACDIAAdmin/Features/Management/Views/ManagementHomeView.swift`
+- Modify: `SACDIAAdmin/Core/Authorization/AuthorizationContext.swift`
+- Modify: `SACDIAAdmin/App/AppContainer.swift`
+- Test: `SACDIAAdminTests/Features/Unions/*`
+
+**Contract:**
+
+- `GET /admin/unions?countryId=&divisionId=`
+- `POST /admin/unions`
+- `PATCH /admin/unions/:unionId`
+- `DELETE /admin/unions/:unionId` como desactivación
+- `GET /admin/countries` y `GET /admin/divisions` como catálogos auxiliares
+- permisos `unions:read|create|update|delete`; los catálogos auxiliares requieren `countries:read`
+- `ADMIN_UNION_HAS_ACTIVE_LOCAL_FIELDS` bloquea la desactivación
+
+**Steps:**
+
+1. Implementar DTOs con `CodingKeys` explícitos y filtros publicados.
+2. Mantener Unions sin persistencia offline; solo Countries conserva caché protegida.
+3. Implementar búsqueda, filtros, list-detail adaptable y formularios con dirty state.
+4. Fallar cerrado cuando falte `countries:read` para resolver padres institucionales.
+5. Añadir tests de contrato, validación, permisos y stores.
+6. Validar estáticamente sin ejecutar build.
+
+### Task 11: Expand institutional geography with Local Fields
+
+**Files:**
+
+- Create: `SACDIAAdmin/Features/LocalFields/Models/*`
+- Create: `SACDIAAdmin/Features/LocalFields/Data/*`
+- Create: `SACDIAAdmin/Features/LocalFields/Validation/LocalFieldValidator.swift`
+- Create: `SACDIAAdmin/Features/LocalFields/Stores/*`
+- Create: `SACDIAAdmin/Features/LocalFields/Views/*`
+- Modify: `SACDIAAdmin/Features/Management/Views/ManagementHomeView.swift`
+- Modify: `SACDIAAdmin/Core/Authorization/AuthorizationContext.swift`
+- Modify: `SACDIAAdmin/App/AppContainer.swift`
+- Test: `SACDIAAdminTests/Features/LocalFields/*`
+
+**Contract:**
+
+- `GET /admin/local-fields?unionId=`
+- `POST /admin/local-fields`
+- `PATCH /admin/local-fields/:localFieldId`
+- `DELETE /admin/local-fields/:localFieldId` como desactivación
+- `GET /admin/unions` como catálogo auxiliar
+- permisos `local_fields:read|create|update|delete`; el catálogo auxiliar requiere `unions:read`
+- `ADMIN_LOCAL_FIELD_HAS_ACTIVE_DISTRICTS` bloquea la desactivación
+
+**Steps:**
+
+1. Implementar DTOs con `CodingKeys` explícitos y el filtro `unionId`.
+2. Mantener Local Fields sin persistencia offline; solo Countries conserva caché protegida.
+3. Implementar búsqueda, filtro, list-detail adaptable y formularios con dirty state.
+4. Fallar cerrado cuando falte `unions:read` para resolver la unión padre.
+5. Añadir tests de contrato, validación, permisos y stores.
+6. Validar estáticamente sin ejecutar build.
+
+### Task 12: Expand institutional geography with Districts
+
+**Files:**
+
+- Create: `SACDIAAdmin/Features/Districts/Models/*`
+- Create: `SACDIAAdmin/Features/Districts/Data/*`
+- Create: `SACDIAAdmin/Features/Districts/Validation/DistrictValidator.swift`
+- Create: `SACDIAAdmin/Features/Districts/Stores/*`
+- Create: `SACDIAAdmin/Features/Districts/Views/*`
+- Modify: `SACDIAAdmin/Features/Management/Views/ManagementHomeView.swift`
+- Modify: `SACDIAAdmin/Core/Authorization/AuthorizationContext.swift`
+- Modify: `SACDIAAdmin/App/AppContainer.swift`
+- Test: `SACDIAAdminTests/Features/Districts/*`
+
+**Contract:**
+
+- `GET /admin/districts?localFieldId=`
+- `POST /admin/districts`
+- `PATCH /admin/districts/:districtId`
+- `DELETE /admin/districts/:districtId` como desactivación
+- `GET /admin/local-fields` como catálogo auxiliar
+- permisos `districts:read|create|update|delete`; el catálogo auxiliar requiere `local_fields:read`
+- `ADMIN_DISTRICT_HAS_ACTIVE_CHURCHES` bloquea la desactivación
+
+**Steps:**
+
+1. Alinear backend, panel y documentación para usar los permisos canónicos `districts:*`.
+2. Implementar DTOs con `districlub_type_id` explícito y el filtro `localFieldId`.
+3. Mantener Districts sin persistencia offline; solo Countries conserva caché protegida.
+4. Implementar búsqueda, filtro, list-detail adaptable y formularios con dirty state.
+5. Fallar cerrado cuando falte `local_fields:read` para resolver el campo local padre.
+6. Añadir tests de contrato, validación, permisos y stores.
+7. Validar estáticamente sin ejecutar build.
+
+### Task 13: Expand institutional geography with Churches
+
+**Files:**
+
+- Create: `SACDIAAdmin/Features/Churches/Models/*`
+- Create: `SACDIAAdmin/Features/Churches/Data/*`
+- Create: `SACDIAAdmin/Features/Churches/Validation/ChurchValidator.swift`
+- Create: `SACDIAAdmin/Features/Churches/Stores/*`
+- Create: `SACDIAAdmin/Features/Churches/Views/*`
+- Modify: `SACDIAAdmin/Features/Management/Views/ManagementHomeView.swift`
+- Modify: `SACDIAAdmin/Core/Authorization/AuthorizationContext.swift`
+- Modify: `SACDIAAdmin/App/AppContainer.swift`
+- Test: `SACDIAAdminTests/Features/Churches/*`
+
+**Contract:**
+
+- `GET /admin/churches?districtId=`
+- `POST /admin/churches`
+- `PATCH /admin/churches/:churchId`
+- `DELETE /admin/churches/:churchId` como desactivación
+- `GET /admin/districts` como catálogo auxiliar
+- permisos `churches:read|create|update|delete`; el catálogo auxiliar requiere `districts:read`
+- `ADMIN_CHURCH_NAME_CONFLICT` identifica nombres duplicados dentro del distrito
+
+**Steps:**
+
+1. Alinear el panel con los permisos canónicos `churches:*`.
+2. Implementar DTOs con `church_id` y `districlub_type_id` explícitos y el filtro `districtId`.
+3. Mantener Churches sin persistencia offline; solo Countries conserva caché protegida.
+4. Implementar búsqueda, filtro, list-detail adaptable y formularios con dirty state.
+5. Fallar cerrado cuando falte `districts:read` para resolver el distrito padre.
+6. Mantener DELETE como desactivación lógica sin inventar conflictos de dependencias.
+7. Añadir tests de contrato, validación, permisos y stores.
+8. Validar estáticamente sin ejecutar build.
+
 ## 17. Definition of done
 
 - No contrato API inventado.

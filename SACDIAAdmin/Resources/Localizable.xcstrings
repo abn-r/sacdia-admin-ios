@@ -127,6 +127,9 @@
     "%@ de 1000" : {
 
     },
+    "%@ módulos disponibles para tu perfil administrativo." : {
+
+    },
     "Abreviatura" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -158,6 +161,9 @@
           }
         }
       }
+    },
+    "Accesos disponibles" : {
+
     },
     "Activo" : {
       "extractionState" : "stale",
@@ -191,6 +197,9 @@
           }
         }
       }
+    },
+    "Administración" : {
+
     },
     "Administración de SACDIA desde iOS" : {
 
@@ -393,7 +402,6 @@
       }
     },
     "Código de verificación" : {
-      "extractionState" : "stale",
       "localizations" : {
         "es" : {
           "stringUnit" : {
@@ -503,7 +511,6 @@
       }
     },
     "Contraseña" : {
-      "extractionState" : "stale",
       "localizations" : {
         "es" : {
           "stringUnit" : {
@@ -514,7 +521,6 @@
       }
     },
     "Correo electrónico" : {
-      "extractionState" : "stale",
       "localizations" : {
         "es" : {
           "stringUnit" : {
@@ -687,6 +693,15 @@
           }
         }
       }
+    },
+    "El servidor rechazará la operación si existen campos locales activos." : {
+
+    },
+    "El servidor rechazará la operación si existen distritos activos." : {
+
+    },
+    "El servidor rechazará la operación si existen iglesias activas." : {
+
     },
     "El servidor rechazará la operación si existen uniones activas." : {
       "localizations" : {
@@ -862,6 +877,9 @@
         }
       }
     },
+    "Gestiona catálogos y revisiones con los mismos permisos del panel SACDIA." : {
+
+    },
     "Guardando decisión" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -1035,6 +1053,9 @@
         }
       }
     },
+    "La aplicación usa los permisos efectivos publicados por el backend." : {
+
+    },
     "La base nativa está preparada para comenzar a integrar los flujos administrativos." : {
 
     },
@@ -1048,6 +1069,9 @@
           }
         }
       }
+    },
+    "La iglesia quedará inactiva." : {
+
     },
     "La página solicitada no es válida." : {
       "extractionState" : "stale",
@@ -1094,6 +1118,7 @@
       }
     },
     "La verificación en dos pasos protege las operaciones administrativas." : {
+      "extractionState" : "stale",
       "localizations" : {
         "es" : {
           "stringUnit" : {
@@ -1102,6 +1127,9 @@
           }
         }
       }
+    },
+    "La verificación protege las operaciones administrativas y confirma que eres tú." : {
+
     },
     "La verificación ya no está disponible. Inicia sesión nuevamente." : {
       "extractionState" : "stale",
@@ -1126,6 +1154,7 @@
       }
     },
     "Los indicadores operativos aparecerán aquí cuando sus contratos estén disponibles." : {
+      "extractionState" : "stale",
       "localizations" : {
         "es" : {
           "stringUnit" : {
@@ -1461,6 +1490,9 @@
         }
       }
     },
+    "Operaciones claras, decisiones seguras" : {
+
+    },
     "Página \\(queueStore.page)" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -1530,6 +1562,9 @@
         }
       }
     },
+    "Permisos sincronizados" : {
+
+    },
     "Progreso de requisitos" : {
       "localizations" : {
         "es" : {
@@ -1560,6 +1595,9 @@
           }
         }
       }
+    },
+    "Prueba con otro nombre." : {
+
     },
     "Rechazada" : {
       "extractionState" : "stale",
@@ -1704,6 +1742,9 @@
         }
       }
     },
+    "SACDIA" : {
+
+    },
     "SACDIA Admin" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -1726,8 +1767,19 @@
         }
       }
     },
+    "Selecciona un campo local" : {
+
+    },
+    "Selecciona un campo local de la lista para ver sus detalles." : {
+
+    },
+    "Selecciona un distrito" : {
+
+    },
+    "Selecciona un distrito de la lista para ver sus detalles." : {
+
+    },
     "Selecciona un país" : {
-      "extractionState" : "stale",
       "localizations" : {
         "es" : {
           "stringUnit" : {
@@ -1747,6 +1799,9 @@
         }
       }
     },
+    "Selecciona una división" : {
+
+    },
     "Selecciona una evidencia pendiente para revisar sus archivos e historial." : {
       "localizations" : {
         "es" : {
@@ -1756,6 +1811,9 @@
           }
         }
       }
+    },
+    "Selecciona una iglesia de la lista para ver sus detalles." : {
+
     },
     "Selecciona una revisión" : {
       "extractionState" : "stale",
@@ -1767,6 +1825,12 @@
           }
         }
       }
+    },
+    "Selecciona una unión" : {
+
+    },
+    "Selecciona una unión de la lista para ver sus detalles." : {
+
     },
     "Si existe una cuenta con ese correo, recibirás instrucciones para restablecer la contraseña." : {
       "extractionState" : "stale",
@@ -1856,7 +1920,6 @@
       }
     },
     "Tipo de evidencia" : {
-      "extractionState" : "stale",
       "localizations" : {
         "es" : {
           "stringUnit" : {
@@ -1876,6 +1939,24 @@
         }
       }
     },
+    "Todas las divisiones" : {
+
+    },
+    "Todas las uniones" : {
+
+    },
+    "Todos los campos locales" : {
+
+    },
+    "Todos los distritos" : {
+
+    },
+    "Todos los países" : {
+
+    },
+    "Tu centro de operaciones" : {
+
+    },
     "Tu cuenta no tiene permisos para administrar catálogos." : {
       "localizations" : {
         "es" : {
@@ -1886,7 +1967,14 @@
         }
       }
     },
+    "Tu sesión está activa, pero no tiene módulos administrativos disponibles." : {
+
+    },
+    "Tus permisos determinan qué operaciones puedes consultar y ejecutar." : {
+
+    },
     "Usa las mismas credenciales y permisos del panel administrativo SACDIA." : {
+      "extractionState" : "stale",
       "localizations" : {
         "es" : {
           "stringUnit" : {

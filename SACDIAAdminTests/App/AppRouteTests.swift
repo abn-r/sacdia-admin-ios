@@ -31,8 +31,31 @@ struct AppRouteTests {
     @Test func showsReviewsOnlyForThePublishedReviewRoles() {
         let coordinator = AuthorizationContext(permissions: [], globalRoles: ["coordinator"])
         let countriesReader = AuthorizationContext(permissions: [.countriesRead])
+        let unionsReader = AuthorizationContext(permissions: [.unionsRead])
+        let localFieldsReader = AuthorizationContext(
+            permissions: [.localFieldsRead]
+        )
+        let districtsReader = AuthorizationContext(
+            permissions: [.districtsRead]
+        )
+        let churchesReader = AuthorizationContext(
+            permissions: [.churchesRead]
+        )
 
         #expect(AppRoute.visible(for: coordinator) == [.dashboard, .reviews])
         #expect(AppRoute.visible(for: countriesReader) == [.dashboard, .management])
+        #expect(AppRoute.visible(for: unionsReader) == [.dashboard, .management])
+        #expect(
+            AppRoute.visible(for: localFieldsReader)
+                == [.dashboard, .management]
+        )
+        #expect(
+            AppRoute.visible(for: districtsReader)
+                == [.dashboard, .management]
+        )
+        #expect(
+            AppRoute.visible(for: churchesReader)
+                == [.dashboard, .management]
+        )
     }
 }

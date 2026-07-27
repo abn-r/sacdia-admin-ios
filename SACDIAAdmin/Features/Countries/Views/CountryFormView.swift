@@ -28,6 +28,9 @@ struct CountryFormView: View {
                 }
                 if case let .failed(error) = store.mutationState { Section { OperationInlineErrorView(error: error, retry: nil, message: nil) } }
             }
+            .scrollContentBackground(.hidden)
+            .background(Color.sacdiaCanvas)
+            .tint(Color.sacdiaCoral)
             .navigationTitle(country == nil ? "Nuevo país" : "Editar país")
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button("Cancelar") { if store.isDirty { confirmsDiscard = true } else { dismiss() } }.frame(minHeight: DesignTokens.controlMinimumHeight).accessibilityIdentifier("countries-form-cancel") }

@@ -7,6 +7,22 @@ struct Permission: Hashable, Sendable {
     static let countriesCreate = Permission(rawValue: "countries:create")
     static let countriesUpdate = Permission(rawValue: "countries:update")
     static let countriesDelete = Permission(rawValue: "countries:delete")
+    static let unionsRead = Permission(rawValue: "unions:read")
+    static let unionsCreate = Permission(rawValue: "unions:create")
+    static let unionsUpdate = Permission(rawValue: "unions:update")
+    static let unionsDelete = Permission(rawValue: "unions:delete")
+    static let localFieldsRead = Permission(rawValue: "local_fields:read")
+    static let localFieldsCreate = Permission(rawValue: "local_fields:create")
+    static let localFieldsUpdate = Permission(rawValue: "local_fields:update")
+    static let localFieldsDelete = Permission(rawValue: "local_fields:delete")
+    static let districtsRead = Permission(rawValue: "districts:read")
+    static let districtsCreate = Permission(rawValue: "districts:create")
+    static let districtsUpdate = Permission(rawValue: "districts:update")
+    static let districtsDelete = Permission(rawValue: "districts:delete")
+    static let churchesRead = Permission(rawValue: "churches:read")
+    static let churchesCreate = Permission(rawValue: "churches:create")
+    static let churchesUpdate = Permission(rawValue: "churches:update")
+    static let churchesDelete = Permission(rawValue: "churches:delete")
 }
 
 struct AuthorizationContext: Sendable, Equatable {

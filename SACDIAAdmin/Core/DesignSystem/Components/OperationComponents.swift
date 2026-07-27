@@ -7,7 +7,7 @@ struct FieldErrorView: View {
         if let issue {
             Label(issue.message, systemImage: "exclamationmark.circle")
                 .font(.footnote)
-                .foregroundStyle(.red)
+                .foregroundStyle(Color.sacdiaError)
                 .accessibilityLabel(Text("Error: \(issue.message)"))
                 .accessibilityIdentifier("field-error-\(issue.field ?? "global")")
         }
@@ -18,9 +18,14 @@ struct OfflineBanner: View {
     var body: some View {
         Label("Sin conexión. Las modificaciones requieren conexión a internet.", systemImage: "wifi.slash")
             .font(.footnote)
+            .foregroundStyle(Color.sacdiaTextPrimary)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .padding(DesignTokens.compactSpacing)
-            .background(.quaternary, in: .rect(cornerRadius: 8))
+            .padding(DesignTokens.Spacing.medium)
+            .background(Color.sacdiaYellow.opacity(0.2), in: .rect(cornerRadius: DesignTokens.Radius.control))
+            .overlay {
+                RoundedRectangle(cornerRadius: DesignTokens.Radius.control)
+                    .stroke(Color.sacdiaYellow.opacity(0.55))
+            }
             .accessibilityAddTraits(.isStaticText)
     }
 }
@@ -29,9 +34,19 @@ struct StatusBadge: View {
     let isActive: Bool
 
     var body: some View {
-        Text(isActive ? "Activo" : "Inactivo")
-            .font(.caption.weight(.medium))
-            .foregroundStyle(isActive ? .green : .secondary)
+        Label(isActive ? "Activo" : "Inactivo", systemImage: isActive ? "checkmark.circle.fill" : "pause.circle.fill")
+            .font(.caption.bold())
+            .foregroundStyle(Color.sacdiaTextPrimary)
+            .padding(.horizontal, DesignTokens.Spacing.small)
+            .padding(.vertical, DesignTokens.Spacing.xSmall)
+            .background(
+                isActive ? Color.sacdiaGreen.opacity(0.22) : Color.sacdiaSurfaceMuted,
+                in: .capsule
+            )
+            .overlay {
+                Capsule()
+                    .stroke(isActive ? Color.sacdiaGreen.opacity(0.45) : Color.sacdiaBorder)
+            }
             .accessibilityLabel(Text(isActive ? "Estado: activo" : "Estado: inactivo"))
     }
 }
@@ -43,7 +58,7 @@ struct ReviewActionBar: View {
 
     var body: some View {
         Button(primaryTitle, action: primaryAction)
-            .buttonStyle(.borderedProminent)
+            .buttonStyle(SacdiaPrimaryButtonStyle())
             .disabled(!isPrimaryEnabled)
             .frame(minHeight: DesignTokens.controlMinimumHeight)
     }
@@ -55,6 +70,7 @@ struct OperationLoadingView: View {
         ContentUnavailableView {
             VStack(spacing: DesignTokens.compactSpacing) {
                 ProgressView()
+                    .tint(Color.sacdiaCoral)
                 Text(title)
             }
         }
@@ -99,7 +115,7 @@ struct OperationInlineErrorView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: DesignTokens.compactSpacing) {
             Label(message ?? error.message, systemImage: "exclamationmark.triangle")
-                .foregroundStyle(.red).accessibilityLabel(Text("Error: \(message ?? error.message)"))
+                .foregroundStyle(Color.sacdiaError).accessibilityLabel(Text("Error: \(message ?? error.message)"))
             if let retry { Button("Reintentar", action: retry).frame(minHeight: DesignTokens.controlMinimumHeight) }
         }
     }

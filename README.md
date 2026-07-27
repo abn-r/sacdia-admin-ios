@@ -46,11 +46,31 @@ Access tokens remain in memory. The opaque refresh credential is stored only in 
 ## Current scope
 
 - Native SwiftUI shell adapted for iPhone and iPad
+- Semantic SACDIA visual system with light/dark assets for coral, green, yellow, navy, surfaces, text, borders, and actions
+- Native iOS 26 navigation chrome through SwiftUI, with iOS 18-compatible content surfaces and controls
 - Shared sign-in, MFA, refresh, logout, and password-recovery contract
 - Typed networking, session coordination, authorization, and operation states
 - Countries CRUD with validation, offline protected reads, and explicit destructive confirmation
+- Unions CRUD with country/division filters, parent lookups, permission-aware forms, and safe deactivation
+- Local Fields CRUD with union filters, canonical permissions, and active-district conflict handling
+- Districts CRUD with local-field filters, canonical permissions, and active-church conflict handling
+- Churches CRUD with district filters, canonical permissions, and online-only soft deactivation
 - Evidence Review queue, detail, history, approval, and rejection flows
 - Swift Testing unit/integration coverage and deterministic XCUITest accessibility scenarios
+
+## Visual system
+
+The iOS client uses the same verified SACDIA identity as the Flutter app:
+
+- Coral `#F06151`
+- Green `#4FBF9F`
+- Yellow `#FBBD5E`
+- Navy `#183651`
+
+Views consume semantic asset colors rather than hexadecimal values. Navigation, tab bars,
+toolbars, sheets, and transitions remain native so iOS 26 can provide Liquid Glass without
+applying custom glass to forms, rows, or full-screen backgrounds. Dynamic Type, Reduce Motion,
+dark mode, and text-plus-symbol status indicators remain part of the design contract.
 
 ## Protected read cache
 
@@ -72,9 +92,10 @@ For accessibility coverage, the trusted DEBUG fixture applies Dynamic Type throu
 suppresses explicit animation with a transaction for its Reduce Motion scenario; it does not rely
 on undocumented UserDefaults launch flags or try to overwrite the system's read-only preference.
 
-The complete 88-test suite was validated successfully, without warnings, on iOS 26.3.1 using
-an iPhone 17 Pro and an iPad Pro 13-inch (M5). Run the same checks only with explicit
-authorization:
+The 88-test baseline suite was validated successfully, without warnings, on iOS 26.3.1 using
+an iPhone 17 Pro and an iPad Pro 13-inch (M5). The Unions, Local Fields, Districts, and Churches
+slices add thirty-two focused tests that still require an explicitly authorized test run. Run the
+complete checks only with explicit authorization:
 
 ```sh
 xcodebuild test -project SACDIAAdmin.xcodeproj -scheme SACDIAAdmin \

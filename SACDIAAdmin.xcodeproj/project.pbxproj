@@ -106,6 +106,75 @@
 		C90000000000000000000013 /* EvidenceReviewAccessibilityUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C90000000000000000000043 /* EvidenceReviewAccessibilityUITests.swift */; };
 		C90000000000000000000014 /* AdaptiveAccessibilityUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C90000000000000000000044 /* AdaptiveAccessibilityUITests.swift */; };
 		C90000000000000000000015 /* UITestFixtureLaunch.swift in Sources */ = {isa = PBXBuildFile; fileRef = C90000000000000000000045 /* UITestFixtureLaunch.swift */; };
+		D10000000000000000000001 /* SacdiaSurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20000000000000000000001 /* SacdiaSurface.swift */; };
+		D10000000000000000000002 /* SacdiaBrandMark.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20000000000000000000002 /* SacdiaBrandMark.swift */; };
+		D10000000000000000000003 /* SacdiaPrimaryButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20000000000000000000003 /* SacdiaPrimaryButtonStyle.swift */; };
+		D10000000000000000000004 /* SacdiaTextFieldStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20000000000000000000004 /* SacdiaTextFieldStyle.swift */; };
+		D10000000000000000000005 /* DashboardHeroView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20000000000000000000005 /* DashboardHeroView.swift */; };
+		D10000000000000000000006 /* DashboardCapabilityCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20000000000000000000006 /* DashboardCapabilityCard.swift */; };
+		D10000000000000000000007 /* CountryRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20000000000000000000007 /* CountryRowView.swift */; };
+		D10000000000000000000008 /* ReviewQueueRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20000000000000000000008 /* ReviewQueueRow.swift */; };
+		D10000000000000000000009 /* ReviewStatusBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20000000000000000000009 /* ReviewStatusBadge.swift */; };
+		E10000000000000000000001 /* Union.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20000000000000000000001 /* Union.swift */; };
+		E10000000000000000000002 /* UnionDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20000000000000000000002 /* UnionDraft.swift */; };
+		E10000000000000000000003 /* UnionsEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20000000000000000000003 /* UnionsEndpoint.swift */; };
+		E10000000000000000000004 /* UnionsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20000000000000000000004 /* UnionsRepository.swift */; };
+		E10000000000000000000005 /* UnionValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20000000000000000000005 /* UnionValidator.swift */; };
+		E10000000000000000000006 /* UnionsListStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20000000000000000000006 /* UnionsListStore.swift */; };
+		E10000000000000000000007 /* UnionFormStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20000000000000000000007 /* UnionFormStore.swift */; };
+		E10000000000000000000008 /* UnionRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20000000000000000000008 /* UnionRowView.swift */; };
+		E10000000000000000000009 /* UnionsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20000000000000000000009 /* UnionsListView.swift */; };
+		E1000000000000000000000A /* UnionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2000000000000000000000A /* UnionDetailView.swift */; };
+		E1000000000000000000000B /* UnionFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2000000000000000000000B /* UnionFormView.swift */; };
+		E30000000000000000000001 /* UnionValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E40000000000000000000001 /* UnionValidatorTests.swift */; };
+		E30000000000000000000002 /* UnionsRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E40000000000000000000002 /* UnionsRepositoryTests.swift */; };
+		E30000000000000000000003 /* UnionsStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E40000000000000000000003 /* UnionsStoreTests.swift */; };
+		E30000000000000000000004 /* HTTPUnionsRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E40000000000000000000004 /* HTTPUnionsRepositoryTests.swift */; };
+		F10000000000000000000001 /* LocalField.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000001 /* LocalField.swift */; };
+		F10000000000000000000002 /* LocalFieldDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000002 /* LocalFieldDraft.swift */; };
+		F10000000000000000000003 /* LocalFieldsEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000003 /* LocalFieldsEndpoint.swift */; };
+		F10000000000000000000004 /* LocalFieldsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000004 /* LocalFieldsRepository.swift */; };
+		F10000000000000000000005 /* LocalFieldValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000005 /* LocalFieldValidator.swift */; };
+		F10000000000000000000006 /* LocalFieldsListStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000006 /* LocalFieldsListStore.swift */; };
+		F10000000000000000000007 /* LocalFieldFormStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000007 /* LocalFieldFormStore.swift */; };
+		F10000000000000000000008 /* LocalFieldRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000008 /* LocalFieldRowView.swift */; };
+		F10000000000000000000009 /* LocalFieldsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000000000000000000009 /* LocalFieldsListView.swift */; };
+		F1000000000000000000000A /* LocalFieldDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2000000000000000000000A /* LocalFieldDetailView.swift */; };
+		F1000000000000000000000B /* LocalFieldFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2000000000000000000000B /* LocalFieldFormView.swift */; };
+		F30000000000000000000001 /* LocalFieldValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000001 /* LocalFieldValidatorTests.swift */; };
+		F30000000000000000000002 /* LocalFieldsRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000002 /* LocalFieldsRepositoryTests.swift */; };
+		F30000000000000000000003 /* LocalFieldsStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000003 /* LocalFieldsStoreTests.swift */; };
+		F30000000000000000000004 /* HTTPLocalFieldsRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000004 /* HTTPLocalFieldsRepositoryTests.swift */; };
+		F50000000000000000000001 /* District.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60000000000000000000001 /* District.swift */; };
+		F50000000000000000000002 /* DistrictDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60000000000000000000002 /* DistrictDraft.swift */; };
+		F50000000000000000000003 /* DistrictsEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60000000000000000000003 /* DistrictsEndpoint.swift */; };
+		F50000000000000000000004 /* DistrictsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60000000000000000000004 /* DistrictsRepository.swift */; };
+		F50000000000000000000005 /* DistrictValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60000000000000000000005 /* DistrictValidator.swift */; };
+		F50000000000000000000006 /* DistrictsListStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60000000000000000000006 /* DistrictsListStore.swift */; };
+		F50000000000000000000007 /* DistrictFormStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60000000000000000000007 /* DistrictFormStore.swift */; };
+		F50000000000000000000008 /* DistrictRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60000000000000000000008 /* DistrictRowView.swift */; };
+		F50000000000000000000009 /* DistrictsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60000000000000000000009 /* DistrictsListView.swift */; };
+		F5000000000000000000000A /* DistrictDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6000000000000000000000A /* DistrictDetailView.swift */; };
+		F5000000000000000000000B /* DistrictFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6000000000000000000000B /* DistrictFormView.swift */; };
+		F70000000000000000000001 /* DistrictValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F80000000000000000000001 /* DistrictValidatorTests.swift */; };
+		F70000000000000000000002 /* DistrictsRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F80000000000000000000002 /* DistrictsRepositoryTests.swift */; };
+		F70000000000000000000003 /* DistrictsStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F80000000000000000000003 /* DistrictsStoreTests.swift */; };
+		F70000000000000000000004 /* HTTPDistrictsRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F80000000000000000000004 /* HTTPDistrictsRepositoryTests.swift */; };
+		F90000000000000000000001 /* Church.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000001 /* Church.swift */; };
+		F90000000000000000000002 /* ChurchDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000002 /* ChurchDraft.swift */; };
+		F90000000000000000000003 /* ChurchesEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000003 /* ChurchesEndpoint.swift */; };
+		F90000000000000000000004 /* ChurchesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000004 /* ChurchesRepository.swift */; };
+		F90000000000000000000005 /* ChurchValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000005 /* ChurchValidator.swift */; };
+		F90000000000000000000006 /* ChurchesListStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000006 /* ChurchesListStore.swift */; };
+		F90000000000000000000007 /* ChurchFormStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000007 /* ChurchFormStore.swift */; };
+		F90000000000000000000008 /* ChurchRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000008 /* ChurchRowView.swift */; };
+		F90000000000000000000009 /* ChurchesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000009 /* ChurchesListView.swift */; };
+		F9000000000000000000000A /* ChurchDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA000000000000000000000A /* ChurchDetailView.swift */; };
+		F9000000000000000000000B /* ChurchFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA000000000000000000000B /* ChurchFormView.swift */; };
+		FB0000000000000000000001 /* ChurchValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000001 /* ChurchValidatorTests.swift */; };
+		FB0000000000000000000002 /* ChurchesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000002 /* ChurchesRepositoryTests.swift */; };
+		FB0000000000000000000003 /* ChurchesStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000003 /* ChurchesStoreTests.swift */; };
+		FB0000000000000000000004 /* HTTPChurchesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000004 /* HTTPChurchesRepositoryTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -227,6 +296,75 @@
 		B0110000000000000000000C /* EvidenceReviewViewIdentifierTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/EvidenceReview/EvidenceReviewViewIdentifierTests.swift; sourceTree = "<group>"; };
 		B0110000000000000000000D /* CountriesReadCacheTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Countries/CountriesReadCacheTests.swift; sourceTree = "<group>"; };
 		B0110000000000000000000E /* AppCacheLifecycleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/AppCacheLifecycleTests.swift; sourceTree = "<group>"; };
+		D20000000000000000000001 /* SacdiaSurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/DesignSystem/Components/SacdiaSurface.swift; sourceTree = "<group>"; };
+		D20000000000000000000002 /* SacdiaBrandMark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/DesignSystem/Components/SacdiaBrandMark.swift; sourceTree = "<group>"; };
+		D20000000000000000000003 /* SacdiaPrimaryButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/DesignSystem/Components/SacdiaPrimaryButtonStyle.swift; sourceTree = "<group>"; };
+		D20000000000000000000004 /* SacdiaTextFieldStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/DesignSystem/Components/SacdiaTextFieldStyle.swift; sourceTree = "<group>"; };
+		D20000000000000000000005 /* DashboardHeroView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dashboard/Views/DashboardHeroView.swift; sourceTree = "<group>"; };
+		D20000000000000000000006 /* DashboardCapabilityCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Dashboard/Views/DashboardCapabilityCard.swift; sourceTree = "<group>"; };
+		D20000000000000000000007 /* CountryRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Countries/Views/CountryRowView.swift; sourceTree = "<group>"; };
+		D20000000000000000000008 /* ReviewQueueRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/EvidenceReview/Views/ReviewQueueRow.swift; sourceTree = "<group>"; };
+		D20000000000000000000009 /* ReviewStatusBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/EvidenceReview/Views/ReviewStatusBadge.swift; sourceTree = "<group>"; };
+		E20000000000000000000001 /* Union.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Unions/Models/Union.swift; sourceTree = "<group>"; };
+		E20000000000000000000002 /* UnionDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Unions/Models/UnionDraft.swift; sourceTree = "<group>"; };
+		E20000000000000000000003 /* UnionsEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Unions/Data/UnionsEndpoint.swift; sourceTree = "<group>"; };
+		E20000000000000000000004 /* UnionsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Unions/Data/UnionsRepository.swift; sourceTree = "<group>"; };
+		E20000000000000000000005 /* UnionValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Unions/Validation/UnionValidator.swift; sourceTree = "<group>"; };
+		E20000000000000000000006 /* UnionsListStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Unions/Stores/UnionsListStore.swift; sourceTree = "<group>"; };
+		E20000000000000000000007 /* UnionFormStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Unions/Stores/UnionFormStore.swift; sourceTree = "<group>"; };
+		E20000000000000000000008 /* UnionRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Unions/Views/UnionRowView.swift; sourceTree = "<group>"; };
+		E20000000000000000000009 /* UnionsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Unions/Views/UnionsListView.swift; sourceTree = "<group>"; };
+		E2000000000000000000000A /* UnionDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Unions/Views/UnionDetailView.swift; sourceTree = "<group>"; };
+		E2000000000000000000000B /* UnionFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Unions/Views/UnionFormView.swift; sourceTree = "<group>"; };
+		E40000000000000000000001 /* UnionValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Unions/UnionValidatorTests.swift; sourceTree = "<group>"; };
+		E40000000000000000000002 /* UnionsRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Unions/UnionsRepositoryTests.swift; sourceTree = "<group>"; };
+		E40000000000000000000003 /* UnionsStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Unions/UnionsStoreTests.swift; sourceTree = "<group>"; };
+		E40000000000000000000004 /* HTTPUnionsRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Unions/HTTPUnionsRepositoryTests.swift; sourceTree = "<group>"; };
+		F20000000000000000000001 /* LocalField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/LocalFields/Models/LocalField.swift; sourceTree = "<group>"; };
+		F20000000000000000000002 /* LocalFieldDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/LocalFields/Models/LocalFieldDraft.swift; sourceTree = "<group>"; };
+		F20000000000000000000003 /* LocalFieldsEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/LocalFields/Data/LocalFieldsEndpoint.swift; sourceTree = "<group>"; };
+		F20000000000000000000004 /* LocalFieldsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/LocalFields/Data/LocalFieldsRepository.swift; sourceTree = "<group>"; };
+		F20000000000000000000005 /* LocalFieldValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/LocalFields/Validation/LocalFieldValidator.swift; sourceTree = "<group>"; };
+		F20000000000000000000006 /* LocalFieldsListStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/LocalFields/Stores/LocalFieldsListStore.swift; sourceTree = "<group>"; };
+		F20000000000000000000007 /* LocalFieldFormStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/LocalFields/Stores/LocalFieldFormStore.swift; sourceTree = "<group>"; };
+		F20000000000000000000008 /* LocalFieldRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/LocalFields/Views/LocalFieldRowView.swift; sourceTree = "<group>"; };
+		F20000000000000000000009 /* LocalFieldsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/LocalFields/Views/LocalFieldsListView.swift; sourceTree = "<group>"; };
+		F2000000000000000000000A /* LocalFieldDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/LocalFields/Views/LocalFieldDetailView.swift; sourceTree = "<group>"; };
+		F2000000000000000000000B /* LocalFieldFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/LocalFields/Views/LocalFieldFormView.swift; sourceTree = "<group>"; };
+		F40000000000000000000001 /* LocalFieldValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/LocalFields/LocalFieldValidatorTests.swift; sourceTree = "<group>"; };
+		F40000000000000000000002 /* LocalFieldsRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/LocalFields/LocalFieldsRepositoryTests.swift; sourceTree = "<group>"; };
+		F40000000000000000000003 /* LocalFieldsStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/LocalFields/LocalFieldsStoreTests.swift; sourceTree = "<group>"; };
+		F40000000000000000000004 /* HTTPLocalFieldsRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/LocalFields/HTTPLocalFieldsRepositoryTests.swift; sourceTree = "<group>"; };
+		F60000000000000000000001 /* District.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Districts/Models/District.swift; sourceTree = "<group>"; };
+		F60000000000000000000002 /* DistrictDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Districts/Models/DistrictDraft.swift; sourceTree = "<group>"; };
+		F60000000000000000000003 /* DistrictsEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Districts/Data/DistrictsEndpoint.swift; sourceTree = "<group>"; };
+		F60000000000000000000004 /* DistrictsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Districts/Data/DistrictsRepository.swift; sourceTree = "<group>"; };
+		F60000000000000000000005 /* DistrictValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Districts/Validation/DistrictValidator.swift; sourceTree = "<group>"; };
+		F60000000000000000000006 /* DistrictsListStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Districts/Stores/DistrictsListStore.swift; sourceTree = "<group>"; };
+		F60000000000000000000007 /* DistrictFormStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Districts/Stores/DistrictFormStore.swift; sourceTree = "<group>"; };
+		F60000000000000000000008 /* DistrictRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Districts/Views/DistrictRowView.swift; sourceTree = "<group>"; };
+		F60000000000000000000009 /* DistrictsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Districts/Views/DistrictsListView.swift; sourceTree = "<group>"; };
+		F6000000000000000000000A /* DistrictDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Districts/Views/DistrictDetailView.swift; sourceTree = "<group>"; };
+		F6000000000000000000000B /* DistrictFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Districts/Views/DistrictFormView.swift; sourceTree = "<group>"; };
+		F80000000000000000000001 /* DistrictValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Districts/DistrictValidatorTests.swift; sourceTree = "<group>"; };
+		F80000000000000000000002 /* DistrictsRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Districts/DistrictsRepositoryTests.swift; sourceTree = "<group>"; };
+		F80000000000000000000003 /* DistrictsStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Districts/DistrictsStoreTests.swift; sourceTree = "<group>"; };
+		F80000000000000000000004 /* HTTPDistrictsRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Districts/HTTPDistrictsRepositoryTests.swift; sourceTree = "<group>"; };
+		FA0000000000000000000001 /* Church.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Churches/Models/Church.swift; sourceTree = "<group>"; };
+		FA0000000000000000000002 /* ChurchDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Churches/Models/ChurchDraft.swift; sourceTree = "<group>"; };
+		FA0000000000000000000003 /* ChurchesEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Churches/Data/ChurchesEndpoint.swift; sourceTree = "<group>"; };
+		FA0000000000000000000004 /* ChurchesRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Churches/Data/ChurchesRepository.swift; sourceTree = "<group>"; };
+		FA0000000000000000000005 /* ChurchValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Churches/Validation/ChurchValidator.swift; sourceTree = "<group>"; };
+		FA0000000000000000000006 /* ChurchesListStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Churches/Stores/ChurchesListStore.swift; sourceTree = "<group>"; };
+		FA0000000000000000000007 /* ChurchFormStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Churches/Stores/ChurchFormStore.swift; sourceTree = "<group>"; };
+		FA0000000000000000000008 /* ChurchRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Churches/Views/ChurchRowView.swift; sourceTree = "<group>"; };
+		FA0000000000000000000009 /* ChurchesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Churches/Views/ChurchesListView.swift; sourceTree = "<group>"; };
+		FA000000000000000000000A /* ChurchDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Churches/Views/ChurchDetailView.swift; sourceTree = "<group>"; };
+		FA000000000000000000000B /* ChurchFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Churches/Views/ChurchFormView.swift; sourceTree = "<group>"; };
+		FC0000000000000000000001 /* ChurchValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Churches/ChurchValidatorTests.swift; sourceTree = "<group>"; };
+		FC0000000000000000000002 /* ChurchesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Churches/ChurchesRepositoryTests.swift; sourceTree = "<group>"; };
+		FC0000000000000000000003 /* ChurchesStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Churches/ChurchesStoreTests.swift; sourceTree = "<group>"; };
+		FC0000000000000000000004 /* HTTPChurchesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Churches/HTTPChurchesRepositoryTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -282,6 +420,59 @@
 				B01000000000000000000002 /* OperationState.swift */,
 				B01000000000000000000003 /* DesignTokens.swift */,
 				B01000000000000000000004 /* OperationComponents.swift */,
+				D20000000000000000000001 /* SacdiaSurface.swift */,
+				D20000000000000000000002 /* SacdiaBrandMark.swift */,
+				D20000000000000000000003 /* SacdiaPrimaryButtonStyle.swift */,
+				D20000000000000000000004 /* SacdiaTextFieldStyle.swift */,
+				D20000000000000000000005 /* DashboardHeroView.swift */,
+				D20000000000000000000006 /* DashboardCapabilityCard.swift */,
+				D20000000000000000000007 /* CountryRowView.swift */,
+				D20000000000000000000008 /* ReviewQueueRow.swift */,
+				D20000000000000000000009 /* ReviewStatusBadge.swift */,
+				E20000000000000000000001 /* Union.swift */,
+				E20000000000000000000002 /* UnionDraft.swift */,
+				E20000000000000000000003 /* UnionsEndpoint.swift */,
+				E20000000000000000000004 /* UnionsRepository.swift */,
+				E20000000000000000000005 /* UnionValidator.swift */,
+				E20000000000000000000006 /* UnionsListStore.swift */,
+				E20000000000000000000007 /* UnionFormStore.swift */,
+				E20000000000000000000008 /* UnionRowView.swift */,
+				E20000000000000000000009 /* UnionsListView.swift */,
+				E2000000000000000000000A /* UnionDetailView.swift */,
+				E2000000000000000000000B /* UnionFormView.swift */,
+				F20000000000000000000001 /* LocalField.swift */,
+				F20000000000000000000002 /* LocalFieldDraft.swift */,
+				F20000000000000000000003 /* LocalFieldsEndpoint.swift */,
+				F20000000000000000000004 /* LocalFieldsRepository.swift */,
+				F20000000000000000000005 /* LocalFieldValidator.swift */,
+				F20000000000000000000006 /* LocalFieldsListStore.swift */,
+				F20000000000000000000007 /* LocalFieldFormStore.swift */,
+				F20000000000000000000008 /* LocalFieldRowView.swift */,
+				F20000000000000000000009 /* LocalFieldsListView.swift */,
+				F2000000000000000000000A /* LocalFieldDetailView.swift */,
+				F2000000000000000000000B /* LocalFieldFormView.swift */,
+				F60000000000000000000001 /* District.swift */,
+				F60000000000000000000002 /* DistrictDraft.swift */,
+				F60000000000000000000003 /* DistrictsEndpoint.swift */,
+				F60000000000000000000004 /* DistrictsRepository.swift */,
+				F60000000000000000000005 /* DistrictValidator.swift */,
+				F60000000000000000000006 /* DistrictsListStore.swift */,
+				F60000000000000000000007 /* DistrictFormStore.swift */,
+				F60000000000000000000008 /* DistrictRowView.swift */,
+				F60000000000000000000009 /* DistrictsListView.swift */,
+				F6000000000000000000000A /* DistrictDetailView.swift */,
+				F6000000000000000000000B /* DistrictFormView.swift */,
+				FA0000000000000000000001 /* Church.swift */,
+				FA0000000000000000000002 /* ChurchDraft.swift */,
+				FA0000000000000000000003 /* ChurchesEndpoint.swift */,
+				FA0000000000000000000004 /* ChurchesRepository.swift */,
+				FA0000000000000000000005 /* ChurchValidator.swift */,
+				FA0000000000000000000006 /* ChurchesListStore.swift */,
+				FA0000000000000000000007 /* ChurchFormStore.swift */,
+				FA0000000000000000000008 /* ChurchRowView.swift */,
+				FA0000000000000000000009 /* ChurchesListView.swift */,
+				FA000000000000000000000A /* ChurchDetailView.swift */,
+				FA000000000000000000000B /* ChurchFormView.swift */,
 				B01000000000000000000005 /* AppRoute.swift */,
 				B01000000000000000000006 /* AppSession.swift */,
 				B01000000000000000000007 /* AppContainer.swift */,
@@ -388,6 +579,22 @@
 				B0110000000000000000000C /* EvidenceReviewViewIdentifierTests.swift */,
 				B0110000000000000000000D /* CountriesReadCacheTests.swift */,
 				B0110000000000000000000E /* AppCacheLifecycleTests.swift */,
+				E40000000000000000000001 /* UnionValidatorTests.swift */,
+				E40000000000000000000002 /* UnionsRepositoryTests.swift */,
+				E40000000000000000000003 /* UnionsStoreTests.swift */,
+				E40000000000000000000004 /* HTTPUnionsRepositoryTests.swift */,
+				F40000000000000000000001 /* LocalFieldValidatorTests.swift */,
+				F40000000000000000000002 /* LocalFieldsRepositoryTests.swift */,
+				F40000000000000000000003 /* LocalFieldsStoreTests.swift */,
+				F40000000000000000000004 /* HTTPLocalFieldsRepositoryTests.swift */,
+				F80000000000000000000001 /* DistrictValidatorTests.swift */,
+				F80000000000000000000002 /* DistrictsRepositoryTests.swift */,
+				F80000000000000000000003 /* DistrictsStoreTests.swift */,
+				F80000000000000000000004 /* HTTPDistrictsRepositoryTests.swift */,
+				FC0000000000000000000001 /* ChurchValidatorTests.swift */,
+				FC0000000000000000000002 /* ChurchesRepositoryTests.swift */,
+				FC0000000000000000000003 /* ChurchesStoreTests.swift */,
+				FC0000000000000000000004 /* HTTPChurchesRepositoryTests.swift */,
 			);
 			name = SACDIAAdminTests;
 			path = SACDIAAdminTests;
@@ -549,6 +756,22 @@
 				A0110000000000000000000C /* EvidenceReviewViewIdentifierTests.swift in Sources */,
 				A0110000000000000000000D /* CountriesReadCacheTests.swift in Sources */,
 				A0110000000000000000000E /* AppCacheLifecycleTests.swift in Sources */,
+				E30000000000000000000001 /* UnionValidatorTests.swift in Sources */,
+				E30000000000000000000002 /* UnionsRepositoryTests.swift in Sources */,
+				E30000000000000000000003 /* UnionsStoreTests.swift in Sources */,
+				E30000000000000000000004 /* HTTPUnionsRepositoryTests.swift in Sources */,
+				F30000000000000000000001 /* LocalFieldValidatorTests.swift in Sources */,
+				F30000000000000000000002 /* LocalFieldsRepositoryTests.swift in Sources */,
+				F30000000000000000000003 /* LocalFieldsStoreTests.swift in Sources */,
+				F30000000000000000000004 /* HTTPLocalFieldsRepositoryTests.swift in Sources */,
+				F70000000000000000000001 /* DistrictValidatorTests.swift in Sources */,
+				F70000000000000000000002 /* DistrictsRepositoryTests.swift in Sources */,
+				F70000000000000000000003 /* DistrictsStoreTests.swift in Sources */,
+				F70000000000000000000004 /* HTTPDistrictsRepositoryTests.swift in Sources */,
+				FB0000000000000000000001 /* ChurchValidatorTests.swift in Sources */,
+				FB0000000000000000000002 /* ChurchesRepositoryTests.swift in Sources */,
+				FB0000000000000000000003 /* ChurchesStoreTests.swift in Sources */,
+				FB0000000000000000000004 /* HTTPChurchesRepositoryTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -579,6 +802,59 @@
 				A01000000000000000000002 /* OperationState.swift in Sources */,
 				A01000000000000000000003 /* DesignTokens.swift in Sources */,
 				A01000000000000000000004 /* OperationComponents.swift in Sources */,
+				D10000000000000000000001 /* SacdiaSurface.swift in Sources */,
+				D10000000000000000000002 /* SacdiaBrandMark.swift in Sources */,
+				D10000000000000000000003 /* SacdiaPrimaryButtonStyle.swift in Sources */,
+				D10000000000000000000004 /* SacdiaTextFieldStyle.swift in Sources */,
+				D10000000000000000000005 /* DashboardHeroView.swift in Sources */,
+				D10000000000000000000006 /* DashboardCapabilityCard.swift in Sources */,
+				D10000000000000000000007 /* CountryRowView.swift in Sources */,
+				D10000000000000000000008 /* ReviewQueueRow.swift in Sources */,
+				D10000000000000000000009 /* ReviewStatusBadge.swift in Sources */,
+				E10000000000000000000001 /* Union.swift in Sources */,
+				E10000000000000000000002 /* UnionDraft.swift in Sources */,
+				E10000000000000000000003 /* UnionsEndpoint.swift in Sources */,
+				E10000000000000000000004 /* UnionsRepository.swift in Sources */,
+				E10000000000000000000005 /* UnionValidator.swift in Sources */,
+				E10000000000000000000006 /* UnionsListStore.swift in Sources */,
+				E10000000000000000000007 /* UnionFormStore.swift in Sources */,
+				E10000000000000000000008 /* UnionRowView.swift in Sources */,
+				E10000000000000000000009 /* UnionsListView.swift in Sources */,
+				E1000000000000000000000A /* UnionDetailView.swift in Sources */,
+				E1000000000000000000000B /* UnionFormView.swift in Sources */,
+				F10000000000000000000001 /* LocalField.swift in Sources */,
+				F10000000000000000000002 /* LocalFieldDraft.swift in Sources */,
+				F10000000000000000000003 /* LocalFieldsEndpoint.swift in Sources */,
+				F10000000000000000000004 /* LocalFieldsRepository.swift in Sources */,
+				F10000000000000000000005 /* LocalFieldValidator.swift in Sources */,
+				F10000000000000000000006 /* LocalFieldsListStore.swift in Sources */,
+				F10000000000000000000007 /* LocalFieldFormStore.swift in Sources */,
+				F10000000000000000000008 /* LocalFieldRowView.swift in Sources */,
+				F10000000000000000000009 /* LocalFieldsListView.swift in Sources */,
+				F1000000000000000000000A /* LocalFieldDetailView.swift in Sources */,
+				F1000000000000000000000B /* LocalFieldFormView.swift in Sources */,
+				F50000000000000000000001 /* District.swift in Sources */,
+				F50000000000000000000002 /* DistrictDraft.swift in Sources */,
+				F50000000000000000000003 /* DistrictsEndpoint.swift in Sources */,
+				F50000000000000000000004 /* DistrictsRepository.swift in Sources */,
+				F50000000000000000000005 /* DistrictValidator.swift in Sources */,
+				F50000000000000000000006 /* DistrictsListStore.swift in Sources */,
+				F50000000000000000000007 /* DistrictFormStore.swift in Sources */,
+				F50000000000000000000008 /* DistrictRowView.swift in Sources */,
+				F50000000000000000000009 /* DistrictsListView.swift in Sources */,
+				F5000000000000000000000A /* DistrictDetailView.swift in Sources */,
+				F5000000000000000000000B /* DistrictFormView.swift in Sources */,
+				F90000000000000000000001 /* Church.swift in Sources */,
+				F90000000000000000000002 /* ChurchDraft.swift in Sources */,
+				F90000000000000000000003 /* ChurchesEndpoint.swift in Sources */,
+				F90000000000000000000004 /* ChurchesRepository.swift in Sources */,
+				F90000000000000000000005 /* ChurchValidator.swift in Sources */,
+				F90000000000000000000006 /* ChurchesListStore.swift in Sources */,
+				F90000000000000000000007 /* ChurchFormStore.swift in Sources */,
+				F90000000000000000000008 /* ChurchRowView.swift in Sources */,
+				F90000000000000000000009 /* ChurchesListView.swift in Sources */,
+				F9000000000000000000000A /* ChurchDetailView.swift in Sources */,
+				F9000000000000000000000B /* ChurchFormView.swift in Sources */,
 				A01000000000000000000005 /* AppRoute.swift in Sources */,
 				A01000000000000000000006 /* AppSession.swift in Sources */,
 				A01000000000000000000007 /* AppContainer.swift in Sources */,

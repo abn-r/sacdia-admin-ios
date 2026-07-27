@@ -10,7 +10,10 @@ struct AppShellView: View {
             if session.isAuthorized {
                 TabView(selection: $session.selectedRoute) {
                     Tab(AppRoute.dashboard.title, systemImage: AppRoute.dashboard.symbolName, value: .dashboard) {
-                        NavigationStack { DashboardView().accessibilityIdentifier("shell-dashboard") }
+                        NavigationStack {
+                            DashboardView(container: container)
+                                .accessibilityIdentifier("shell-dashboard")
+                        }
                     }
                     if session.visibleRoutes.contains(.reviews) {
                         Tab(AppRoute.reviews.title, systemImage: AppRoute.reviews.symbolName, value: .reviews) {
@@ -26,6 +29,7 @@ struct AppShellView: View {
                     }
                 }
                 .tabViewStyle(.sidebarAdaptable)
+                .tint(Color.sacdiaCoral)
                 .onChange(of: session.authorization) { _, _ in
                     session.normalizeSelectedRoute()
                 }

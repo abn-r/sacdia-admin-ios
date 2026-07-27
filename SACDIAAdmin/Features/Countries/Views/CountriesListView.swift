@@ -38,21 +38,21 @@ struct CountriesListView: View {
                         OperationInlineErrorView(error: error, retry: { Task { await store.load() } }, message: nil)
                     }
                     ForEach(store.filteredCountries) { country in
-                        HStack {
-                            VStack(alignment: .leading) { Text(country.name); Text(country.abbreviation).font(.caption).foregroundStyle(.secondary) }
-                            Spacer(); StatusBadge(isActive: country.isActive)
-                        }
-                        .tag(country.id)
-                        .accessibilityElement(children: .combine)
-                        .accessibilityIdentifier("countries-row-\(country.id)")
+                        CountryRowView(country: country)
+                            .tag(country.id)
+                            .accessibilityIdentifier("countries-row-\(country.id)")
                     }
                     if !store.countries.isEmpty, store.filteredCountries.isEmpty {
                         ContentUnavailableView("Sin resultados", systemImage: "magnifyingglass", description: Text("Prueba con otro nombre o abreviatura."))
                     }
                 }
+                .listStyle(.insetGrouped)
+                .scrollContentBackground(.hidden)
+                .background(Color.sacdiaCanvas)
                 .accessibilityIdentifier("countries-list")
             }
         }
+        .background(Color.sacdiaCanvas)
         .navigationTitle("Países")
         .searchable(text: $store.query.text, prompt: "Buscar por nombre o abreviatura")
         .accessibilityIdentifier("countries-screen")

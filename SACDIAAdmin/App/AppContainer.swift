@@ -6,6 +6,10 @@ import Observation
 final class AppContainer {
     let session: AppSession
     let countriesRepository: any CountriesRepository
+    let unionsRepository: any UnionsRepository
+    let localFieldsRepository: any LocalFieldsRepository
+    let districtsRepository: any DistrictsRepository
+    let churchesRepository: any ChurchesRepository
     let reviewRepository: any EvidenceReviewRepository
     let authenticationRepository: any AdminAuthenticationRepository
     let passwordRecoveryRepository: any PasswordRecoveryRepository
@@ -22,6 +26,10 @@ final class AppContainer {
     init(
         session: AppSession = AppSession(),
         countriesRepository: (any CountriesRepository)? = nil,
+        unionsRepository: (any UnionsRepository)? = nil,
+        localFieldsRepository: (any LocalFieldsRepository)? = nil,
+        districtsRepository: (any DistrictsRepository)? = nil,
+        churchesRepository: (any ChurchesRepository)? = nil,
         reviewRepository: (any EvidenceReviewRepository)? = nil,
         authenticationRepository: (any AdminAuthenticationRepository)? = nil,
         passwordRecoveryRepository: (any PasswordRecoveryRepository)? = nil,
@@ -39,6 +47,10 @@ final class AppContainer {
 
         let resolvedCoordinator: SessionCoordinator?
         let resolvedCountriesRepository: any CountriesRepository
+        let resolvedUnionsRepository: any UnionsRepository
+        let resolvedLocalFieldsRepository: any LocalFieldsRepository
+        let resolvedDistrictsRepository: any DistrictsRepository
+        let resolvedChurchesRepository: any ChurchesRepository
         let resolvedReviewRepository: any EvidenceReviewRepository
         let resolvedAuthenticationRepository: any AdminAuthenticationRepository
         let resolvedPasswordRecoveryRepository: any PasswordRecoveryRepository
@@ -60,6 +72,14 @@ final class AppContainer {
             resolvedCoordinator = coordinator
             resolvedCountriesRepository = countriesRepository
                 ?? HTTPCountriesRepository(authorizedClient: authorizedClient)
+            resolvedUnionsRepository = unionsRepository
+                ?? HTTPUnionsRepository(authorizedClient: authorizedClient)
+            resolvedLocalFieldsRepository = localFieldsRepository
+                ?? HTTPLocalFieldsRepository(authorizedClient: authorizedClient)
+            resolvedDistrictsRepository = districtsRepository
+                ?? HTTPDistrictsRepository(authorizedClient: authorizedClient)
+            resolvedChurchesRepository = churchesRepository
+                ?? HTTPChurchesRepository(authorizedClient: authorizedClient)
             resolvedReviewRepository = reviewRepository
                 ?? HTTPEvidenceReviewRepository(client: authorizedClient)
             resolvedAuthenticationRepository = authenticationRepository
@@ -75,6 +95,13 @@ final class AppContainer {
         } else {
             resolvedCoordinator = sessionCoordinator
             resolvedCountriesRepository = countriesRepository ?? UnavailableCountriesRepository()
+            resolvedUnionsRepository = unionsRepository ?? UnavailableUnionsRepository()
+            resolvedLocalFieldsRepository = localFieldsRepository
+                ?? UnavailableLocalFieldsRepository()
+            resolvedDistrictsRepository = districtsRepository
+                ?? UnavailableDistrictsRepository()
+            resolvedChurchesRepository = churchesRepository
+                ?? UnavailableChurchesRepository()
             resolvedReviewRepository = reviewRepository ?? UnavailableEvidenceReviewRepository()
             resolvedAuthenticationRepository = authenticationRepository
                 ?? UnavailableAdminAuthenticationRepository()
@@ -94,6 +121,10 @@ final class AppContainer {
                 gate: protectedReadCacheGate
             )
             : resolvedCountriesRepository
+        self.unionsRepository = resolvedUnionsRepository
+        self.localFieldsRepository = resolvedLocalFieldsRepository
+        self.districtsRepository = resolvedDistrictsRepository
+        self.churchesRepository = resolvedChurchesRepository
         self.reviewRepository = resolvedReviewRepository
         self.authenticationRepository = resolvedAuthenticationRepository
         self.passwordRecoveryRepository = resolvedPasswordRecoveryRepository

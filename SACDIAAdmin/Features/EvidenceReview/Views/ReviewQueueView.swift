@@ -20,20 +20,26 @@ struct ReviewQueueView: View {
 
         NavigationSplitView {
             VStack(spacing: 0) {
-                Section("Tipo de evidencia") {
-                    Picker("Tipo de evidencia", selection: $queueStore.typeFilter) {
-                        Text("Todas").tag(EvidenceType?.none)
-                        Text("Clases").tag(EvidenceType?.some(.class))
-                        Text("Honores").tag(EvidenceType?.some(.honor))
+                SacdiaSurface {
+                    VStack(alignment: .leading, spacing: DesignTokens.Spacing.small) {
+                        Text("Tipo de evidencia")
+                            .font(.subheadline.bold())
+                            .foregroundStyle(Color.sacdiaTextPrimary)
+                        Picker("Tipo de evidencia", selection: $queueStore.typeFilter) {
+                            Text("Todas").tag(EvidenceType?.none)
+                            Text("Clases").tag(EvidenceType?.some(.class))
+                            Text("Honores").tag(EvidenceType?.some(.honor))
+                        }
+                        .pickerStyle(.segmented)
+                        .accessibilityIdentifier(EvidenceReviewViewIdentifier.typeFilter)
                     }
-                    .pickerStyle(.segmented)
-                    .accessibilityIdentifier(EvidenceReviewViewIdentifier.typeFilter)
                 }
-                .padding(.horizontal)
-                .padding(.vertical, 8)
+                .padding(.horizontal, DesignTokens.screenMargin)
+                .padding(.vertical, DesignTokens.Spacing.small)
 
                 reviewList
             }
+            .background(Color.sacdiaCanvas)
             .navigationTitle("Revisiones")
             .toolbar {
                 ToolbarItem(placement: .primaryAction) {
@@ -58,8 +64,11 @@ struct ReviewQueueView: View {
                     systemImage: "checklist",
                     description: Text("Selecciona una evidencia pendiente para revisar sus archivos e historial.")
                 )
+                .background(Color.sacdiaCanvas)
             }
         }
+        .navigationSplitViewStyle(.balanced)
+        .tint(Color.sacdiaCoral)
         .task {
             guard case .idle = queueStore.state else { return }
             await queueStore.load()
@@ -160,6 +169,9 @@ struct ReviewQueueView: View {
                         .frame(minHeight: 44)
                     }
                 }
+                .listStyle(.insetGrouped)
+                .scrollContentBackground(.hidden)
+                .background(Color.sacdiaCanvas)
                 .accessibilityIdentifier(EvidenceReviewViewIdentifier.queue)
                 .overlay(alignment: .top) {
                     if case .loading(previous: .some) = queueStore.state {
@@ -169,39 +181,5 @@ struct ReviewQueueView: View {
                 }
             }
         }
-    }
-}
-
-private struct ReviewQueueRow: View {
-    let review: EvidenceReviewItem
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            HStack(alignment: .firstTextBaseline) {
-                Text(review.entityName)
-                    .font(.headline)
-                Spacer()
-                Text(EvidenceReviewPresentation.statusLabel(for: review.status))
-                    .font(.caption.weight(.semibold))
-                    .foregroundStyle(.secondary)
-            }
-            Text(review.memberName)
-                .font(.subheadline)
-            if review.memberIsDeleted {
-                Label("Cuenta eliminada", systemImage: "person.crop.circle.badge.xmark")
-                    .font(.footnote)
-                    .foregroundStyle(.secondary)
-            }
-            HStack(spacing: 12) {
-                Label(review.submittedAt?.formatted(date: .abbreviated, time: .shortened) ?? "Sin fecha", systemImage: "calendar")
-                Label("\(review.fileCount)", systemImage: "paperclip")
-            }
-            .font(.footnote)
-            .foregroundStyle(.secondary)
-        }
-        .padding(.vertical, 4)
-        .accessibilityElement(children: .combine)
-        .accessibilityLabel("\(review.entityName), \(review.memberName), \(review.fileCount) archivos")
-        .accessibilityIdentifier(EvidenceReviewViewIdentifier.row(for: review.id))
     }
 }

@@ -6,43 +6,59 @@ struct MFAChallengeView: View {
     @FocusState private var isCodeFocused: Bool
 
     var body: some View {
-        Form {
-            Section {
-                Text("La verificación en dos pasos protege las operaciones administrativas.")
-                    .foregroundStyle(.secondary)
+        ScrollView {
+            VStack(spacing: DesignTokens.Spacing.xLarge) {
+                SacdiaBrandMark(compact: true)
 
-                TextField("Código de verificación", text: $store.mfaCode)
-                    .textContentType(.oneTimeCode)
-                    .keyboardType(.numberPad)
-                    .frame(minHeight: 44)
-                    .focused($isCodeFocused)
-                    .accessibilityIdentifier("login.mfa-code")
-            }
+                SacdiaSurface {
+                    VStack(alignment: .leading, spacing: DesignTokens.Spacing.large) {
+                        Label("Verificación en dos pasos", systemImage: "lock.shield.fill")
+                            .font(.title3.bold())
+                            .foregroundStyle(Color.sacdiaTextPrimary)
 
-            Section {
-                Button {
-                    Task { await store.submitMFA(challenge: challenge) }
-                } label: {
-                    if store.state == .submitting {
-                        ProgressView()
-                            .frame(maxWidth: .infinity, minHeight: 44)
-                    } else {
-                        Text("Verificar código")
-                            .frame(maxWidth: .infinity, minHeight: 44)
+                        Text("La verificación protege las operaciones administrativas y confirma que eres tú.")
+                            .foregroundStyle(Color.sacdiaTextSecondary)
+
+                        VStack(alignment: .leading, spacing: DesignTokens.Spacing.small) {
+                            Text("Código de verificación")
+                                .font(.subheadline.bold())
+                            TextField("6 dígitos", text: $store.mfaCode)
+                                .textFieldStyle(SacdiaTextFieldStyle())
+                                .textContentType(.oneTimeCode)
+                                .keyboardType(.numberPad)
+                                .focused($isCodeFocused)
+                                .accessibilityIdentifier("login.mfa-code")
+                        }
+
+                        if let message = store.errorMessage {
+                            Label(message, systemImage: "exclamationmark.circle.fill")
+                                .font(.footnote)
+                                .foregroundStyle(Color.sacdiaError)
+                                .accessibilityLabel(Text(String(localized: "Error: \(message)")))
+                        }
+
+                        Button {
+                            Task { await store.submitMFA(challenge: challenge) }
+                        } label: {
+                            if store.state == .submitting {
+                                ProgressView()
+                                    .tint(Color.sacdiaActionForeground)
+                            } else {
+                                Text("Verificar código")
+                            }
+                        }
+                        .buttonStyle(SacdiaPrimaryButtonStyle())
+                        .disabled(store.state == .submitting)
                     }
                 }
-                .disabled(store.state == .submitting)
+                .frame(maxWidth: 520)
             }
-
-            if let message = store.errorMessage {
-                Section {
-                    Text(message)
-                        .foregroundStyle(.red)
-                        .accessibilityLabel(Text(String(localized: "Error: \(message)")))
-                }
-            }
+            .frame(maxWidth: .infinity)
+            .padding(DesignTokens.screenMargin)
         }
+        .background(Color.sacdiaCanvas)
         .navigationTitle("Verificación")
+        .navigationBarTitleDisplayMode(.inline)
         .task {
             isCodeFocused = true
         }

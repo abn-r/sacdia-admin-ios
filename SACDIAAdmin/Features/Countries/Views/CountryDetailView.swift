@@ -18,6 +18,9 @@ struct CountryDetailView: View {
                 LabeledContent("Estado") { StatusBadge(isActive: country.isActive) }
             }
         }
+        .scrollContentBackground(.hidden)
+        .background(Color.sacdiaCanvas)
+        .tint(Color.sacdiaCoral)
         .navigationTitle(country.name)
         .accessibilityIdentifier("countries-detail-\(country.id)")
         .toolbar {

@@ -14,11 +14,16 @@ struct AppRootView: View {
     var body: some View {
         Group {
             if container.isRestoringSession {
-                ProgressView("Restaurando sesión")
-                    .frame(maxWidth: .infinity, maxHeight: .infinity)
-                    .task {
-                        await container.restoreExistingSession()
-                    }
+                VStack(spacing: DesignTokens.Spacing.large) {
+                    SacdiaBrandMark(compact: true)
+                    ProgressView("Restaurando sesión")
+                        .tint(Color.sacdiaCoral)
+                }
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .background(Color.sacdiaCanvas)
+                .task {
+                    await container.restoreExistingSession()
+                }
             } else if container.session.isAuthorized {
                 AppShellView(container: container)
             } else {
@@ -44,6 +49,7 @@ struct AppRootView: View {
                 }
             }
         }
+        .tint(Color.sacdiaCoral)
         .onChange(of: container.session.authenticationExpirationRequested) { _, requested in
             guard requested else { return }
             Task { await container.signOut() }
@@ -67,8 +73,12 @@ private struct SessionCleanupWarning: View {
                 .frame(minHeight: 44)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
-        .padding()
-        .background(.quaternary, in: .rect(cornerRadius: 8))
+        .padding(DesignTokens.Spacing.medium)
+        .background(Color.sacdiaYellow.opacity(0.2), in: .rect(cornerRadius: DesignTokens.Radius.control))
+        .overlay {
+            RoundedRectangle(cornerRadius: DesignTokens.Radius.control)
+                .stroke(Color.sacdiaYellow.opacity(0.55))
+        }
         .padding(.horizontal)
         .accessibilityElement(children: .combine)
     }
