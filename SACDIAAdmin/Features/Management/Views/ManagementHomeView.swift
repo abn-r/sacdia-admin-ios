@@ -6,6 +6,8 @@ private enum ManagementModule: Hashable {
     case localFields
     case districts
     case churches
+    case clubTypes
+    case referenceCatalogs
 }
 
 private enum CountrySheet: Identifiable {
@@ -78,6 +80,20 @@ private enum ChurchSheet: Identifiable {
     }
 }
 
+private enum ClubTypeSheet: Identifiable {
+    case create
+    case edit(ClubType)
+
+    var id: String {
+        switch self {
+        case .create:
+            "create"
+        case let .edit(clubType):
+            "edit-\(clubType.id)"
+        }
+    }
+}
+
 struct ManagementHomeView: View {
     let container: AppContainer
     @State private var moduleSelection: ManagementModule?
@@ -86,11 +102,13 @@ struct ManagementHomeView: View {
     @State private var localFieldSheet: LocalFieldSheet?
     @State private var districtSheet: DistrictSheet?
     @State private var churchSheet: ChurchSheet?
+    @State private var clubTypeSheet: ClubTypeSheet?
     @State private var countriesStore: CountriesListStore
     @State private var unionsStore: UnionsListStore
     @State private var localFieldsStore: LocalFieldsListStore
     @State private var districtsStore: DistrictsListStore
     @State private var churchesStore: ChurchesListStore
+    @State private var clubTypesStore: ClubTypesListStore
 
     init(container: AppContainer) {
         self.container = container
@@ -133,6 +151,13 @@ struct ManagementHomeView: View {
                 networkAvailability: container.session.networkAvailability
             )
         )
+        _clubTypesStore = State(
+            initialValue: ClubTypesListStore(
+                repository: container.clubTypesRepository,
+                authorization: authorization,
+                networkAvailability: container.session.networkAvailability
+            )
+        )
     }
 
     var body: some View {
@@ -141,6 +166,7 @@ struct ManagementHomeView: View {
         @Bindable var localFieldsStore = localFieldsStore
         @Bindable var districtsStore = districtsStore
         @Bindable var churchesStore = churchesStore
+        @Bindable var clubTypesStore = clubTypesStore
 
         NavigationSplitView {
             List(selection: $moduleSelection) {
@@ -198,6 +224,28 @@ struct ManagementHomeView: View {
                     .tag(ManagementModule.churches)
                     .accessibilityIdentifier("churches-module")
                 }
+
+                if clubTypesStore.canRead {
+                    moduleLabel(
+                        title: "Tipos de club",
+                        subtitle: "Catálogo de secciones",
+                        symbol: "person.3.fill",
+                        color: Color.sacdiaYellow
+                    )
+                    .tag(ManagementModule.clubTypes)
+                    .accessibilityIdentifier("club-types-module")
+                }
+
+                if canAccessReferenceCatalogs {
+                    moduleLabel(
+                        title: "Catálogos administrativos",
+                        subtitle: "Salud, actividades, finanzas y eventos",
+                        symbol: "square.grid.2x2.fill",
+                        color: Color.sacdiaCoral
+                    )
+                    .tag(ManagementModule.referenceCatalogs)
+                    .accessibilityIdentifier("reference-catalogs-module")
+                }
             }
             .listStyle(.sidebar)
             .scrollContentBackground(.hidden)
@@ -230,6 +278,13 @@ struct ManagementHomeView: View {
                     store: churchesStore,
                     onCreate: { churchSheet = .create }
                 )
+            case .clubTypes where clubTypesStore.canRead:
+                ClubTypesListView(
+                    store: clubTypesStore,
+                    onCreate: { clubTypeSheet = .create }
+                )
+            case .referenceCatalogs where canAccessReferenceCatalogs:
+                ReferenceCatalogsHomeView(container: container)
             default:
                 unavailableModule
             }
@@ -261,6 +316,10 @@ struct ManagementHomeView: View {
                 authorization: authorization,
                 networkAvailability: container.session.networkAvailability
             )
+            clubTypesStore.synchronize(
+                authorization: authorization,
+                networkAvailability: container.session.networkAvailability
+            )
             normalizeModuleSelection(for: authorization)
         }
         .onChange(of: container.session.networkAvailability) { _, availability in
@@ -281,6 +340,10 @@ struct ManagementHomeView: View {
                 networkAvailability: availability
             )
             churchesStore.synchronize(
+                authorization: container.session.authorization,
+                networkAvailability: availability
+            )
+            clubTypesStore.synchronize(
                 authorization: container.session.authorization,
                 networkAvailability: availability
             )
@@ -362,6 +425,22 @@ struct ManagementHomeView: View {
                     church: church,
                     listStore: churchesStore,
                     onSaved: { await churchesStore.load() }
+                )
+            }
+        }
+        .sheet(item: $clubTypeSheet) { destination in
+            switch destination {
+            case .create:
+                ClubTypeFormView(
+                    clubType: nil,
+                    listStore: clubTypesStore,
+                    onSaved: { await clubTypesStore.load() }
+                )
+            case let .edit(clubType):
+                ClubTypeFormView(
+                    clubType: clubType,
+                    listStore: clubTypesStore,
+                    onSaved: { await clubTypesStore.load() }
                 )
             }
         }
@@ -514,6 +593,37 @@ struct ManagementHomeView: View {
                 )
                 .background(Color.sacdiaCanvas)
             }
+        case .clubTypes:
+            if let clubType = clubTypesStore.clubTypes.first(
+                where: { $0.id == clubTypesStore.selectedClubTypeID }
+            ) {
+                ClubTypeDetailView(
+                    clubType: clubType,
+                    canEdit: clubTypesStore.canUpdate,
+                    canDeactivate: clubTypesStore.canDeactivate,
+                    mutationState: clubTypesStore.mutationState,
+                    onEdit: { clubTypeSheet = .edit(clubType) },
+                    onDeactivate: {
+                        await clubTypesStore.deactivate(clubType)
+                    }
+                )
+            } else {
+                ContentUnavailableView(
+                    "Selecciona un tipo de club",
+                    systemImage: "person.3",
+                    description: Text(
+                        "Selecciona un tipo de club de la lista para ver sus detalles."
+                    )
+                )
+                .background(Color.sacdiaCanvas)
+            }
+        case .referenceCatalogs:
+            ContentUnavailableView(
+                "Selecciona un catálogo",
+                systemImage: "square.grid.2x2",
+                description: Text("Selecciona un catálogo administrativo en la columna central.")
+            )
+            .background(Color.sacdiaCanvas)
         case nil:
             unavailableModule
         }
@@ -545,6 +655,11 @@ struct ManagementHomeView: View {
         case .churches:
             guard case .idle = churchesStore.state else { return }
             await churchesStore.load()
+        case .clubTypes:
+            guard case .idle = clubTypesStore.state else { return }
+            await clubTypesStore.load()
+        case .referenceCatalogs:
+            return
         case nil:
             return
         }
@@ -561,6 +676,10 @@ struct ManagementHomeView: View {
         case .districts where authorization.can(.districtsRead):
             return
         case .churches where authorization.can(.churchesRead):
+            return
+        case .clubTypes where clubTypesStore.canRead:
+            return
+        case .referenceCatalogs where canAccessReferenceCatalogs:
             return
         default:
             moduleSelection = Self.initialModule(for: authorization)
@@ -585,6 +704,22 @@ struct ManagementHomeView: View {
         if authorization.can(.churchesRead) {
             return .churches
         }
+        if authorization.isGlobalAdmin, authorization.can(.catalogsRead) {
+            return .clubTypes
+        }
+        if authorization.isGlobalAdmin,
+           authorization.can(.camporeeEventTypesRead)
+            || authorization.can(.honorCategoriesRead) {
+            return .referenceCatalogs
+        }
         return nil
+    }
+
+    private var canAccessReferenceCatalogs: Bool {
+        let authorization = container.session.authorization
+        return authorization.isGlobalAdmin
+            && (authorization.can(.catalogsRead)
+                || authorization.can(.camporeeEventTypesRead)
+                || authorization.can(.honorCategoriesRead))
     }
 }

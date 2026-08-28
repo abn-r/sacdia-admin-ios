@@ -23,6 +23,18 @@ struct Permission: Hashable, Sendable {
     static let churchesCreate = Permission(rawValue: "churches:create")
     static let churchesUpdate = Permission(rawValue: "churches:update")
     static let churchesDelete = Permission(rawValue: "churches:delete")
+    static let catalogsRead = Permission(rawValue: "catalogs:read")
+    static let catalogsCreate = Permission(rawValue: "catalogs:create")
+    static let catalogsUpdate = Permission(rawValue: "catalogs:update")
+    static let catalogsDelete = Permission(rawValue: "catalogs:delete")
+    static let camporeeEventTypesRead = Permission(rawValue: "camporee_event_types:read")
+    static let camporeeEventTypesCreate = Permission(rawValue: "camporee_event_types:create")
+    static let camporeeEventTypesUpdate = Permission(rawValue: "camporee_event_types:update")
+    static let camporeeEventTypesDelete = Permission(rawValue: "camporee_event_types:delete")
+    static let honorCategoriesRead = Permission(rawValue: "honor_categories:read")
+    static let honorCategoriesCreate = Permission(rawValue: "honor_categories:create")
+    static let honorCategoriesUpdate = Permission(rawValue: "honor_categories:update")
+    static let honorCategoriesDelete = Permission(rawValue: "honor_categories:delete")
 }
 
 struct AuthorizationContext: Sendable, Equatable {
@@ -59,6 +71,14 @@ struct AuthorizationContext: Sendable, Equatable {
 
     var allRoles: Set<String> {
         globalRoles.union(clubRoles)
+    }
+
+    var isSuperAdmin: Bool {
+        globalRoles.contains("super-admin")
+    }
+
+    var isGlobalAdmin: Bool {
+        !globalRoles.intersection(["admin", "super-admin"]).isEmpty
     }
 
     var canAccessAdministrativePanel: Bool {

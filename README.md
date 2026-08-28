@@ -55,6 +55,8 @@ Access tokens remain in memory. The opaque refresh credential is stored only in 
 - Local Fields CRUD with union filters, canonical permissions, and active-district conflict handling
 - Districts CRUD with local-field filters, canonical permissions, and active-church conflict handling
 - Churches CRUD with district filters, canonical permissions, and online-only soft deactivation
+- Club Types CRUD with catalog RBAC, super-admin-only create/deactivation, validation, and online-only mutations
+- Administrative reference catalogs for club ideals, relationship types, allergies, diseases, medicines, activity types, finance and inventory categories, camporee event types, and honor categories; each is permission-gated and available only to global `admin`/`super-admin` roles.
 - Evidence Review queue, detail, history, approval, and rejection flows
 - Swift Testing unit/integration coverage and deterministic XCUITest accessibility scenarios
 

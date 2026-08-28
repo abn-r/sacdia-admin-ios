@@ -28,7 +28,8 @@ enum AppRoute: String, CaseIterable, Hashable, Identifiable, Sendable {
         if authorization.canReviewEvidence {
             routes.append(.reviews)
         }
-        if authorization.can(.countriesRead)
+
+        let canManageGeography = authorization.can(.countriesRead)
             || authorization.can(.countriesCreate)
             || authorization.can(.countriesUpdate)
             || authorization.can(.countriesDelete)
@@ -47,7 +48,21 @@ enum AppRoute: String, CaseIterable, Hashable, Identifiable, Sendable {
             || authorization.can(.churchesRead)
             || authorization.can(.churchesCreate)
             || authorization.can(.churchesUpdate)
-            || authorization.can(.churchesDelete) {
+            || authorization.can(.churchesDelete)
+        let canManageCatalogs = authorization.isGlobalAdmin
+            && (authorization.can(.catalogsRead)
+                || authorization.can(.catalogsCreate)
+                || authorization.can(.catalogsUpdate)
+                || authorization.can(.catalogsDelete)
+                || authorization.can(.camporeeEventTypesRead)
+                || authorization.can(.camporeeEventTypesCreate)
+                || authorization.can(.camporeeEventTypesUpdate)
+                || authorization.can(.camporeeEventTypesDelete)
+                || authorization.can(.honorCategoriesRead)
+                || authorization.can(.honorCategoriesCreate)
+                || authorization.can(.honorCategoriesUpdate)
+                || authorization.can(.honorCategoriesDelete))
+        if canManageGeography || canManageCatalogs {
             routes.append(.management)
         }
         return routes

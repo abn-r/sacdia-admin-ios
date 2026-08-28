@@ -10,6 +10,17 @@ final class AppContainer {
     let localFieldsRepository: any LocalFieldsRepository
     let districtsRepository: any DistrictsRepository
     let churchesRepository: any ChurchesRepository
+    let clubTypesRepository: any ClubTypesRepository
+    let clubIdealsRepository: any ClubIdealsRepository
+    let relationshipTypesRepository: any RelationshipTypesRepository
+    let allergiesRepository: any AllergiesRepository
+    let diseasesRepository: any DiseasesRepository
+    let medicinesRepository: any MedicinesRepository
+    let activityTypesRepository: any ActivityTypesRepository
+    let financeCategoriesRepository: any FinanceCategoriesRepository
+    let inventoryCategoriesRepository: any InventoryCategoriesRepository
+    let camporeeEventTypesRepository: any CamporeeEventTypesRepository
+    let honorCategoriesRepository: any HonorCategoriesRepository
     let reviewRepository: any EvidenceReviewRepository
     let authenticationRepository: any AdminAuthenticationRepository
     let passwordRecoveryRepository: any PasswordRecoveryRepository
@@ -30,6 +41,17 @@ final class AppContainer {
         localFieldsRepository: (any LocalFieldsRepository)? = nil,
         districtsRepository: (any DistrictsRepository)? = nil,
         churchesRepository: (any ChurchesRepository)? = nil,
+        clubTypesRepository: (any ClubTypesRepository)? = nil,
+        clubIdealsRepository: (any ClubIdealsRepository)? = nil,
+        relationshipTypesRepository: (any RelationshipTypesRepository)? = nil,
+        allergiesRepository: (any AllergiesRepository)? = nil,
+        diseasesRepository: (any DiseasesRepository)? = nil,
+        medicinesRepository: (any MedicinesRepository)? = nil,
+        activityTypesRepository: (any ActivityTypesRepository)? = nil,
+        financeCategoriesRepository: (any FinanceCategoriesRepository)? = nil,
+        inventoryCategoriesRepository: (any InventoryCategoriesRepository)? = nil,
+        camporeeEventTypesRepository: (any CamporeeEventTypesRepository)? = nil,
+        honorCategoriesRepository: (any HonorCategoriesRepository)? = nil,
         reviewRepository: (any EvidenceReviewRepository)? = nil,
         authenticationRepository: (any AdminAuthenticationRepository)? = nil,
         passwordRecoveryRepository: (any PasswordRecoveryRepository)? = nil,
@@ -51,6 +73,17 @@ final class AppContainer {
         let resolvedLocalFieldsRepository: any LocalFieldsRepository
         let resolvedDistrictsRepository: any DistrictsRepository
         let resolvedChurchesRepository: any ChurchesRepository
+        let resolvedClubTypesRepository: any ClubTypesRepository
+        let resolvedClubIdealsRepository: any ClubIdealsRepository
+        let resolvedRelationshipTypesRepository: any RelationshipTypesRepository
+        let resolvedAllergiesRepository: any AllergiesRepository
+        let resolvedDiseasesRepository: any DiseasesRepository
+        let resolvedMedicinesRepository: any MedicinesRepository
+        let resolvedActivityTypesRepository: any ActivityTypesRepository
+        let resolvedFinanceCategoriesRepository: any FinanceCategoriesRepository
+        let resolvedInventoryCategoriesRepository: any InventoryCategoriesRepository
+        let resolvedCamporeeEventTypesRepository: any CamporeeEventTypesRepository
+        let resolvedHonorCategoriesRepository: any HonorCategoriesRepository
         let resolvedReviewRepository: any EvidenceReviewRepository
         let resolvedAuthenticationRepository: any AdminAuthenticationRepository
         let resolvedPasswordRecoveryRepository: any PasswordRecoveryRepository
@@ -80,6 +113,28 @@ final class AppContainer {
                 ?? HTTPDistrictsRepository(authorizedClient: authorizedClient)
             resolvedChurchesRepository = churchesRepository
                 ?? HTTPChurchesRepository(authorizedClient: authorizedClient)
+            resolvedClubTypesRepository = clubTypesRepository
+                ?? HTTPClubTypesRepository(authorizedClient: authorizedClient)
+            resolvedClubIdealsRepository = clubIdealsRepository
+                ?? HTTPClubIdealsRepository(authorizedClient: authorizedClient)
+            resolvedRelationshipTypesRepository = relationshipTypesRepository
+                ?? HTTPRelationshipTypesRepository(authorizedClient: authorizedClient)
+            resolvedAllergiesRepository = allergiesRepository
+                ?? HTTPAllergiesRepository(authorizedClient: authorizedClient)
+            resolvedDiseasesRepository = diseasesRepository
+                ?? HTTPDiseasesRepository(authorizedClient: authorizedClient)
+            resolvedMedicinesRepository = medicinesRepository
+                ?? HTTPMedicinesRepository(authorizedClient: authorizedClient)
+            resolvedActivityTypesRepository = activityTypesRepository
+                ?? HTTPActivityTypesRepository(authorizedClient: authorizedClient)
+            resolvedFinanceCategoriesRepository = financeCategoriesRepository
+                ?? HTTPFinanceCategoriesRepository(authorizedClient: authorizedClient)
+            resolvedInventoryCategoriesRepository = inventoryCategoriesRepository
+                ?? HTTPInventoryCategoriesRepository(authorizedClient: authorizedClient)
+            resolvedCamporeeEventTypesRepository = camporeeEventTypesRepository
+                ?? HTTPCamporeeEventTypesRepository(authorizedClient: authorizedClient)
+            resolvedHonorCategoriesRepository = honorCategoriesRepository
+                ?? HTTPHonorCategoriesRepository(authorizedClient: authorizedClient)
             resolvedReviewRepository = reviewRepository
                 ?? HTTPEvidenceReviewRepository(client: authorizedClient)
             resolvedAuthenticationRepository = authenticationRepository
@@ -102,6 +157,28 @@ final class AppContainer {
                 ?? UnavailableDistrictsRepository()
             resolvedChurchesRepository = churchesRepository
                 ?? UnavailableChurchesRepository()
+            resolvedClubTypesRepository = clubTypesRepository
+                ?? UnavailableClubTypesRepository()
+            resolvedClubIdealsRepository = clubIdealsRepository
+                ?? UnavailableClubIdealsRepository()
+            resolvedRelationshipTypesRepository = relationshipTypesRepository
+                ?? UnavailableRelationshipTypesRepository()
+            resolvedAllergiesRepository = allergiesRepository
+                ?? UnavailableAllergiesRepository()
+            resolvedDiseasesRepository = diseasesRepository
+                ?? UnavailableDiseasesRepository()
+            resolvedMedicinesRepository = medicinesRepository
+                ?? UnavailableMedicinesRepository()
+            resolvedActivityTypesRepository = activityTypesRepository
+                ?? UnavailableActivityTypesRepository()
+            resolvedFinanceCategoriesRepository = financeCategoriesRepository
+                ?? UnavailableFinanceCategoriesRepository()
+            resolvedInventoryCategoriesRepository = inventoryCategoriesRepository
+                ?? UnavailableInventoryCategoriesRepository()
+            resolvedCamporeeEventTypesRepository = camporeeEventTypesRepository
+                ?? UnavailableCamporeeEventTypesRepository()
+            resolvedHonorCategoriesRepository = honorCategoriesRepository
+                ?? UnavailableHonorCategoriesRepository()
             resolvedReviewRepository = reviewRepository ?? UnavailableEvidenceReviewRepository()
             resolvedAuthenticationRepository = authenticationRepository
                 ?? UnavailableAdminAuthenticationRepository()
@@ -125,6 +202,17 @@ final class AppContainer {
         self.localFieldsRepository = resolvedLocalFieldsRepository
         self.districtsRepository = resolvedDistrictsRepository
         self.churchesRepository = resolvedChurchesRepository
+        self.clubTypesRepository = resolvedClubTypesRepository
+        self.clubIdealsRepository = resolvedClubIdealsRepository
+        self.relationshipTypesRepository = resolvedRelationshipTypesRepository
+        self.allergiesRepository = resolvedAllergiesRepository
+        self.diseasesRepository = resolvedDiseasesRepository
+        self.medicinesRepository = resolvedMedicinesRepository
+        self.activityTypesRepository = resolvedActivityTypesRepository
+        self.financeCategoriesRepository = resolvedFinanceCategoriesRepository
+        self.inventoryCategoriesRepository = resolvedInventoryCategoriesRepository
+        self.camporeeEventTypesRepository = resolvedCamporeeEventTypesRepository
+        self.honorCategoriesRepository = resolvedHonorCategoriesRepository
         self.reviewRepository = resolvedReviewRepository
         self.authenticationRepository = resolvedAuthenticationRepository
         self.passwordRecoveryRepository = resolvedPasswordRecoveryRepository

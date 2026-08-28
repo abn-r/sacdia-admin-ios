@@ -793,6 +793,47 @@ enum CachePolicy: Sendable {
 7. Añadir tests de contrato, validación, permisos y stores.
 8. Validar estáticamente sin ejecutar build.
 
+### Task 14: Add Club Types reference catalog
+
+**Files:**
+
+- Create: `SACDIAAdmin/Features/ClubTypes/Models/*`
+- Create: `SACDIAAdmin/Features/ClubTypes/Data/*`
+- Create: `SACDIAAdmin/Features/ClubTypes/Validation/ClubTypeValidator.swift`
+- Create: `SACDIAAdmin/Features/ClubTypes/Stores/*`
+- Create: `SACDIAAdmin/Features/ClubTypes/Views/*`
+- Modify: `SACDIAAdmin/Features/Management/Views/ManagementHomeView.swift`
+- Modify: `SACDIAAdmin/Core/Authorization/AuthorizationContext.swift`
+- Modify: `SACDIAAdmin/App/AppRoute.swift`
+- Modify: `SACDIAAdmin/App/AppContainer.swift`
+- Test: `SACDIAAdminTests/Features/ClubTypes/*`
+
+**Contract:**
+
+- `GET /admin/club-types`
+- `POST /admin/club-types` with `catalogs:create` and global role `super-admin`
+- `PATCH /admin/club-types/:clubTypeId` with `catalogs:update`
+- `DELETE /admin/club-types/:clubTypeId` as soft deactivation, with `catalogs:delete` and global role `super-admin`
+- Response identity is `club_type_id`; payload fields are `name` and `active`
+- `ADMIN_CLUB_TYPE_NAME_CONFLICT` rejects duplicates; `ADMIN_CLUB_TYPE_IN_USE` blocks deactivation when active sections exist
+
+**Steps:**
+
+1. Implement typed DTOs, endpoint builders and repository methods without inventing translations or local persistence.
+2. Gate navigation by `catalogs:read`, keep mutations online, and enforce the backend super-admin restriction before submission.
+3. Add list/search, detail, destructive confirmation, dirty-state dismissal and field validation.
+4. Add contract, repository, store and validation tests.
+5. Validate statically without executing a build.
+
+### Task 15: Integrate administrative reference catalogs
+
+The management surface now provides a dedicated adaptive catalog workspace for Club Ideals, Relationship Types, Allergies, Diseases, Medicines, Activity Types, Finance Categories, Inventory Categories, Camporee Event Types, and Honor Categories. The workspace injects each repository through `AppContainer`, synchronizes authorization and connectivity, and exposes only modules allowed by the backend permission plus the global `admin` or `super-admin` role. Club Ideals consume the already-loaded Club Types lookup within the workspace to avoid a duplicate parent-catalog request.
+
+**Non-blocking warnings:**
+
+- The dedicated workspace currently renders inside the existing Management `NavigationSplitView`; validate column behavior on iPad before a navigation architecture refactor.
+- Several catalog contracts accept translations for writes without returning existing translations; edits preserve the primary fields but cannot prefill server-side translation values.
+
 ## 17. Definition of done
 
 - No contrato API inventado.

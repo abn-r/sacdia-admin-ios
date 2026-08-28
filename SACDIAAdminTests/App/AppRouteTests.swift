@@ -28,6 +28,22 @@ struct AppRouteTests {
         #expect(session.visibleRoutes == [.dashboard])
     }
 
+    @Test func requiresGlobalAdminForDedicatedReferenceCatalogPermissions() {
+        let permissionOnly = AuthorizationContext(permissions: [.camporeeEventTypesRead])
+        let admin = AuthorizationContext(
+            permissions: [.camporeeEventTypesRead],
+            globalRoles: ["admin"]
+        )
+        let superAdmin = AuthorizationContext(
+            permissions: [.honorCategoriesRead],
+            globalRoles: ["super-admin"]
+        )
+
+        #expect(AppRoute.visible(for: permissionOnly) == [.dashboard])
+        #expect(AppRoute.visible(for: admin) == [.dashboard, .management])
+        #expect(AppRoute.visible(for: superAdmin) == [.dashboard, .management])
+    }
+
     @Test func showsReviewsOnlyForThePublishedReviewRoles() {
         let coordinator = AuthorizationContext(permissions: [], globalRoles: ["coordinator"])
         let countriesReader = AuthorizationContext(permissions: [.countriesRead])
@@ -40,6 +56,13 @@ struct AppRouteTests {
         )
         let churchesReader = AuthorizationContext(
             permissions: [.churchesRead]
+        )
+        let catalogsReader = AuthorizationContext(
+            permissions: [.catalogsRead],
+            globalRoles: ["admin"]
+        )
+        let catalogsCapabilityOnly = AuthorizationContext(
+            permissions: [.catalogsRead]
         )
 
         #expect(AppRoute.visible(for: coordinator) == [.dashboard, .reviews])
@@ -57,5 +80,10 @@ struct AppRouteTests {
             AppRoute.visible(for: churchesReader)
                 == [.dashboard, .management]
         )
+        #expect(
+            AppRoute.visible(for: catalogsReader)
+                == [.dashboard, .management]
+        )
+        #expect(AppRoute.visible(for: catalogsCapabilityOnly) == [.dashboard])
     }
 }

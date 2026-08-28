@@ -175,6 +175,172 @@
 		FB0000000000000000000002 /* ChurchesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000002 /* ChurchesRepositoryTests.swift */; };
 		FB0000000000000000000003 /* ChurchesStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000003 /* ChurchesStoreTests.swift */; };
 		FB0000000000000000000004 /* HTTPChurchesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC0000000000000000000004 /* HTTPChurchesRepositoryTests.swift */; };
+		110000000000000000000001 /* ClubType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000001 /* ClubType.swift */; };
+		110000000000000000000002 /* ClubTypeDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000002 /* ClubTypeDraft.swift */; };
+		110000000000000000000003 /* ClubTypesEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000003 /* ClubTypesEndpoint.swift */; };
+		110000000000000000000004 /* ClubTypesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000004 /* ClubTypesRepository.swift */; };
+		110000000000000000000005 /* ClubTypeValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000005 /* ClubTypeValidator.swift */; };
+		110000000000000000000006 /* ClubTypesListStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000006 /* ClubTypesListStore.swift */; };
+		110000000000000000000007 /* ClubTypeFormStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000007 /* ClubTypeFormStore.swift */; };
+		110000000000000000000008 /* ClubTypeRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000008 /* ClubTypeRowView.swift */; };
+		110000000000000000000009 /* ClubTypesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000009 /* ClubTypesListView.swift */; };
+		11000000000000000000000A /* ClubTypeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10000000000000000000000A /* ClubTypeDetailView.swift */; };
+		11000000000000000000000B /* ClubTypeFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10000000000000000000000B /* ClubTypeFormView.swift */; };
+		130000000000000000000001 /* ClubTypeValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 120000000000000000000001 /* ClubTypeValidatorTests.swift */; };
+		130000000000000000000002 /* ClubTypesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 120000000000000000000002 /* ClubTypesRepositoryTests.swift */; };
+		130000000000000000000003 /* ClubTypesStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 120000000000000000000003 /* ClubTypesStoreTests.swift */; };
+		130000000000000000000004 /* HTTPClubTypesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 120000000000000000000004 /* HTTPClubTypesRepositoryTests.swift */; };
+		AA8077CEBC7C9E16DFABE22F /* ClubIdealsEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = C81D540FA5FE9AB631578E50 /* ClubIdealsEndpoint.swift */; };
+		492ED419AE9A46FA6FB715F0 /* ClubIdealsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B50E9B25665718030FD66AD4 /* ClubIdealsRepository.swift */; };
+		27529BD6810F3BB61E21385A /* ClubIdeal.swift in Sources */ = {isa = PBXBuildFile; fileRef = A685A842403A12FBC3DAEDCF /* ClubIdeal.swift */; };
+		D16F5EAF5CF67507DC00A8F5 /* ClubIdealDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 776BE3B72ECE3788E734D95D /* ClubIdealDraft.swift */; };
+		0EE23678723F1FED3440D977 /* ClubIdealFormStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 807ED58C9B22DC2B5D858040 /* ClubIdealFormStore.swift */; };
+		D411F1F8296C589FFD64E3FE /* ClubIdealsListStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98A88D2ECDF8B28E1B302067 /* ClubIdealsListStore.swift */; };
+		EB05FA943548032F26B8FA5D /* ClubIdealValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E6D6E02E4C2E92CA2D06F1A /* ClubIdealValidator.swift */; };
+		DEB82B8C17F1406021CE70B9 /* ClubIdealDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E1714833B9901C5F554F5E8 /* ClubIdealDetailView.swift */; };
+		D8B1FDD62CA5CF0F73ECF408 /* ClubIdealFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D44A7F6A9DCDABEAE50E028 /* ClubIdealFormView.swift */; };
+		297660612605B3BD159D293C /* ClubIdealRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE08B8F84878169C57E64363 /* ClubIdealRowView.swift */; };
+		F6FDC920B5A39C9220827915 /* ClubIdealsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ACB5378490440859A21288A /* ClubIdealsListView.swift */; };
+		BF861248AFAC70E897A9B57A /* RelationshipTypesEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25BD224AF1643CFEA6BE1C37 /* RelationshipTypesEndpoint.swift */; };
+		70702F5B0B173B83A62A565C /* RelationshipTypesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98E3F792DC073F080F3F3794 /* RelationshipTypesRepository.swift */; };
+		F2A4D00E01404D4EB8103043 /* RelationshipType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 393BD886A127959DBA498E98 /* RelationshipType.swift */; };
+		CAD45A2109899B5A02E5066C /* RelationshipTypeDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCC7912CEC4B5DDD5A9AFB42 /* RelationshipTypeDraft.swift */; };
+		090F533BA2080D193D873F06 /* RelationshipTypeFormStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7BDDE94A0ECFCD574DC7490 /* RelationshipTypeFormStore.swift */; };
+		EAB641A3A6299A256ACC6EBB /* RelationshipTypesListStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A560CC25A9BC5B1274B55A38 /* RelationshipTypesListStore.swift */; };
+		D3DFD3EA53315BEAEC88FA68 /* RelationshipTypeValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63D87ACE80E0210E5684AAEB /* RelationshipTypeValidator.swift */; };
+		9FAC5673A2E1C0F2F8282B62 /* RelationshipTypeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E31B4EF825A42448FF8A028E /* RelationshipTypeDetailView.swift */; };
+		F7046872A80A14F3564A27AF /* RelationshipTypeFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F72FE739E0E62D84A257E17 /* RelationshipTypeFormView.swift */; };
+		FD2D1C156F365BFE7E9FF87F /* RelationshipTypeRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96F50134DBFD6612C68543B0 /* RelationshipTypeRowView.swift */; };
+		A527E1C93095B3A684D1993C /* RelationshipTypesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10FB61C8F589B7EC10F736B0 /* RelationshipTypesListView.swift */; };
+		65AFC052CF3BA350B1024ABE /* AllergiesEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91E7FD083DA5C34651C5DA81 /* AllergiesEndpoint.swift */; };
+		735A6A44384D7E828F84FA12 /* AllergiesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1E1FEF18E4B1B45D2C67179 /* AllergiesRepository.swift */; };
+		7AEAB4A575D313C9CF460176 /* Allergy.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1BBFFB788C90A5653A2CFA7 /* Allergy.swift */; };
+		35E38C3D7576236FCD5B42A5 /* AllergyDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE3022FCE6AC6DC7CB76DBBD /* AllergyDraft.swift */; };
+		B1483DDB5E2D31E720F6CE88 /* AllergiesListStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F61B1FFD7240DE7E41857B6F /* AllergiesListStore.swift */; };
+		2A398CCFA69A34B612BF1364 /* AllergyFormStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40BA4644CD2E187CBB8C1C4C /* AllergyFormStore.swift */; };
+		A4AFFD64E90306FE8E87BCEE /* AllergyValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 776EFBF9E023DCC36D4DA508 /* AllergyValidator.swift */; };
+		3865E2910F5557A603AE0664 /* AllergiesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F19FF0AD402A60A9859B4C8C /* AllergiesListView.swift */; };
+		8848B898A44DD7D519EE4721 /* AllergyDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F60F5AE914E2DFA2946D6E3 /* AllergyDetailView.swift */; };
+		560536A0F90B265ABBC3934B /* AllergyFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8633249184088E90189AE7E /* AllergyFormView.swift */; };
+		612CA5EA581976E1976AF387 /* AllergyRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E562D1B67A1EC3FB95D0D14 /* AllergyRowView.swift */; };
+		E46102D935AE47510E0CCB17 /* DiseasesEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCB584E476E6CD5CD4C26694 /* DiseasesEndpoint.swift */; };
+		DCA168F3E80FD9C2478794EE /* DiseasesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E26AAEB5C158ADD82FE13B6 /* DiseasesRepository.swift */; };
+		E1A7995795A3CE359A3DE325 /* Disease.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23E8E2D4195ACF8CFC92F735 /* Disease.swift */; };
+		DF95C9B74054DA774F7C474D /* DiseaseDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79ECB73D329E78A1EAAD9522 /* DiseaseDraft.swift */; };
+		424D64882F5FCB5860133113 /* DiseaseFormStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A279D65FE79CBEA045912988 /* DiseaseFormStore.swift */; };
+		982CFFF8BC240428E87876EC /* DiseasesListStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13498E2D8C2E491D531E9B14 /* DiseasesListStore.swift */; };
+		70614F5485EE1BFC5E0F8FB9 /* DiseaseValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CB57E02B3D148D6F4387783 /* DiseaseValidator.swift */; };
+		D23423754A8C171D8E759FC1 /* DiseaseDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B45C06B596F9F9BC419471D8 /* DiseaseDetailView.swift */; };
+		F7CCCF3A81DD04A8E6FC3CF0 /* DiseaseFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A09A2529DCD92215F9A981 /* DiseaseFormView.swift */; };
+		30AA459982A2557D9F0E299C /* DiseaseRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62E0F775F3D93DC119939B59 /* DiseaseRowView.swift */; };
+		77C8EB3C5A17CEA96FCCBC5E /* DiseasesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6059C82F7866A8FC38291C7B /* DiseasesListView.swift */; };
+		3D0A5F008AAA522583E19C00 /* MedicinesEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63678150F8FDBBCE264ECDC2 /* MedicinesEndpoint.swift */; };
+		2EC329772130A17C3C2CC6F4 /* MedicinesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = E66B17071F5449481B76C013 /* MedicinesRepository.swift */; };
+		C5F297AC5D68D209E510FCEE /* Medicine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B187EAEB21E7775C0EFEE62 /* Medicine.swift */; };
+		A532257093A3F329DFF53A2F /* MedicineDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08DC520B9574F2B055C53284 /* MedicineDraft.swift */; };
+		49151A857A4475FC1268A429 /* MedicineFormStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91D37B91D3C8B657E6D26A57 /* MedicineFormStore.swift */; };
+		E40C8B0DB4EEF87BA26B1752 /* MedicinesListStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3512E19AB4B06C563B6849BB /* MedicinesListStore.swift */; };
+		CB59FF46E274055CE4EF16A0 /* MedicineValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6096BB8BE64F93ED3EF99EE5 /* MedicineValidator.swift */; };
+		E0F3201BA667753E59C532A5 /* MedicineDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F079398C8ACF503B7A3E9D5E /* MedicineDetailView.swift */; };
+		5798C21AF51C7622FEF84B26 /* MedicineFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE896CBA4C6F40AB0A30BFF2 /* MedicineFormView.swift */; };
+		C4C4A6BFB1F67E9995C01ADF /* MedicineRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA1669D71E9865C107E016EF /* MedicineRowView.swift */; };
+		EBCA199C40C4114C8658ACCB /* MedicinesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C94787990BC6902F0BBCA92A /* MedicinesListView.swift */; };
+		CDA0F7A614DE481D2D7038BF /* ActivityTypesEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79D3596B2E7D7E4F21404C01 /* ActivityTypesEndpoint.swift */; };
+		B90183C5A3747F59BCB199C2 /* ActivityTypesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D43E8353CFB429DAF2EE462 /* ActivityTypesRepository.swift */; };
+		D3BA08B71D7315F2EB0CED62 /* ActivityType.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB7D5BA1F71DB695835449AC /* ActivityType.swift */; };
+		4D6C10005F621D7A02D8D633 /* ActivityTypeDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6F0604B7B3E55F75F2889F7 /* ActivityTypeDraft.swift */; };
+		C3C6F864C3A54D253318C9B0 /* ActivityTypeFormStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E939897BE603584C5520AA7F /* ActivityTypeFormStore.swift */; };
+		0B9E1884DCEE930805A20E43 /* ActivityTypesListStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9B2B30D5652621155543DC1 /* ActivityTypesListStore.swift */; };
+		70A21A9DDAA1F72C0ABBE9A0 /* ActivityTypeValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7283CAC30DF0A341FC08956E /* ActivityTypeValidator.swift */; };
+		37F7EE8F90F00E192F3EC492 /* ActivityTypeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCE83ECEDC6F75878E588891 /* ActivityTypeDetailView.swift */; };
+		FB2BCD7A772BA69C88F1816C /* ActivityTypeFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62EE9404A1251B582D0EC92E /* ActivityTypeFormView.swift */; };
+		3E1257960B5325D83A8454F4 /* ActivityTypeRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A58230035A8E8182E930F985 /* ActivityTypeRowView.swift */; };
+		B6D345A48DFEFC205D2DAF1F /* ActivityTypesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8071539D25277F2AA1EFCC2 /* ActivityTypesListView.swift */; };
+		A04D3FD2FEC49F15AF94193D /* FinanceCategoriesEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E78E61CE06BE4704A8726FA /* FinanceCategoriesEndpoint.swift */; };
+		87A507932A20D597F87019D0 /* FinanceCategoriesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44693E8DCF1AB1C2E14327B5 /* FinanceCategoriesRepository.swift */; };
+		22A42B50F930505B50AEE42A /* FinanceCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1085A529D1974F2C1E4944B2 /* FinanceCategory.swift */; };
+		EE31AA9BBB67FB7E68A8452D /* FinanceCategoryDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2B6A4CD1BB84C1883DB8FE0 /* FinanceCategoryDraft.swift */; };
+		C742803A5FDC7AD62A8208F4 /* FinanceCategoriesListStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26813BD56EA620C1F602DFD7 /* FinanceCategoriesListStore.swift */; };
+		8E218141D12F919D7DA02133 /* FinanceCategoryFormStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19D3F3B6D13D26666AFBFE13 /* FinanceCategoryFormStore.swift */; };
+		4DDF192DF9F57B6E56167ADE /* FinanceCategoryValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F833BB21A4C8A15A76D08F3F /* FinanceCategoryValidator.swift */; };
+		6CF47E0ADEA4610BBBE59535 /* FinanceCategoriesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA534620612D861CD908796B /* FinanceCategoriesListView.swift */; };
+		AD41A5E1DD1A0381AEEEC3BF /* FinanceCategoryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47EA6269BE8F556AA86D2172 /* FinanceCategoryDetailView.swift */; };
+		2AA6AEEBF4DF202A0FE535B9 /* FinanceCategoryFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D502F94E61C09D0FDE78B12D /* FinanceCategoryFormView.swift */; };
+		DD6515449260BCB52B4F2A0F /* FinanceCategoryRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D53C82D8CC119E0B7DA5ABC8 /* FinanceCategoryRowView.swift */; };
+		98B31AE039F1C732ED9ADED9 /* InventoryCategoriesEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = D38B909BDA955D7CABA9784F /* InventoryCategoriesEndpoint.swift */; };
+		CD61D367D7ECCE12CC8AD1AD /* InventoryCategoriesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2928001C9E7121B9D3BEFEA4 /* InventoryCategoriesRepository.swift */; };
+		657245D2CD0459EEC1CAA6EC /* InventoryCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 254FAEFC5C212E4E9DD84A45 /* InventoryCategory.swift */; };
+		16318BBC89BA05A6802DD26B /* InventoryCategoryDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7689C3B31A5742E6FB8C0DA8 /* InventoryCategoryDraft.swift */; };
+		9FEC00D8707C15E21E111F18 /* InventoryCategoriesListStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C42F5545653676BBEDCCDAE6 /* InventoryCategoriesListStore.swift */; };
+		C5C8D0EE252CF78B6216ECA0 /* InventoryCategoryFormStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB6F0AAB7AE097CC6014E9B1 /* InventoryCategoryFormStore.swift */; };
+		06B91DB6F5AEACEDE4886E31 /* InventoryCategoryValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41C04A309FD794D5BAA34EBA /* InventoryCategoryValidator.swift */; };
+		5DCC2450D1F7DB85BD84D2D9 /* InventoryCategoriesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E34B19A67DE05ADDF2E0962B /* InventoryCategoriesListView.swift */; };
+		2195DB9317B87BE09B25D1CD /* InventoryCategoryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 623CA93F06792AB07264601B /* InventoryCategoryDetailView.swift */; };
+		5AF436F07A79908584287F86 /* InventoryCategoryFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9B2F8E808E17F2898FF038D /* InventoryCategoryFormView.swift */; };
+		F8F597E5B5437D24FD4ADE34 /* InventoryCategoryRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 773D9FFA093E88D5A6E16B18 /* InventoryCategoryRowView.swift */; };
+		185EDCA680FFE9F8F91E4DB1 /* CamporeeEventTypesEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4550500D4BA05D3EE3B8DD5 /* CamporeeEventTypesEndpoint.swift */; };
+		92A6D6DC3356655C645937F1 /* CamporeeEventTypesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96300892A67D189B81667D6F /* CamporeeEventTypesRepository.swift */; };
+		DC039EF498E09C1169CF31EA /* CamporeeEventType.swift in Sources */ = {isa = PBXBuildFile; fileRef = E61DED7E0352D5D3A2AFC6BC /* CamporeeEventType.swift */; };
+		8A735FA18AF6AA778E0FF17F /* CamporeeEventTypeDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EB9DBDBA49501A6A37BB5D9 /* CamporeeEventTypeDraft.swift */; };
+		AB95E9303086FCFFAC5C0177 /* CamporeeEventTypeFormStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7679403C072241808D7DF7B8 /* CamporeeEventTypeFormStore.swift */; };
+		F2B4A203F28E794167431AB3 /* CamporeeEventTypesListStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A59FD88D30913C2383AEE38 /* CamporeeEventTypesListStore.swift */; };
+		FE39A94F39B4524575F5B8FB /* CamporeeEventTypeValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECAFDDDA938B5AE603613DC5 /* CamporeeEventTypeValidator.swift */; };
+		389A063E85D150D21FF332F7 /* CamporeeEventTypeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53400154F3635E54DC58990E /* CamporeeEventTypeDetailView.swift */; };
+		D1FB5CEA1E56F25879647C17 /* CamporeeEventTypeFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C862D099885412311E962D89 /* CamporeeEventTypeFormView.swift */; };
+		26574A5A69B3F86FA4192158 /* CamporeeEventTypeRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8BA97C102B327E56858A88E /* CamporeeEventTypeRowView.swift */; };
+		3EA3C98D844EAB1B33289BF3 /* CamporeeEventTypesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B66B949E3080E6E38470737A /* CamporeeEventTypesListView.swift */; };
+		E2A59B56090AB1D774FE7912 /* HonorCategoriesEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0D500074A8B35B6918517A /* HonorCategoriesEndpoint.swift */; };
+		CC93051A87EA259FE6DF4280 /* HonorCategoriesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49BA6475AFFC7A5DAD0B15DB /* HonorCategoriesRepository.swift */; };
+		582C94F7F47137DBB34B6A7B /* HonorCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6A39527EEB9F406AF651ABD /* HonorCategory.swift */; };
+		EE2EB83DEC819F44E1A6DF88 /* HonorCategoryDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2E585E0AF1E12E220531933 /* HonorCategoryDraft.swift */; };
+		AF6FE5FC5543CF39D7C70D7E /* HonorCategoriesListStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 422640256F54826E078B9E98 /* HonorCategoriesListStore.swift */; };
+		BAE186368719BB9C40678616 /* HonorCategoryFormStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03896AE03DB043833E603FC5 /* HonorCategoryFormStore.swift */; };
+		2B4BA483285A3727E804D9CF /* HonorCategoryValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC70B962D66CBD1047F93F77 /* HonorCategoryValidator.swift */; };
+		8E28AD61E3409B5494F5EA28 /* HonorCategoriesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0CE69DC3543BB8E7B755E31 /* HonorCategoriesListView.swift */; };
+		507ED0929F5B931F95E9036E /* HonorCategoryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 391169472543A16A943A9E36 /* HonorCategoryDetailView.swift */; };
+		4848D19B243DA7C023C72E39 /* HonorCategoryFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50A2B13509482E56BFE48C1C /* HonorCategoryFormView.swift */; };
+		76AE6D4100C18ED4C081A1D5 /* HonorCategoryRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3B71C7B54024F88AB9548E6 /* HonorCategoryRowView.swift */; };
+		FDC44BD6AA03B57548D5D74D /* ReferenceCatalogsHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E13478908966827BF1F48EB /* ReferenceCatalogsHomeView.swift */; };
+		526B5DB5C53E24A947869C8E /* ClubIdealValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 361170F0F219DF38A601E69A /* ClubIdealValidatorTests.swift */; };
+		B75D3E440BEA09F67262595D /* ClubIdealsRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0E49828C74902419F9DBFFA /* ClubIdealsRepositoryTests.swift */; };
+		32D6D28FF4BE2CC6C15A9897 /* ClubIdealsStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADE976619FC1CDE43B23996D /* ClubIdealsStoreTests.swift */; };
+		CC9F5663ABA22CBFDA0486F5 /* HTTPClubIdealsRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51714149FD9EEF9A4AC61692 /* HTTPClubIdealsRepositoryTests.swift */; };
+		696A9DF397621B09E58BE92E /* HTTPRelationshipTypesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F5FCBA42D43C1EB1BC3CB4A /* HTTPRelationshipTypesRepositoryTests.swift */; };
+		88838D4786A17D680860F1A7 /* RelationshipTypeValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 773AAAA8A463A3ED549CD8F6 /* RelationshipTypeValidatorTests.swift */; };
+		E39E1F9709030BB14DCFE433 /* RelationshipTypesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34BFBC21D8B7388462E9F73C /* RelationshipTypesRepositoryTests.swift */; };
+		BA2A268485659A62B7D6D40F /* RelationshipTypesStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0657BCF707422DB5AAF00A1 /* RelationshipTypesStoreTests.swift */; };
+		91DC9B09CA59B7BBBADEEF02 /* AllergiesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 529315DD81FFE3C2CEA2CB95 /* AllergiesRepositoryTests.swift */; };
+		1F2D6F6956A6BE62D8619565 /* AllergiesStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 558C1371B59BB40F955561BC /* AllergiesStoreTests.swift */; };
+		51B9FF1D2F856258D85B33FD /* AllergyValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D86E377555E47B81AE59AC4 /* AllergyValidatorTests.swift */; };
+		A7EBA2B7C4A9D961FCB81E3D /* HTTPAllergiesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47E807FF633502095E33D271 /* HTTPAllergiesRepositoryTests.swift */; };
+		71403504CE4760E6F7A7B458 /* DiseaseValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 596707E8AEFAA26B21ADC164 /* DiseaseValidatorTests.swift */; };
+		D348E54ADBB9653D8225C188 /* DiseasesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEFAD79D6D3791CF915291A5 /* DiseasesRepositoryTests.swift */; };
+		8815E3D507B7F9A0A4E984C1 /* DiseasesStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E34DB31129C562CCCF01929 /* DiseasesStoreTests.swift */; };
+		892C623BA826C0BDAA1F3CC5 /* HTTPDiseasesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B695FA16B208F50F5093C5 /* HTTPDiseasesRepositoryTests.swift */; };
+		F02C836FA373A21539F9FA3D /* HTTPMedicinesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C394407FA01B0D1B94A5DDD /* HTTPMedicinesRepositoryTests.swift */; };
+		969B94E71CF3F73143CDDE12 /* MedicineValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F0A2E410C5A1A5C82E14737 /* MedicineValidatorTests.swift */; };
+		28D1F11A4E3FC158176E2910 /* MedicinesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2A313CB9235E3C4D34E6E80 /* MedicinesRepositoryTests.swift */; };
+		17F50896359E23BD97366CC5 /* MedicinesStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FA79EDA6AC9CF473CD8CA1B /* MedicinesStoreTests.swift */; };
+		496226452419EDCBC7E7FDBC /* ActivityTypeValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67BBFEDEA73302C60EB47DD5 /* ActivityTypeValidatorTests.swift */; };
+		CF49DBEDDE85051752C2A071 /* ActivityTypesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D54EBFBC50D316FFDF3F0F29 /* ActivityTypesRepositoryTests.swift */; };
+		E1B256AC4C0A93AEE7BE5CAA /* ActivityTypesStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A277E7203A567E3F4FA10702 /* ActivityTypesStoreTests.swift */; };
+		F5F678B95737E9CDB0A4AE83 /* HTTPActivityTypesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34254C45A696DA8E27D5BC3 /* HTTPActivityTypesRepositoryTests.swift */; };
+		17A87980E567D1E3EA3A6EBB /* FinanceCategoriesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF85BBE7FF9CA6BCC94B97D9 /* FinanceCategoriesRepositoryTests.swift */; };
+		AB8FBC607F582F173A43011E /* FinanceCategoriesStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D85212E487D475ADFC1AE94A /* FinanceCategoriesStoreTests.swift */; };
+		2BC1747CED56268CD866EA96 /* FinanceCategoryValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F98301AF5B57D47516A5154 /* FinanceCategoryValidatorTests.swift */; };
+		AF8E800F452631FCC99AFA4B /* HTTPFinanceCategoriesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F6FDEC722A61DD7DC7CF4A8 /* HTTPFinanceCategoriesRepositoryTests.swift */; };
+		1F9BF66C1DFCE13DFDB5D22E /* HTTPInventoryCategoriesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00AE56FCE661582B52F48E9 /* HTTPInventoryCategoriesRepositoryTests.swift */; };
+		FCF0824AC1205B821422A089 /* InventoryCategoriesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86E5639C31FF756CC42B198A /* InventoryCategoriesRepositoryTests.swift */; };
+		6ACD078830A0C28926E1C309 /* InventoryCategoriesStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F53CDFB24E1A4949255CC80 /* InventoryCategoriesStoreTests.swift */; };
+		41C5E83FA22C23F292F05FDC /* InventoryCategoryValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F0BAF71D63B8DE010770F8F /* InventoryCategoryValidatorTests.swift */; };
+		785FF23759E018C75B9BBC9E /* CamporeeEventTypeValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7943E017D36E6CB3F00B8E0A /* CamporeeEventTypeValidatorTests.swift */; };
+		57375397B0023877A23C507B /* CamporeeEventTypesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 377F7C44DA341709B210FE7C /* CamporeeEventTypesRepositoryTests.swift */; };
+		54510D21E94FE7E5ABD86C9A /* CamporeeEventTypesStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE31569BFB8DEB437147EBE2 /* CamporeeEventTypesStoreTests.swift */; };
+		561EE6FF09A0A851B83706DF /* HTTPCamporeeEventTypesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02400F9AC9124986D411ECD1 /* HTTPCamporeeEventTypesRepositoryTests.swift */; };
+		206E188E3FDE6F793B3CC15A /* HTTPHonorCategoriesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE11DD0CC904394E9107680F /* HTTPHonorCategoriesRepositoryTests.swift */; };
+		5F19AF7585D04418D1B23F52 /* HonorCategoriesRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDB9EB0FEB532F2FA2A6416C /* HonorCategoriesRepositoryTests.swift */; };
+		6EC78AF91BF5680B0669BC55 /* HonorCategoriesStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C43C7D7A0FEFC507CEFA8B84 /* HonorCategoriesStoreTests.swift */; };
+		5930CEB8DA875FEDB034A915 /* HonorCategoryValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 721FE5E30186EEBD3434198E /* HonorCategoryValidatorTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -365,6 +531,172 @@
 		FC0000000000000000000002 /* ChurchesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Churches/ChurchesRepositoryTests.swift; sourceTree = "<group>"; };
 		FC0000000000000000000003 /* ChurchesStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Churches/ChurchesStoreTests.swift; sourceTree = "<group>"; };
 		FC0000000000000000000004 /* HTTPChurchesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Churches/HTTPChurchesRepositoryTests.swift; sourceTree = "<group>"; };
+		100000000000000000000001 /* ClubType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubTypes/Models/ClubType.swift; sourceTree = "<group>"; };
+		100000000000000000000002 /* ClubTypeDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubTypes/Models/ClubTypeDraft.swift; sourceTree = "<group>"; };
+		100000000000000000000003 /* ClubTypesEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubTypes/Data/ClubTypesEndpoint.swift; sourceTree = "<group>"; };
+		100000000000000000000004 /* ClubTypesRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubTypes/Data/ClubTypesRepository.swift; sourceTree = "<group>"; };
+		100000000000000000000005 /* ClubTypeValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubTypes/Validation/ClubTypeValidator.swift; sourceTree = "<group>"; };
+		100000000000000000000006 /* ClubTypesListStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubTypes/Stores/ClubTypesListStore.swift; sourceTree = "<group>"; };
+		100000000000000000000007 /* ClubTypeFormStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubTypes/Stores/ClubTypeFormStore.swift; sourceTree = "<group>"; };
+		100000000000000000000008 /* ClubTypeRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubTypes/Views/ClubTypeRowView.swift; sourceTree = "<group>"; };
+		100000000000000000000009 /* ClubTypesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubTypes/Views/ClubTypesListView.swift; sourceTree = "<group>"; };
+		10000000000000000000000A /* ClubTypeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubTypes/Views/ClubTypeDetailView.swift; sourceTree = "<group>"; };
+		10000000000000000000000B /* ClubTypeFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubTypes/Views/ClubTypeFormView.swift; sourceTree = "<group>"; };
+		120000000000000000000001 /* ClubTypeValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubTypes/ClubTypeValidatorTests.swift; sourceTree = "<group>"; };
+		120000000000000000000002 /* ClubTypesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubTypes/ClubTypesRepositoryTests.swift; sourceTree = "<group>"; };
+		120000000000000000000003 /* ClubTypesStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubTypes/ClubTypesStoreTests.swift; sourceTree = "<group>"; };
+		120000000000000000000004 /* HTTPClubTypesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubTypes/HTTPClubTypesRepositoryTests.swift; sourceTree = "<group>"; };
+		C81D540FA5FE9AB631578E50 /* ClubIdealsEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubIdeals/Data/ClubIdealsEndpoint.swift; sourceTree = "<group>"; };
+		B50E9B25665718030FD66AD4 /* ClubIdealsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubIdeals/Data/ClubIdealsRepository.swift; sourceTree = "<group>"; };
+		A685A842403A12FBC3DAEDCF /* ClubIdeal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubIdeals/Models/ClubIdeal.swift; sourceTree = "<group>"; };
+		776BE3B72ECE3788E734D95D /* ClubIdealDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubIdeals/Models/ClubIdealDraft.swift; sourceTree = "<group>"; };
+		807ED58C9B22DC2B5D858040 /* ClubIdealFormStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubIdeals/Stores/ClubIdealFormStore.swift; sourceTree = "<group>"; };
+		98A88D2ECDF8B28E1B302067 /* ClubIdealsListStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubIdeals/Stores/ClubIdealsListStore.swift; sourceTree = "<group>"; };
+		9E6D6E02E4C2E92CA2D06F1A /* ClubIdealValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubIdeals/Validation/ClubIdealValidator.swift; sourceTree = "<group>"; };
+		5E1714833B9901C5F554F5E8 /* ClubIdealDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubIdeals/Views/ClubIdealDetailView.swift; sourceTree = "<group>"; };
+		0D44A7F6A9DCDABEAE50E028 /* ClubIdealFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubIdeals/Views/ClubIdealFormView.swift; sourceTree = "<group>"; };
+		AE08B8F84878169C57E64363 /* ClubIdealRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubIdeals/Views/ClubIdealRowView.swift; sourceTree = "<group>"; };
+		3ACB5378490440859A21288A /* ClubIdealsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubIdeals/Views/ClubIdealsListView.swift; sourceTree = "<group>"; };
+		25BD224AF1643CFEA6BE1C37 /* RelationshipTypesEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/RelationshipTypes/Data/RelationshipTypesEndpoint.swift; sourceTree = "<group>"; };
+		98E3F792DC073F080F3F3794 /* RelationshipTypesRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/RelationshipTypes/Data/RelationshipTypesRepository.swift; sourceTree = "<group>"; };
+		393BD886A127959DBA498E98 /* RelationshipType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/RelationshipTypes/Models/RelationshipType.swift; sourceTree = "<group>"; };
+		FCC7912CEC4B5DDD5A9AFB42 /* RelationshipTypeDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/RelationshipTypes/Models/RelationshipTypeDraft.swift; sourceTree = "<group>"; };
+		A7BDDE94A0ECFCD574DC7490 /* RelationshipTypeFormStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/RelationshipTypes/Stores/RelationshipTypeFormStore.swift; sourceTree = "<group>"; };
+		A560CC25A9BC5B1274B55A38 /* RelationshipTypesListStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/RelationshipTypes/Stores/RelationshipTypesListStore.swift; sourceTree = "<group>"; };
+		63D87ACE80E0210E5684AAEB /* RelationshipTypeValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/RelationshipTypes/Validation/RelationshipTypeValidator.swift; sourceTree = "<group>"; };
+		E31B4EF825A42448FF8A028E /* RelationshipTypeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/RelationshipTypes/Views/RelationshipTypeDetailView.swift; sourceTree = "<group>"; };
+		3F72FE739E0E62D84A257E17 /* RelationshipTypeFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/RelationshipTypes/Views/RelationshipTypeFormView.swift; sourceTree = "<group>"; };
+		96F50134DBFD6612C68543B0 /* RelationshipTypeRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/RelationshipTypes/Views/RelationshipTypeRowView.swift; sourceTree = "<group>"; };
+		10FB61C8F589B7EC10F736B0 /* RelationshipTypesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/RelationshipTypes/Views/RelationshipTypesListView.swift; sourceTree = "<group>"; };
+		91E7FD083DA5C34651C5DA81 /* AllergiesEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Allergies/Data/AllergiesEndpoint.swift; sourceTree = "<group>"; };
+		E1E1FEF18E4B1B45D2C67179 /* AllergiesRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Allergies/Data/AllergiesRepository.swift; sourceTree = "<group>"; };
+		F1BBFFB788C90A5653A2CFA7 /* Allergy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Allergies/Models/Allergy.swift; sourceTree = "<group>"; };
+		DE3022FCE6AC6DC7CB76DBBD /* AllergyDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Allergies/Models/AllergyDraft.swift; sourceTree = "<group>"; };
+		F61B1FFD7240DE7E41857B6F /* AllergiesListStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Allergies/Stores/AllergiesListStore.swift; sourceTree = "<group>"; };
+		40BA4644CD2E187CBB8C1C4C /* AllergyFormStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Allergies/Stores/AllergyFormStore.swift; sourceTree = "<group>"; };
+		776EFBF9E023DCC36D4DA508 /* AllergyValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Allergies/Validation/AllergyValidator.swift; sourceTree = "<group>"; };
+		F19FF0AD402A60A9859B4C8C /* AllergiesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Allergies/Views/AllergiesListView.swift; sourceTree = "<group>"; };
+		0F60F5AE914E2DFA2946D6E3 /* AllergyDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Allergies/Views/AllergyDetailView.swift; sourceTree = "<group>"; };
+		D8633249184088E90189AE7E /* AllergyFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Allergies/Views/AllergyFormView.swift; sourceTree = "<group>"; };
+		7E562D1B67A1EC3FB95D0D14 /* AllergyRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Allergies/Views/AllergyRowView.swift; sourceTree = "<group>"; };
+		CCB584E476E6CD5CD4C26694 /* DiseasesEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Diseases/Data/DiseasesEndpoint.swift; sourceTree = "<group>"; };
+		1E26AAEB5C158ADD82FE13B6 /* DiseasesRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Diseases/Data/DiseasesRepository.swift; sourceTree = "<group>"; };
+		23E8E2D4195ACF8CFC92F735 /* Disease.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Diseases/Models/Disease.swift; sourceTree = "<group>"; };
+		79ECB73D329E78A1EAAD9522 /* DiseaseDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Diseases/Models/DiseaseDraft.swift; sourceTree = "<group>"; };
+		A279D65FE79CBEA045912988 /* DiseaseFormStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Diseases/Stores/DiseaseFormStore.swift; sourceTree = "<group>"; };
+		13498E2D8C2E491D531E9B14 /* DiseasesListStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Diseases/Stores/DiseasesListStore.swift; sourceTree = "<group>"; };
+		0CB57E02B3D148D6F4387783 /* DiseaseValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Diseases/Validation/DiseaseValidator.swift; sourceTree = "<group>"; };
+		B45C06B596F9F9BC419471D8 /* DiseaseDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Diseases/Views/DiseaseDetailView.swift; sourceTree = "<group>"; };
+		71A09A2529DCD92215F9A981 /* DiseaseFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Diseases/Views/DiseaseFormView.swift; sourceTree = "<group>"; };
+		62E0F775F3D93DC119939B59 /* DiseaseRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Diseases/Views/DiseaseRowView.swift; sourceTree = "<group>"; };
+		6059C82F7866A8FC38291C7B /* DiseasesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Diseases/Views/DiseasesListView.swift; sourceTree = "<group>"; };
+		63678150F8FDBBCE264ECDC2 /* MedicinesEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Medicines/Data/MedicinesEndpoint.swift; sourceTree = "<group>"; };
+		E66B17071F5449481B76C013 /* MedicinesRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Medicines/Data/MedicinesRepository.swift; sourceTree = "<group>"; };
+		3B187EAEB21E7775C0EFEE62 /* Medicine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Medicines/Models/Medicine.swift; sourceTree = "<group>"; };
+		08DC520B9574F2B055C53284 /* MedicineDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Medicines/Models/MedicineDraft.swift; sourceTree = "<group>"; };
+		91D37B91D3C8B657E6D26A57 /* MedicineFormStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Medicines/Stores/MedicineFormStore.swift; sourceTree = "<group>"; };
+		3512E19AB4B06C563B6849BB /* MedicinesListStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Medicines/Stores/MedicinesListStore.swift; sourceTree = "<group>"; };
+		6096BB8BE64F93ED3EF99EE5 /* MedicineValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Medicines/Validation/MedicineValidator.swift; sourceTree = "<group>"; };
+		F079398C8ACF503B7A3E9D5E /* MedicineDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Medicines/Views/MedicineDetailView.swift; sourceTree = "<group>"; };
+		AE896CBA4C6F40AB0A30BFF2 /* MedicineFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Medicines/Views/MedicineFormView.swift; sourceTree = "<group>"; };
+		FA1669D71E9865C107E016EF /* MedicineRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Medicines/Views/MedicineRowView.swift; sourceTree = "<group>"; };
+		C94787990BC6902F0BBCA92A /* MedicinesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Medicines/Views/MedicinesListView.swift; sourceTree = "<group>"; };
+		79D3596B2E7D7E4F21404C01 /* ActivityTypesEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ActivityTypes/Data/ActivityTypesEndpoint.swift; sourceTree = "<group>"; };
+		1D43E8353CFB429DAF2EE462 /* ActivityTypesRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ActivityTypes/Data/ActivityTypesRepository.swift; sourceTree = "<group>"; };
+		EB7D5BA1F71DB695835449AC /* ActivityType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ActivityTypes/Models/ActivityType.swift; sourceTree = "<group>"; };
+		F6F0604B7B3E55F75F2889F7 /* ActivityTypeDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ActivityTypes/Models/ActivityTypeDraft.swift; sourceTree = "<group>"; };
+		E939897BE603584C5520AA7F /* ActivityTypeFormStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ActivityTypes/Stores/ActivityTypeFormStore.swift; sourceTree = "<group>"; };
+		D9B2B30D5652621155543DC1 /* ActivityTypesListStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ActivityTypes/Stores/ActivityTypesListStore.swift; sourceTree = "<group>"; };
+		7283CAC30DF0A341FC08956E /* ActivityTypeValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ActivityTypes/Validation/ActivityTypeValidator.swift; sourceTree = "<group>"; };
+		BCE83ECEDC6F75878E588891 /* ActivityTypeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ActivityTypes/Views/ActivityTypeDetailView.swift; sourceTree = "<group>"; };
+		62EE9404A1251B582D0EC92E /* ActivityTypeFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ActivityTypes/Views/ActivityTypeFormView.swift; sourceTree = "<group>"; };
+		A58230035A8E8182E930F985 /* ActivityTypeRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ActivityTypes/Views/ActivityTypeRowView.swift; sourceTree = "<group>"; };
+		D8071539D25277F2AA1EFCC2 /* ActivityTypesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ActivityTypes/Views/ActivityTypesListView.swift; sourceTree = "<group>"; };
+		9E78E61CE06BE4704A8726FA /* FinanceCategoriesEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/FinanceCategories/Data/FinanceCategoriesEndpoint.swift; sourceTree = "<group>"; };
+		44693E8DCF1AB1C2E14327B5 /* FinanceCategoriesRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/FinanceCategories/Data/FinanceCategoriesRepository.swift; sourceTree = "<group>"; };
+		1085A529D1974F2C1E4944B2 /* FinanceCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/FinanceCategories/Models/FinanceCategory.swift; sourceTree = "<group>"; };
+		F2B6A4CD1BB84C1883DB8FE0 /* FinanceCategoryDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/FinanceCategories/Models/FinanceCategoryDraft.swift; sourceTree = "<group>"; };
+		26813BD56EA620C1F602DFD7 /* FinanceCategoriesListStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/FinanceCategories/Stores/FinanceCategoriesListStore.swift; sourceTree = "<group>"; };
+		19D3F3B6D13D26666AFBFE13 /* FinanceCategoryFormStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/FinanceCategories/Stores/FinanceCategoryFormStore.swift; sourceTree = "<group>"; };
+		F833BB21A4C8A15A76D08F3F /* FinanceCategoryValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/FinanceCategories/Validation/FinanceCategoryValidator.swift; sourceTree = "<group>"; };
+		BA534620612D861CD908796B /* FinanceCategoriesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/FinanceCategories/Views/FinanceCategoriesListView.swift; sourceTree = "<group>"; };
+		47EA6269BE8F556AA86D2172 /* FinanceCategoryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/FinanceCategories/Views/FinanceCategoryDetailView.swift; sourceTree = "<group>"; };
+		D502F94E61C09D0FDE78B12D /* FinanceCategoryFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/FinanceCategories/Views/FinanceCategoryFormView.swift; sourceTree = "<group>"; };
+		D53C82D8CC119E0B7DA5ABC8 /* FinanceCategoryRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/FinanceCategories/Views/FinanceCategoryRowView.swift; sourceTree = "<group>"; };
+		D38B909BDA955D7CABA9784F /* InventoryCategoriesEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/InventoryCategories/Data/InventoryCategoriesEndpoint.swift; sourceTree = "<group>"; };
+		2928001C9E7121B9D3BEFEA4 /* InventoryCategoriesRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/InventoryCategories/Data/InventoryCategoriesRepository.swift; sourceTree = "<group>"; };
+		254FAEFC5C212E4E9DD84A45 /* InventoryCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/InventoryCategories/Models/InventoryCategory.swift; sourceTree = "<group>"; };
+		7689C3B31A5742E6FB8C0DA8 /* InventoryCategoryDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/InventoryCategories/Models/InventoryCategoryDraft.swift; sourceTree = "<group>"; };
+		C42F5545653676BBEDCCDAE6 /* InventoryCategoriesListStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/InventoryCategories/Stores/InventoryCategoriesListStore.swift; sourceTree = "<group>"; };
+		FB6F0AAB7AE097CC6014E9B1 /* InventoryCategoryFormStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/InventoryCategories/Stores/InventoryCategoryFormStore.swift; sourceTree = "<group>"; };
+		41C04A309FD794D5BAA34EBA /* InventoryCategoryValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/InventoryCategories/Validation/InventoryCategoryValidator.swift; sourceTree = "<group>"; };
+		E34B19A67DE05ADDF2E0962B /* InventoryCategoriesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/InventoryCategories/Views/InventoryCategoriesListView.swift; sourceTree = "<group>"; };
+		623CA93F06792AB07264601B /* InventoryCategoryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/InventoryCategories/Views/InventoryCategoryDetailView.swift; sourceTree = "<group>"; };
+		B9B2F8E808E17F2898FF038D /* InventoryCategoryFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/InventoryCategories/Views/InventoryCategoryFormView.swift; sourceTree = "<group>"; };
+		773D9FFA093E88D5A6E16B18 /* InventoryCategoryRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/InventoryCategories/Views/InventoryCategoryRowView.swift; sourceTree = "<group>"; };
+		C4550500D4BA05D3EE3B8DD5 /* CamporeeEventTypesEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/CamporeeEventTypes/Data/CamporeeEventTypesEndpoint.swift; sourceTree = "<group>"; };
+		96300892A67D189B81667D6F /* CamporeeEventTypesRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/CamporeeEventTypes/Data/CamporeeEventTypesRepository.swift; sourceTree = "<group>"; };
+		E61DED7E0352D5D3A2AFC6BC /* CamporeeEventType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/CamporeeEventTypes/Models/CamporeeEventType.swift; sourceTree = "<group>"; };
+		6EB9DBDBA49501A6A37BB5D9 /* CamporeeEventTypeDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/CamporeeEventTypes/Models/CamporeeEventTypeDraft.swift; sourceTree = "<group>"; };
+		7679403C072241808D7DF7B8 /* CamporeeEventTypeFormStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/CamporeeEventTypes/Stores/CamporeeEventTypeFormStore.swift; sourceTree = "<group>"; };
+		1A59FD88D30913C2383AEE38 /* CamporeeEventTypesListStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/CamporeeEventTypes/Stores/CamporeeEventTypesListStore.swift; sourceTree = "<group>"; };
+		ECAFDDDA938B5AE603613DC5 /* CamporeeEventTypeValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/CamporeeEventTypes/Validation/CamporeeEventTypeValidator.swift; sourceTree = "<group>"; };
+		53400154F3635E54DC58990E /* CamporeeEventTypeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/CamporeeEventTypes/Views/CamporeeEventTypeDetailView.swift; sourceTree = "<group>"; };
+		C862D099885412311E962D89 /* CamporeeEventTypeFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/CamporeeEventTypes/Views/CamporeeEventTypeFormView.swift; sourceTree = "<group>"; };
+		B8BA97C102B327E56858A88E /* CamporeeEventTypeRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/CamporeeEventTypes/Views/CamporeeEventTypeRowView.swift; sourceTree = "<group>"; };
+		B66B949E3080E6E38470737A /* CamporeeEventTypesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/CamporeeEventTypes/Views/CamporeeEventTypesListView.swift; sourceTree = "<group>"; };
+		FE0D500074A8B35B6918517A /* HonorCategoriesEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/HonorCategories/Data/HonorCategoriesEndpoint.swift; sourceTree = "<group>"; };
+		49BA6475AFFC7A5DAD0B15DB /* HonorCategoriesRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/HonorCategories/Data/HonorCategoriesRepository.swift; sourceTree = "<group>"; };
+		C6A39527EEB9F406AF651ABD /* HonorCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/HonorCategories/Models/HonorCategory.swift; sourceTree = "<group>"; };
+		D2E585E0AF1E12E220531933 /* HonorCategoryDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/HonorCategories/Models/HonorCategoryDraft.swift; sourceTree = "<group>"; };
+		422640256F54826E078B9E98 /* HonorCategoriesListStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/HonorCategories/Stores/HonorCategoriesListStore.swift; sourceTree = "<group>"; };
+		03896AE03DB043833E603FC5 /* HonorCategoryFormStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/HonorCategories/Stores/HonorCategoryFormStore.swift; sourceTree = "<group>"; };
+		FC70B962D66CBD1047F93F77 /* HonorCategoryValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/HonorCategories/Validation/HonorCategoryValidator.swift; sourceTree = "<group>"; };
+		B0CE69DC3543BB8E7B755E31 /* HonorCategoriesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/HonorCategories/Views/HonorCategoriesListView.swift; sourceTree = "<group>"; };
+		391169472543A16A943A9E36 /* HonorCategoryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/HonorCategories/Views/HonorCategoryDetailView.swift; sourceTree = "<group>"; };
+		50A2B13509482E56BFE48C1C /* HonorCategoryFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/HonorCategories/Views/HonorCategoryFormView.swift; sourceTree = "<group>"; };
+		B3B71C7B54024F88AB9548E6 /* HonorCategoryRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/HonorCategories/Views/HonorCategoryRowView.swift; sourceTree = "<group>"; };
+		9E13478908966827BF1F48EB /* ReferenceCatalogsHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Management/Views/ReferenceCatalogsHomeView.swift; sourceTree = "<group>"; };
+		361170F0F219DF38A601E69A /* ClubIdealValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubIdeals/ClubIdealValidatorTests.swift; sourceTree = "<group>"; };
+		C0E49828C74902419F9DBFFA /* ClubIdealsRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubIdeals/ClubIdealsRepositoryTests.swift; sourceTree = "<group>"; };
+		ADE976619FC1CDE43B23996D /* ClubIdealsStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubIdeals/ClubIdealsStoreTests.swift; sourceTree = "<group>"; };
+		51714149FD9EEF9A4AC61692 /* HTTPClubIdealsRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ClubIdeals/HTTPClubIdealsRepositoryTests.swift; sourceTree = "<group>"; };
+		9F5FCBA42D43C1EB1BC3CB4A /* HTTPRelationshipTypesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/RelationshipTypes/HTTPRelationshipTypesRepositoryTests.swift; sourceTree = "<group>"; };
+		773AAAA8A463A3ED549CD8F6 /* RelationshipTypeValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/RelationshipTypes/RelationshipTypeValidatorTests.swift; sourceTree = "<group>"; };
+		34BFBC21D8B7388462E9F73C /* RelationshipTypesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/RelationshipTypes/RelationshipTypesRepositoryTests.swift; sourceTree = "<group>"; };
+		C0657BCF707422DB5AAF00A1 /* RelationshipTypesStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/RelationshipTypes/RelationshipTypesStoreTests.swift; sourceTree = "<group>"; };
+		529315DD81FFE3C2CEA2CB95 /* AllergiesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Allergies/AllergiesRepositoryTests.swift; sourceTree = "<group>"; };
+		558C1371B59BB40F955561BC /* AllergiesStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Allergies/AllergiesStoreTests.swift; sourceTree = "<group>"; };
+		9D86E377555E47B81AE59AC4 /* AllergyValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Allergies/AllergyValidatorTests.swift; sourceTree = "<group>"; };
+		47E807FF633502095E33D271 /* HTTPAllergiesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Allergies/HTTPAllergiesRepositoryTests.swift; sourceTree = "<group>"; };
+		596707E8AEFAA26B21ADC164 /* DiseaseValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Diseases/DiseaseValidatorTests.swift; sourceTree = "<group>"; };
+		AEFAD79D6D3791CF915291A5 /* DiseasesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Diseases/DiseasesRepositoryTests.swift; sourceTree = "<group>"; };
+		3E34DB31129C562CCCF01929 /* DiseasesStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Diseases/DiseasesStoreTests.swift; sourceTree = "<group>"; };
+		10B695FA16B208F50F5093C5 /* HTTPDiseasesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Diseases/HTTPDiseasesRepositoryTests.swift; sourceTree = "<group>"; };
+		2C394407FA01B0D1B94A5DDD /* HTTPMedicinesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Medicines/HTTPMedicinesRepositoryTests.swift; sourceTree = "<group>"; };
+		9F0A2E410C5A1A5C82E14737 /* MedicineValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Medicines/MedicineValidatorTests.swift; sourceTree = "<group>"; };
+		C2A313CB9235E3C4D34E6E80 /* MedicinesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Medicines/MedicinesRepositoryTests.swift; sourceTree = "<group>"; };
+		6FA79EDA6AC9CF473CD8CA1B /* MedicinesStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Medicines/MedicinesStoreTests.swift; sourceTree = "<group>"; };
+		67BBFEDEA73302C60EB47DD5 /* ActivityTypeValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ActivityTypes/ActivityTypeValidatorTests.swift; sourceTree = "<group>"; };
+		D54EBFBC50D316FFDF3F0F29 /* ActivityTypesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ActivityTypes/ActivityTypesRepositoryTests.swift; sourceTree = "<group>"; };
+		A277E7203A567E3F4FA10702 /* ActivityTypesStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ActivityTypes/ActivityTypesStoreTests.swift; sourceTree = "<group>"; };
+		C34254C45A696DA8E27D5BC3 /* HTTPActivityTypesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ActivityTypes/HTTPActivityTypesRepositoryTests.swift; sourceTree = "<group>"; };
+		EF85BBE7FF9CA6BCC94B97D9 /* FinanceCategoriesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/FinanceCategories/FinanceCategoriesRepositoryTests.swift; sourceTree = "<group>"; };
+		D85212E487D475ADFC1AE94A /* FinanceCategoriesStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/FinanceCategories/FinanceCategoriesStoreTests.swift; sourceTree = "<group>"; };
+		6F98301AF5B57D47516A5154 /* FinanceCategoryValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/FinanceCategories/FinanceCategoryValidatorTests.swift; sourceTree = "<group>"; };
+		2F6FDEC722A61DD7DC7CF4A8 /* HTTPFinanceCategoriesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/FinanceCategories/HTTPFinanceCategoriesRepositoryTests.swift; sourceTree = "<group>"; };
+		D00AE56FCE661582B52F48E9 /* HTTPInventoryCategoriesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/InventoryCategories/HTTPInventoryCategoriesRepositoryTests.swift; sourceTree = "<group>"; };
+		86E5639C31FF756CC42B198A /* InventoryCategoriesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/InventoryCategories/InventoryCategoriesRepositoryTests.swift; sourceTree = "<group>"; };
+		3F53CDFB24E1A4949255CC80 /* InventoryCategoriesStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/InventoryCategories/InventoryCategoriesStoreTests.swift; sourceTree = "<group>"; };
+		3F0BAF71D63B8DE010770F8F /* InventoryCategoryValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/InventoryCategories/InventoryCategoryValidatorTests.swift; sourceTree = "<group>"; };
+		7943E017D36E6CB3F00B8E0A /* CamporeeEventTypeValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/CamporeeEventTypes/CamporeeEventTypeValidatorTests.swift; sourceTree = "<group>"; };
+		377F7C44DA341709B210FE7C /* CamporeeEventTypesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/CamporeeEventTypes/CamporeeEventTypesRepositoryTests.swift; sourceTree = "<group>"; };
+		AE31569BFB8DEB437147EBE2 /* CamporeeEventTypesStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/CamporeeEventTypes/CamporeeEventTypesStoreTests.swift; sourceTree = "<group>"; };
+		02400F9AC9124986D411ECD1 /* HTTPCamporeeEventTypesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/CamporeeEventTypes/HTTPCamporeeEventTypesRepositoryTests.swift; sourceTree = "<group>"; };
+		BE11DD0CC904394E9107680F /* HTTPHonorCategoriesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/HonorCategories/HTTPHonorCategoriesRepositoryTests.swift; sourceTree = "<group>"; };
+		CDB9EB0FEB532F2FA2A6416C /* HonorCategoriesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/HonorCategories/HonorCategoriesRepositoryTests.swift; sourceTree = "<group>"; };
+		C43C7D7A0FEFC507CEFA8B84 /* HonorCategoriesStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/HonorCategories/HonorCategoriesStoreTests.swift; sourceTree = "<group>"; };
+		721FE5E30186EEBD3434198E /* HonorCategoryValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/HonorCategories/HonorCategoryValidatorTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -473,6 +805,17 @@
 				FA0000000000000000000009 /* ChurchesListView.swift */,
 				FA000000000000000000000A /* ChurchDetailView.swift */,
 				FA000000000000000000000B /* ChurchFormView.swift */,
+				100000000000000000000001 /* ClubType.swift */,
+				100000000000000000000002 /* ClubTypeDraft.swift */,
+				100000000000000000000003 /* ClubTypesEndpoint.swift */,
+				100000000000000000000004 /* ClubTypesRepository.swift */,
+				100000000000000000000005 /* ClubTypeValidator.swift */,
+				100000000000000000000006 /* ClubTypesListStore.swift */,
+				100000000000000000000007 /* ClubTypeFormStore.swift */,
+				100000000000000000000008 /* ClubTypeRowView.swift */,
+				100000000000000000000009 /* ClubTypesListView.swift */,
+				10000000000000000000000A /* ClubTypeDetailView.swift */,
+				10000000000000000000000B /* ClubTypeFormView.swift */,
 				B01000000000000000000005 /* AppRoute.swift */,
 				B01000000000000000000006 /* AppSession.swift */,
 				B01000000000000000000007 /* AppContainer.swift */,
@@ -517,6 +860,17 @@
 				B0100000000000000000002E /* ProtectedCountriesRepository.swift */,
 				C90000000000000000000021 /* UITestFixtureBootstrap.swift */,
 				7EE127A3EF24F7C551BC6600 /* Assets.xcassets */,
+				939AC068B88E048236BCE46E /* ClubIdeals */,
+				FB0BB35BF30DB67D4A4C6FE8 /* RelationshipTypes */,
+				1F602645676E1595738B2993 /* Allergies */,
+				4F8A0F8882842C9E4368B3F1 /* Diseases */,
+				FD6D2729BE7D44E9A8D8D0ED /* Medicines */,
+				72319A9482B2A2942FDDE0A7 /* ActivityTypes */,
+				AA0DF85559491F37569C5F3F /* FinanceCategories */,
+				F6A5841D07FFC888201E4DD7 /* InventoryCategories */,
+				8AB2CAB08C7BE690956A7924 /* CamporeeEventTypes */,
+				325A01A9A926D3AB084BE006 /* HonorCategories */,
+				9E13478908966827BF1F48EB /* ReferenceCatalogsHomeView.swift */,
 			);
 			name = SACDIAAdmin;
 			path = SACDIAAdmin;
@@ -547,6 +901,16 @@
 				7731D64703FB66AE780829D9 /* SACDIAAdmin.app */,
 				E0CD4D575C4A97027A70421A /* SACDIAAdminTests.xctest */,
 				C90000000000000000000031 /* SACDIAAdminUITests.xctest */,
+				2BA2F1A929EA6815B153132C /* ClubIdeals */,
+				7617C77142DBEE140EDECFF6 /* RelationshipTypes */,
+				AB1086EEA5F2E63C15307F08 /* Allergies */,
+				3C297BE93AEB84DD4ABFC940 /* Diseases */,
+				9680DF6C109F5F2647F8A032 /* Medicines */,
+				7716421AE56718E83E1094C1 /* ActivityTypes */,
+				81630DF3BB6A85AF0B78BA75 /* FinanceCategories */,
+				41C651D0EE8C1F8D974F0E4F /* InventoryCategories */,
+				00D0722B7DB8DB820E6D019F /* CamporeeEventTypes */,
+				E56746DE889484A67DA7707E /* HonorCategories */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -595,6 +959,10 @@
 				FC0000000000000000000002 /* ChurchesRepositoryTests.swift */,
 				FC0000000000000000000003 /* ChurchesStoreTests.swift */,
 				FC0000000000000000000004 /* HTTPChurchesRepositoryTests.swift */,
+				120000000000000000000001 /* ClubTypeValidatorTests.swift */,
+				120000000000000000000002 /* ClubTypesRepositoryTests.swift */,
+				120000000000000000000003 /* ClubTypesStoreTests.swift */,
+				120000000000000000000004 /* HTTPClubTypesRepositoryTests.swift */,
 			);
 			name = SACDIAAdminTests;
 			path = SACDIAAdminTests;
@@ -619,6 +987,296 @@
 				72D4E34C9FABE5E4F21023A0 /* Foundation.framework */,
 			);
 			name = iOS;
+			sourceTree = "<group>";
+		};
+		939AC068B88E048236BCE46E /* ClubIdeals */ = {
+			isa = PBXGroup;
+			children = (
+				C81D540FA5FE9AB631578E50 /* ClubIdealsEndpoint.swift */,
+				B50E9B25665718030FD66AD4 /* ClubIdealsRepository.swift */,
+				A685A842403A12FBC3DAEDCF /* ClubIdeal.swift */,
+				776BE3B72ECE3788E734D95D /* ClubIdealDraft.swift */,
+				807ED58C9B22DC2B5D858040 /* ClubIdealFormStore.swift */,
+				98A88D2ECDF8B28E1B302067 /* ClubIdealsListStore.swift */,
+				9E6D6E02E4C2E92CA2D06F1A /* ClubIdealValidator.swift */,
+				5E1714833B9901C5F554F5E8 /* ClubIdealDetailView.swift */,
+				0D44A7F6A9DCDABEAE50E028 /* ClubIdealFormView.swift */,
+				AE08B8F84878169C57E64363 /* ClubIdealRowView.swift */,
+				3ACB5378490440859A21288A /* ClubIdealsListView.swift */,
+			);
+			name = ClubIdeals;
+			sourceTree = "<group>";
+		};
+		2BA2F1A929EA6815B153132C /* ClubIdeals */ = {
+			isa = PBXGroup;
+			children = (
+				361170F0F219DF38A601E69A /* ClubIdealValidatorTests.swift */,
+				C0E49828C74902419F9DBFFA /* ClubIdealsRepositoryTests.swift */,
+				ADE976619FC1CDE43B23996D /* ClubIdealsStoreTests.swift */,
+				51714149FD9EEF9A4AC61692 /* HTTPClubIdealsRepositoryTests.swift */,
+			);
+			name = ClubIdeals;
+			sourceTree = "<group>";
+		};
+		FB0BB35BF30DB67D4A4C6FE8 /* RelationshipTypes */ = {
+			isa = PBXGroup;
+			children = (
+				25BD224AF1643CFEA6BE1C37 /* RelationshipTypesEndpoint.swift */,
+				98E3F792DC073F080F3F3794 /* RelationshipTypesRepository.swift */,
+				393BD886A127959DBA498E98 /* RelationshipType.swift */,
+				FCC7912CEC4B5DDD5A9AFB42 /* RelationshipTypeDraft.swift */,
+				A7BDDE94A0ECFCD574DC7490 /* RelationshipTypeFormStore.swift */,
+				A560CC25A9BC5B1274B55A38 /* RelationshipTypesListStore.swift */,
+				63D87ACE80E0210E5684AAEB /* RelationshipTypeValidator.swift */,
+				E31B4EF825A42448FF8A028E /* RelationshipTypeDetailView.swift */,
+				3F72FE739E0E62D84A257E17 /* RelationshipTypeFormView.swift */,
+				96F50134DBFD6612C68543B0 /* RelationshipTypeRowView.swift */,
+				10FB61C8F589B7EC10F736B0 /* RelationshipTypesListView.swift */,
+			);
+			name = RelationshipTypes;
+			sourceTree = "<group>";
+		};
+		7617C77142DBEE140EDECFF6 /* RelationshipTypes */ = {
+			isa = PBXGroup;
+			children = (
+				9F5FCBA42D43C1EB1BC3CB4A /* HTTPRelationshipTypesRepositoryTests.swift */,
+				773AAAA8A463A3ED549CD8F6 /* RelationshipTypeValidatorTests.swift */,
+				34BFBC21D8B7388462E9F73C /* RelationshipTypesRepositoryTests.swift */,
+				C0657BCF707422DB5AAF00A1 /* RelationshipTypesStoreTests.swift */,
+			);
+			name = RelationshipTypes;
+			sourceTree = "<group>";
+		};
+		1F602645676E1595738B2993 /* Allergies */ = {
+			isa = PBXGroup;
+			children = (
+				91E7FD083DA5C34651C5DA81 /* AllergiesEndpoint.swift */,
+				E1E1FEF18E4B1B45D2C67179 /* AllergiesRepository.swift */,
+				F1BBFFB788C90A5653A2CFA7 /* Allergy.swift */,
+				DE3022FCE6AC6DC7CB76DBBD /* AllergyDraft.swift */,
+				F61B1FFD7240DE7E41857B6F /* AllergiesListStore.swift */,
+				40BA4644CD2E187CBB8C1C4C /* AllergyFormStore.swift */,
+				776EFBF9E023DCC36D4DA508 /* AllergyValidator.swift */,
+				F19FF0AD402A60A9859B4C8C /* AllergiesListView.swift */,
+				0F60F5AE914E2DFA2946D6E3 /* AllergyDetailView.swift */,
+				D8633249184088E90189AE7E /* AllergyFormView.swift */,
+				7E562D1B67A1EC3FB95D0D14 /* AllergyRowView.swift */,
+			);
+			name = Allergies;
+			sourceTree = "<group>";
+		};
+		AB1086EEA5F2E63C15307F08 /* Allergies */ = {
+			isa = PBXGroup;
+			children = (
+				529315DD81FFE3C2CEA2CB95 /* AllergiesRepositoryTests.swift */,
+				558C1371B59BB40F955561BC /* AllergiesStoreTests.swift */,
+				9D86E377555E47B81AE59AC4 /* AllergyValidatorTests.swift */,
+				47E807FF633502095E33D271 /* HTTPAllergiesRepositoryTests.swift */,
+			);
+			name = Allergies;
+			sourceTree = "<group>";
+		};
+		4F8A0F8882842C9E4368B3F1 /* Diseases */ = {
+			isa = PBXGroup;
+			children = (
+				CCB584E476E6CD5CD4C26694 /* DiseasesEndpoint.swift */,
+				1E26AAEB5C158ADD82FE13B6 /* DiseasesRepository.swift */,
+				23E8E2D4195ACF8CFC92F735 /* Disease.swift */,
+				79ECB73D329E78A1EAAD9522 /* DiseaseDraft.swift */,
+				A279D65FE79CBEA045912988 /* DiseaseFormStore.swift */,
+				13498E2D8C2E491D531E9B14 /* DiseasesListStore.swift */,
+				0CB57E02B3D148D6F4387783 /* DiseaseValidator.swift */,
+				B45C06B596F9F9BC419471D8 /* DiseaseDetailView.swift */,
+				71A09A2529DCD92215F9A981 /* DiseaseFormView.swift */,
+				62E0F775F3D93DC119939B59 /* DiseaseRowView.swift */,
+				6059C82F7866A8FC38291C7B /* DiseasesListView.swift */,
+			);
+			name = Diseases;
+			sourceTree = "<group>";
+		};
+		3C297BE93AEB84DD4ABFC940 /* Diseases */ = {
+			isa = PBXGroup;
+			children = (
+				596707E8AEFAA26B21ADC164 /* DiseaseValidatorTests.swift */,
+				AEFAD79D6D3791CF915291A5 /* DiseasesRepositoryTests.swift */,
+				3E34DB31129C562CCCF01929 /* DiseasesStoreTests.swift */,
+				10B695FA16B208F50F5093C5 /* HTTPDiseasesRepositoryTests.swift */,
+			);
+			name = Diseases;
+			sourceTree = "<group>";
+		};
+		FD6D2729BE7D44E9A8D8D0ED /* Medicines */ = {
+			isa = PBXGroup;
+			children = (
+				63678150F8FDBBCE264ECDC2 /* MedicinesEndpoint.swift */,
+				E66B17071F5449481B76C013 /* MedicinesRepository.swift */,
+				3B187EAEB21E7775C0EFEE62 /* Medicine.swift */,
+				08DC520B9574F2B055C53284 /* MedicineDraft.swift */,
+				91D37B91D3C8B657E6D26A57 /* MedicineFormStore.swift */,
+				3512E19AB4B06C563B6849BB /* MedicinesListStore.swift */,
+				6096BB8BE64F93ED3EF99EE5 /* MedicineValidator.swift */,
+				F079398C8ACF503B7A3E9D5E /* MedicineDetailView.swift */,
+				AE896CBA4C6F40AB0A30BFF2 /* MedicineFormView.swift */,
+				FA1669D71E9865C107E016EF /* MedicineRowView.swift */,
+				C94787990BC6902F0BBCA92A /* MedicinesListView.swift */,
+			);
+			name = Medicines;
+			sourceTree = "<group>";
+		};
+		9680DF6C109F5F2647F8A032 /* Medicines */ = {
+			isa = PBXGroup;
+			children = (
+				2C394407FA01B0D1B94A5DDD /* HTTPMedicinesRepositoryTests.swift */,
+				9F0A2E410C5A1A5C82E14737 /* MedicineValidatorTests.swift */,
+				C2A313CB9235E3C4D34E6E80 /* MedicinesRepositoryTests.swift */,
+				6FA79EDA6AC9CF473CD8CA1B /* MedicinesStoreTests.swift */,
+			);
+			name = Medicines;
+			sourceTree = "<group>";
+		};
+		72319A9482B2A2942FDDE0A7 /* ActivityTypes */ = {
+			isa = PBXGroup;
+			children = (
+				79D3596B2E7D7E4F21404C01 /* ActivityTypesEndpoint.swift */,
+				1D43E8353CFB429DAF2EE462 /* ActivityTypesRepository.swift */,
+				EB7D5BA1F71DB695835449AC /* ActivityType.swift */,
+				F6F0604B7B3E55F75F2889F7 /* ActivityTypeDraft.swift */,
+				E939897BE603584C5520AA7F /* ActivityTypeFormStore.swift */,
+				D9B2B30D5652621155543DC1 /* ActivityTypesListStore.swift */,
+				7283CAC30DF0A341FC08956E /* ActivityTypeValidator.swift */,
+				BCE83ECEDC6F75878E588891 /* ActivityTypeDetailView.swift */,
+				62EE9404A1251B582D0EC92E /* ActivityTypeFormView.swift */,
+				A58230035A8E8182E930F985 /* ActivityTypeRowView.swift */,
+				D8071539D25277F2AA1EFCC2 /* ActivityTypesListView.swift */,
+			);
+			name = ActivityTypes;
+			sourceTree = "<group>";
+		};
+		7716421AE56718E83E1094C1 /* ActivityTypes */ = {
+			isa = PBXGroup;
+			children = (
+				67BBFEDEA73302C60EB47DD5 /* ActivityTypeValidatorTests.swift */,
+				D54EBFBC50D316FFDF3F0F29 /* ActivityTypesRepositoryTests.swift */,
+				A277E7203A567E3F4FA10702 /* ActivityTypesStoreTests.swift */,
+				C34254C45A696DA8E27D5BC3 /* HTTPActivityTypesRepositoryTests.swift */,
+			);
+			name = ActivityTypes;
+			sourceTree = "<group>";
+		};
+		AA0DF85559491F37569C5F3F /* FinanceCategories */ = {
+			isa = PBXGroup;
+			children = (
+				9E78E61CE06BE4704A8726FA /* FinanceCategoriesEndpoint.swift */,
+				44693E8DCF1AB1C2E14327B5 /* FinanceCategoriesRepository.swift */,
+				1085A529D1974F2C1E4944B2 /* FinanceCategory.swift */,
+				F2B6A4CD1BB84C1883DB8FE0 /* FinanceCategoryDraft.swift */,
+				26813BD56EA620C1F602DFD7 /* FinanceCategoriesListStore.swift */,
+				19D3F3B6D13D26666AFBFE13 /* FinanceCategoryFormStore.swift */,
+				F833BB21A4C8A15A76D08F3F /* FinanceCategoryValidator.swift */,
+				BA534620612D861CD908796B /* FinanceCategoriesListView.swift */,
+				47EA6269BE8F556AA86D2172 /* FinanceCategoryDetailView.swift */,
+				D502F94E61C09D0FDE78B12D /* FinanceCategoryFormView.swift */,
+				D53C82D8CC119E0B7DA5ABC8 /* FinanceCategoryRowView.swift */,
+			);
+			name = FinanceCategories;
+			sourceTree = "<group>";
+		};
+		81630DF3BB6A85AF0B78BA75 /* FinanceCategories */ = {
+			isa = PBXGroup;
+			children = (
+				EF85BBE7FF9CA6BCC94B97D9 /* FinanceCategoriesRepositoryTests.swift */,
+				D85212E487D475ADFC1AE94A /* FinanceCategoriesStoreTests.swift */,
+				6F98301AF5B57D47516A5154 /* FinanceCategoryValidatorTests.swift */,
+				2F6FDEC722A61DD7DC7CF4A8 /* HTTPFinanceCategoriesRepositoryTests.swift */,
+			);
+			name = FinanceCategories;
+			sourceTree = "<group>";
+		};
+		F6A5841D07FFC888201E4DD7 /* InventoryCategories */ = {
+			isa = PBXGroup;
+			children = (
+				D38B909BDA955D7CABA9784F /* InventoryCategoriesEndpoint.swift */,
+				2928001C9E7121B9D3BEFEA4 /* InventoryCategoriesRepository.swift */,
+				254FAEFC5C212E4E9DD84A45 /* InventoryCategory.swift */,
+				7689C3B31A5742E6FB8C0DA8 /* InventoryCategoryDraft.swift */,
+				C42F5545653676BBEDCCDAE6 /* InventoryCategoriesListStore.swift */,
+				FB6F0AAB7AE097CC6014E9B1 /* InventoryCategoryFormStore.swift */,
+				41C04A309FD794D5BAA34EBA /* InventoryCategoryValidator.swift */,
+				E34B19A67DE05ADDF2E0962B /* InventoryCategoriesListView.swift */,
+				623CA93F06792AB07264601B /* InventoryCategoryDetailView.swift */,
+				B9B2F8E808E17F2898FF038D /* InventoryCategoryFormView.swift */,
+				773D9FFA093E88D5A6E16B18 /* InventoryCategoryRowView.swift */,
+			);
+			name = InventoryCategories;
+			sourceTree = "<group>";
+		};
+		41C651D0EE8C1F8D974F0E4F /* InventoryCategories */ = {
+			isa = PBXGroup;
+			children = (
+				D00AE56FCE661582B52F48E9 /* HTTPInventoryCategoriesRepositoryTests.swift */,
+				86E5639C31FF756CC42B198A /* InventoryCategoriesRepositoryTests.swift */,
+				3F53CDFB24E1A4949255CC80 /* InventoryCategoriesStoreTests.swift */,
+				3F0BAF71D63B8DE010770F8F /* InventoryCategoryValidatorTests.swift */,
+			);
+			name = InventoryCategories;
+			sourceTree = "<group>";
+		};
+		8AB2CAB08C7BE690956A7924 /* CamporeeEventTypes */ = {
+			isa = PBXGroup;
+			children = (
+				C4550500D4BA05D3EE3B8DD5 /* CamporeeEventTypesEndpoint.swift */,
+				96300892A67D189B81667D6F /* CamporeeEventTypesRepository.swift */,
+				E61DED7E0352D5D3A2AFC6BC /* CamporeeEventType.swift */,
+				6EB9DBDBA49501A6A37BB5D9 /* CamporeeEventTypeDraft.swift */,
+				7679403C072241808D7DF7B8 /* CamporeeEventTypeFormStore.swift */,
+				1A59FD88D30913C2383AEE38 /* CamporeeEventTypesListStore.swift */,
+				ECAFDDDA938B5AE603613DC5 /* CamporeeEventTypeValidator.swift */,
+				53400154F3635E54DC58990E /* CamporeeEventTypeDetailView.swift */,
+				C862D099885412311E962D89 /* CamporeeEventTypeFormView.swift */,
+				B8BA97C102B327E56858A88E /* CamporeeEventTypeRowView.swift */,
+				B66B949E3080E6E38470737A /* CamporeeEventTypesListView.swift */,
+			);
+			name = CamporeeEventTypes;
+			sourceTree = "<group>";
+		};
+		00D0722B7DB8DB820E6D019F /* CamporeeEventTypes */ = {
+			isa = PBXGroup;
+			children = (
+				7943E017D36E6CB3F00B8E0A /* CamporeeEventTypeValidatorTests.swift */,
+				377F7C44DA341709B210FE7C /* CamporeeEventTypesRepositoryTests.swift */,
+				AE31569BFB8DEB437147EBE2 /* CamporeeEventTypesStoreTests.swift */,
+				02400F9AC9124986D411ECD1 /* HTTPCamporeeEventTypesRepositoryTests.swift */,
+			);
+			name = CamporeeEventTypes;
+			sourceTree = "<group>";
+		};
+		325A01A9A926D3AB084BE006 /* HonorCategories */ = {
+			isa = PBXGroup;
+			children = (
+				FE0D500074A8B35B6918517A /* HonorCategoriesEndpoint.swift */,
+				49BA6475AFFC7A5DAD0B15DB /* HonorCategoriesRepository.swift */,
+				C6A39527EEB9F406AF651ABD /* HonorCategory.swift */,
+				D2E585E0AF1E12E220531933 /* HonorCategoryDraft.swift */,
+				422640256F54826E078B9E98 /* HonorCategoriesListStore.swift */,
+				03896AE03DB043833E603FC5 /* HonorCategoryFormStore.swift */,
+				FC70B962D66CBD1047F93F77 /* HonorCategoryValidator.swift */,
+				B0CE69DC3543BB8E7B755E31 /* HonorCategoriesListView.swift */,
+				391169472543A16A943A9E36 /* HonorCategoryDetailView.swift */,
+				50A2B13509482E56BFE48C1C /* HonorCategoryFormView.swift */,
+				B3B71C7B54024F88AB9548E6 /* HonorCategoryRowView.swift */,
+			);
+			name = HonorCategories;
+			sourceTree = "<group>";
+		};
+		E56746DE889484A67DA7707E /* HonorCategories */ = {
+			isa = PBXGroup;
+			children = (
+				BE11DD0CC904394E9107680F /* HTTPHonorCategoriesRepositoryTests.swift */,
+				CDB9EB0FEB532F2FA2A6416C /* HonorCategoriesRepositoryTests.swift */,
+				C43C7D7A0FEFC507CEFA8B84 /* HonorCategoriesStoreTests.swift */,
+				721FE5E30186EEBD3434198E /* HonorCategoryValidatorTests.swift */,
+			);
+			name = HonorCategories;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -772,6 +1430,50 @@
 				FB0000000000000000000002 /* ChurchesRepositoryTests.swift in Sources */,
 				FB0000000000000000000003 /* ChurchesStoreTests.swift in Sources */,
 				FB0000000000000000000004 /* HTTPChurchesRepositoryTests.swift in Sources */,
+				130000000000000000000001 /* ClubTypeValidatorTests.swift in Sources */,
+				130000000000000000000002 /* ClubTypesRepositoryTests.swift in Sources */,
+				130000000000000000000003 /* ClubTypesStoreTests.swift in Sources */,
+				130000000000000000000004 /* HTTPClubTypesRepositoryTests.swift in Sources */,
+				526B5DB5C53E24A947869C8E /* ClubIdealValidatorTests.swift in Sources */,
+				B75D3E440BEA09F67262595D /* ClubIdealsRepositoryTests.swift in Sources */,
+				32D6D28FF4BE2CC6C15A9897 /* ClubIdealsStoreTests.swift in Sources */,
+				CC9F5663ABA22CBFDA0486F5 /* HTTPClubIdealsRepositoryTests.swift in Sources */,
+				696A9DF397621B09E58BE92E /* HTTPRelationshipTypesRepositoryTests.swift in Sources */,
+				88838D4786A17D680860F1A7 /* RelationshipTypeValidatorTests.swift in Sources */,
+				E39E1F9709030BB14DCFE433 /* RelationshipTypesRepositoryTests.swift in Sources */,
+				BA2A268485659A62B7D6D40F /* RelationshipTypesStoreTests.swift in Sources */,
+				91DC9B09CA59B7BBBADEEF02 /* AllergiesRepositoryTests.swift in Sources */,
+				1F2D6F6956A6BE62D8619565 /* AllergiesStoreTests.swift in Sources */,
+				51B9FF1D2F856258D85B33FD /* AllergyValidatorTests.swift in Sources */,
+				A7EBA2B7C4A9D961FCB81E3D /* HTTPAllergiesRepositoryTests.swift in Sources */,
+				71403504CE4760E6F7A7B458 /* DiseaseValidatorTests.swift in Sources */,
+				D348E54ADBB9653D8225C188 /* DiseasesRepositoryTests.swift in Sources */,
+				8815E3D507B7F9A0A4E984C1 /* DiseasesStoreTests.swift in Sources */,
+				892C623BA826C0BDAA1F3CC5 /* HTTPDiseasesRepositoryTests.swift in Sources */,
+				F02C836FA373A21539F9FA3D /* HTTPMedicinesRepositoryTests.swift in Sources */,
+				969B94E71CF3F73143CDDE12 /* MedicineValidatorTests.swift in Sources */,
+				28D1F11A4E3FC158176E2910 /* MedicinesRepositoryTests.swift in Sources */,
+				17F50896359E23BD97366CC5 /* MedicinesStoreTests.swift in Sources */,
+				496226452419EDCBC7E7FDBC /* ActivityTypeValidatorTests.swift in Sources */,
+				CF49DBEDDE85051752C2A071 /* ActivityTypesRepositoryTests.swift in Sources */,
+				E1B256AC4C0A93AEE7BE5CAA /* ActivityTypesStoreTests.swift in Sources */,
+				F5F678B95737E9CDB0A4AE83 /* HTTPActivityTypesRepositoryTests.swift in Sources */,
+				17A87980E567D1E3EA3A6EBB /* FinanceCategoriesRepositoryTests.swift in Sources */,
+				AB8FBC607F582F173A43011E /* FinanceCategoriesStoreTests.swift in Sources */,
+				2BC1747CED56268CD866EA96 /* FinanceCategoryValidatorTests.swift in Sources */,
+				AF8E800F452631FCC99AFA4B /* HTTPFinanceCategoriesRepositoryTests.swift in Sources */,
+				1F9BF66C1DFCE13DFDB5D22E /* HTTPInventoryCategoriesRepositoryTests.swift in Sources */,
+				FCF0824AC1205B821422A089 /* InventoryCategoriesRepositoryTests.swift in Sources */,
+				6ACD078830A0C28926E1C309 /* InventoryCategoriesStoreTests.swift in Sources */,
+				41C5E83FA22C23F292F05FDC /* InventoryCategoryValidatorTests.swift in Sources */,
+				785FF23759E018C75B9BBC9E /* CamporeeEventTypeValidatorTests.swift in Sources */,
+				57375397B0023877A23C507B /* CamporeeEventTypesRepositoryTests.swift in Sources */,
+				54510D21E94FE7E5ABD86C9A /* CamporeeEventTypesStoreTests.swift in Sources */,
+				561EE6FF09A0A851B83706DF /* HTTPCamporeeEventTypesRepositoryTests.swift in Sources */,
+				206E188E3FDE6F793B3CC15A /* HTTPHonorCategoriesRepositoryTests.swift in Sources */,
+				5F19AF7585D04418D1B23F52 /* HonorCategoriesRepositoryTests.swift in Sources */,
+				6EC78AF91BF5680B0669BC55 /* HonorCategoriesStoreTests.swift in Sources */,
+				5930CEB8DA875FEDB034A915 /* HonorCategoryValidatorTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -855,6 +1557,17 @@
 				F90000000000000000000009 /* ChurchesListView.swift in Sources */,
 				F9000000000000000000000A /* ChurchDetailView.swift in Sources */,
 				F9000000000000000000000B /* ChurchFormView.swift in Sources */,
+				110000000000000000000001 /* ClubType.swift in Sources */,
+				110000000000000000000002 /* ClubTypeDraft.swift in Sources */,
+				110000000000000000000003 /* ClubTypesEndpoint.swift in Sources */,
+				110000000000000000000004 /* ClubTypesRepository.swift in Sources */,
+				110000000000000000000005 /* ClubTypeValidator.swift in Sources */,
+				110000000000000000000006 /* ClubTypesListStore.swift in Sources */,
+				110000000000000000000007 /* ClubTypeFormStore.swift in Sources */,
+				110000000000000000000008 /* ClubTypeRowView.swift in Sources */,
+				110000000000000000000009 /* ClubTypesListView.swift in Sources */,
+				11000000000000000000000A /* ClubTypeDetailView.swift in Sources */,
+				11000000000000000000000B /* ClubTypeFormView.swift in Sources */,
 				A01000000000000000000005 /* AppRoute.swift in Sources */,
 				A01000000000000000000006 /* AppSession.swift in Sources */,
 				A01000000000000000000007 /* AppContainer.swift in Sources */,
@@ -897,6 +1610,117 @@
 				A0100000000000000000002D /* EvidenceReviewPreviewFixtures.swift in Sources */,
 				A0100000000000000000002E /* ProtectedCountriesRepository.swift in Sources */,
 				C90000000000000000000001 /* UITestFixtureBootstrap.swift in Sources */,
+				AA8077CEBC7C9E16DFABE22F /* ClubIdealsEndpoint.swift in Sources */,
+				492ED419AE9A46FA6FB715F0 /* ClubIdealsRepository.swift in Sources */,
+				27529BD6810F3BB61E21385A /* ClubIdeal.swift in Sources */,
+				D16F5EAF5CF67507DC00A8F5 /* ClubIdealDraft.swift in Sources */,
+				0EE23678723F1FED3440D977 /* ClubIdealFormStore.swift in Sources */,
+				D411F1F8296C589FFD64E3FE /* ClubIdealsListStore.swift in Sources */,
+				EB05FA943548032F26B8FA5D /* ClubIdealValidator.swift in Sources */,
+				DEB82B8C17F1406021CE70B9 /* ClubIdealDetailView.swift in Sources */,
+				D8B1FDD62CA5CF0F73ECF408 /* ClubIdealFormView.swift in Sources */,
+				297660612605B3BD159D293C /* ClubIdealRowView.swift in Sources */,
+				F6FDC920B5A39C9220827915 /* ClubIdealsListView.swift in Sources */,
+				BF861248AFAC70E897A9B57A /* RelationshipTypesEndpoint.swift in Sources */,
+				70702F5B0B173B83A62A565C /* RelationshipTypesRepository.swift in Sources */,
+				F2A4D00E01404D4EB8103043 /* RelationshipType.swift in Sources */,
+				CAD45A2109899B5A02E5066C /* RelationshipTypeDraft.swift in Sources */,
+				090F533BA2080D193D873F06 /* RelationshipTypeFormStore.swift in Sources */,
+				EAB641A3A6299A256ACC6EBB /* RelationshipTypesListStore.swift in Sources */,
+				D3DFD3EA53315BEAEC88FA68 /* RelationshipTypeValidator.swift in Sources */,
+				9FAC5673A2E1C0F2F8282B62 /* RelationshipTypeDetailView.swift in Sources */,
+				F7046872A80A14F3564A27AF /* RelationshipTypeFormView.swift in Sources */,
+				FD2D1C156F365BFE7E9FF87F /* RelationshipTypeRowView.swift in Sources */,
+				A527E1C93095B3A684D1993C /* RelationshipTypesListView.swift in Sources */,
+				65AFC052CF3BA350B1024ABE /* AllergiesEndpoint.swift in Sources */,
+				735A6A44384D7E828F84FA12 /* AllergiesRepository.swift in Sources */,
+				7AEAB4A575D313C9CF460176 /* Allergy.swift in Sources */,
+				35E38C3D7576236FCD5B42A5 /* AllergyDraft.swift in Sources */,
+				B1483DDB5E2D31E720F6CE88 /* AllergiesListStore.swift in Sources */,
+				2A398CCFA69A34B612BF1364 /* AllergyFormStore.swift in Sources */,
+				A4AFFD64E90306FE8E87BCEE /* AllergyValidator.swift in Sources */,
+				3865E2910F5557A603AE0664 /* AllergiesListView.swift in Sources */,
+				8848B898A44DD7D519EE4721 /* AllergyDetailView.swift in Sources */,
+				560536A0F90B265ABBC3934B /* AllergyFormView.swift in Sources */,
+				612CA5EA581976E1976AF387 /* AllergyRowView.swift in Sources */,
+				E46102D935AE47510E0CCB17 /* DiseasesEndpoint.swift in Sources */,
+				DCA168F3E80FD9C2478794EE /* DiseasesRepository.swift in Sources */,
+				E1A7995795A3CE359A3DE325 /* Disease.swift in Sources */,
+				DF95C9B74054DA774F7C474D /* DiseaseDraft.swift in Sources */,
+				424D64882F5FCB5860133113 /* DiseaseFormStore.swift in Sources */,
+				982CFFF8BC240428E87876EC /* DiseasesListStore.swift in Sources */,
+				70614F5485EE1BFC5E0F8FB9 /* DiseaseValidator.swift in Sources */,
+				D23423754A8C171D8E759FC1 /* DiseaseDetailView.swift in Sources */,
+				F7CCCF3A81DD04A8E6FC3CF0 /* DiseaseFormView.swift in Sources */,
+				30AA459982A2557D9F0E299C /* DiseaseRowView.swift in Sources */,
+				77C8EB3C5A17CEA96FCCBC5E /* DiseasesListView.swift in Sources */,
+				3D0A5F008AAA522583E19C00 /* MedicinesEndpoint.swift in Sources */,
+				2EC329772130A17C3C2CC6F4 /* MedicinesRepository.swift in Sources */,
+				C5F297AC5D68D209E510FCEE /* Medicine.swift in Sources */,
+				A532257093A3F329DFF53A2F /* MedicineDraft.swift in Sources */,
+				49151A857A4475FC1268A429 /* MedicineFormStore.swift in Sources */,
+				E40C8B0DB4EEF87BA26B1752 /* MedicinesListStore.swift in Sources */,
+				CB59FF46E274055CE4EF16A0 /* MedicineValidator.swift in Sources */,
+				E0F3201BA667753E59C532A5 /* MedicineDetailView.swift in Sources */,
+				5798C21AF51C7622FEF84B26 /* MedicineFormView.swift in Sources */,
+				C4C4A6BFB1F67E9995C01ADF /* MedicineRowView.swift in Sources */,
+				EBCA199C40C4114C8658ACCB /* MedicinesListView.swift in Sources */,
+				CDA0F7A614DE481D2D7038BF /* ActivityTypesEndpoint.swift in Sources */,
+				B90183C5A3747F59BCB199C2 /* ActivityTypesRepository.swift in Sources */,
+				D3BA08B71D7315F2EB0CED62 /* ActivityType.swift in Sources */,
+				4D6C10005F621D7A02D8D633 /* ActivityTypeDraft.swift in Sources */,
+				C3C6F864C3A54D253318C9B0 /* ActivityTypeFormStore.swift in Sources */,
+				0B9E1884DCEE930805A20E43 /* ActivityTypesListStore.swift in Sources */,
+				70A21A9DDAA1F72C0ABBE9A0 /* ActivityTypeValidator.swift in Sources */,
+				37F7EE8F90F00E192F3EC492 /* ActivityTypeDetailView.swift in Sources */,
+				FB2BCD7A772BA69C88F1816C /* ActivityTypeFormView.swift in Sources */,
+				3E1257960B5325D83A8454F4 /* ActivityTypeRowView.swift in Sources */,
+				B6D345A48DFEFC205D2DAF1F /* ActivityTypesListView.swift in Sources */,
+				A04D3FD2FEC49F15AF94193D /* FinanceCategoriesEndpoint.swift in Sources */,
+				87A507932A20D597F87019D0 /* FinanceCategoriesRepository.swift in Sources */,
+				22A42B50F930505B50AEE42A /* FinanceCategory.swift in Sources */,
+				EE31AA9BBB67FB7E68A8452D /* FinanceCategoryDraft.swift in Sources */,
+				C742803A5FDC7AD62A8208F4 /* FinanceCategoriesListStore.swift in Sources */,
+				8E218141D12F919D7DA02133 /* FinanceCategoryFormStore.swift in Sources */,
+				4DDF192DF9F57B6E56167ADE /* FinanceCategoryValidator.swift in Sources */,
+				6CF47E0ADEA4610BBBE59535 /* FinanceCategoriesListView.swift in Sources */,
+				AD41A5E1DD1A0381AEEEC3BF /* FinanceCategoryDetailView.swift in Sources */,
+				2AA6AEEBF4DF202A0FE535B9 /* FinanceCategoryFormView.swift in Sources */,
+				DD6515449260BCB52B4F2A0F /* FinanceCategoryRowView.swift in Sources */,
+				98B31AE039F1C732ED9ADED9 /* InventoryCategoriesEndpoint.swift in Sources */,
+				CD61D367D7ECCE12CC8AD1AD /* InventoryCategoriesRepository.swift in Sources */,
+				657245D2CD0459EEC1CAA6EC /* InventoryCategory.swift in Sources */,
+				16318BBC89BA05A6802DD26B /* InventoryCategoryDraft.swift in Sources */,
+				9FEC00D8707C15E21E111F18 /* InventoryCategoriesListStore.swift in Sources */,
+				C5C8D0EE252CF78B6216ECA0 /* InventoryCategoryFormStore.swift in Sources */,
+				06B91DB6F5AEACEDE4886E31 /* InventoryCategoryValidator.swift in Sources */,
+				5DCC2450D1F7DB85BD84D2D9 /* InventoryCategoriesListView.swift in Sources */,
+				2195DB9317B87BE09B25D1CD /* InventoryCategoryDetailView.swift in Sources */,
+				5AF436F07A79908584287F86 /* InventoryCategoryFormView.swift in Sources */,
+				F8F597E5B5437D24FD4ADE34 /* InventoryCategoryRowView.swift in Sources */,
+				185EDCA680FFE9F8F91E4DB1 /* CamporeeEventTypesEndpoint.swift in Sources */,
+				92A6D6DC3356655C645937F1 /* CamporeeEventTypesRepository.swift in Sources */,
+				DC039EF498E09C1169CF31EA /* CamporeeEventType.swift in Sources */,
+				8A735FA18AF6AA778E0FF17F /* CamporeeEventTypeDraft.swift in Sources */,
+				AB95E9303086FCFFAC5C0177 /* CamporeeEventTypeFormStore.swift in Sources */,
+				F2B4A203F28E794167431AB3 /* CamporeeEventTypesListStore.swift in Sources */,
+				FE39A94F39B4524575F5B8FB /* CamporeeEventTypeValidator.swift in Sources */,
+				389A063E85D150D21FF332F7 /* CamporeeEventTypeDetailView.swift in Sources */,
+				D1FB5CEA1E56F25879647C17 /* CamporeeEventTypeFormView.swift in Sources */,
+				26574A5A69B3F86FA4192158 /* CamporeeEventTypeRowView.swift in Sources */,
+				3EA3C98D844EAB1B33289BF3 /* CamporeeEventTypesListView.swift in Sources */,
+				E2A59B56090AB1D774FE7912 /* HonorCategoriesEndpoint.swift in Sources */,
+				CC93051A87EA259FE6DF4280 /* HonorCategoriesRepository.swift in Sources */,
+				582C94F7F47137DBB34B6A7B /* HonorCategory.swift in Sources */,
+				EE2EB83DEC819F44E1A6DF88 /* HonorCategoryDraft.swift in Sources */,
+				AF6FE5FC5543CF39D7C70D7E /* HonorCategoriesListStore.swift in Sources */,
+				BAE186368719BB9C40678616 /* HonorCategoryFormStore.swift in Sources */,
+				2B4BA483285A3727E804D9CF /* HonorCategoryValidator.swift in Sources */,
+				8E28AD61E3409B5494F5EA28 /* HonorCategoriesListView.swift in Sources */,
+				507ED0929F5B931F95E9036E /* HonorCategoryDetailView.swift in Sources */,
+				4848D19B243DA7C023C72E39 /* HonorCategoryFormView.swift in Sources */,
+				76AE6D4100C18ED4C081A1D5 /* HonorCategoryRowView.swift in Sources */,
+				FDC44BD6AA03B57548D5D74D /* ReferenceCatalogsHomeView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
